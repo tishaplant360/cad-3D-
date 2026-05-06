@@ -1,0 +1,91 @@
+"""Compute Chamfer distances for CAD-Coder predictions vs GT code."""
+import json, os
+import numpy as np
+import trimesh
+from multiprocessing import Process
+from scipy.spatial import cKDTree
+
+JSONL    = '/workspace/official_runs/results/cad_coder/prepared_inputs/cadquery_test_data_subset5.jsonl'
+PRED_DIR = '/workspace/official_runs/results/cad_coder/inference_outputs/exports'
+GT_TMP   = '/tmp/cad_coder_gt'
+os.makedirs(GT_TMP, exist_ok=True)
+
+
+def exec_gt(code, out_path):
+    import cadquery as cq
+    g = {'cq': cq}
+    exec(code, g)
+    # GT code uses 'solid' as result; pred code uses 'r'
+    compound = (g.get('solid') or g.get('r')).val()
+    vertices, faces = compound.tessellate(0.001, 0.1)
+    mesh = trimesh.Trimesh([(v.x, v.y, v.z) for v in vertices], faces)
+    assert len(mesh.faces) > 2
+    mesh.export(out_path)
+
+
+def exec_safe(code, out_path):
+    p = Process(target=exec_gt, args=(code, out_path))
+    p.start(); p.join(20)
+    if p.is_alive(): p.terminate(); p.join()
+
+
+def compute_chamfer(a, b, n=8192):
+    pa, _ = trimesh.sample.sample_surface(a, n)
+    pb, _ = trimesh.sample.sample_surface(b, n)
+    d1, _ = cKDTree(pa).query(pb, k=1)
+    d2, _ = cKDTree(pb).query(pa, k=1)
+    return float(np.mean(np.square(d1)) + np.mean(np.square(d2)))
+
+
+def normalize(mesh):
+    c = (mesh.bounds[0] + mesh.bounds[1]) / 2
+    mesh.apply_translation(-c)
+    ext = max(mesh.extents)
+    if ext > 1e-7:
+        mesh.apply_scale(2.0 / ext)
+    return mesh
+
+
+results = []
+with open(JSONL) as f:
+    for line in f:
+        rec   = json.loads(line.strip())
+        qid   = rec['question_id']
+        img   = rec['image']                          # e.g. "00675497_0.png"
+        stem  = img.replace('.png', '')               # "00675497_0"
+        gt_code = rec['ground_truth']
+
+        pred_stl = os.path.join(PRED_DIR, f'{stem}_pred.stl')
+        gt_stl   = os.path.join(GT_TMP,  f'{stem}_gt.stl')
+
+        print(f'\n--- {stem} ---')
+        if not os.path.exists(gt_stl):
+            exec_safe(gt_code, gt_stl)
+        gt_ok   = os.path.exists(gt_stl) and os.path.getsize(gt_stl) > 0
+        pred_ok = os.path.exists(pred_stl) and os.path.getsize(pred_stl) > 0
+        print(f'  GT ok: {gt_ok}  Pred ok: {pred_ok}')
+
+        cd = None
+        if gt_ok and pred_ok:
+            try:
+                gt_mesh   = normalize(trimesh.load_mesh(gt_stl))
+                pred_mesh = normalize(trimesh.load_mesh(pred_stl))
+                cd = compute_chamfer(gt_mesh, pred_mesh)
+                print(f'  CD = {cd*1000:.3f}e-3')
+            except Exception as e:
+                print(f'  CD error: {e}')
+        results.append(dict(stem=stem, gt_ok=gt_ok, pred_ok=pred_ok, cd=cd))
+
+print('\n=== CAD-Coder CD Summary ===')
+for r in results:
+    cd_s = f"{r['cd']*1000:.3f}e-3" if r['cd'] else 'N/A'
+    print(f"  {r['stem']}: CD={cd_s}")
+
+valid = [r['cd'] for r in results if r['cd'] is not None]
+if valid:
+    print(f'  Mean CD ({len(valid)}/5): {np.mean(valid)*1000:.3f}e-3')
+
+out = '/workspace/official_runs/results/cad_coder/inference_outputs/metrics.json'
+with open(out, 'w') as f:
+    json.dump(results, f, indent=2)
+print(f'Saved: {out}')

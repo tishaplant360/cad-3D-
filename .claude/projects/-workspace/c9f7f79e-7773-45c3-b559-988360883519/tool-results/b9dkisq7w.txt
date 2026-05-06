@@ -1,0 +1,816 @@
+=== /workspace/official_runs/results/cad_coder/inference_outputs/answers.jsonl ===
+{"question_id": 111911, "prompt": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words.", "text": "import cadquery as cq\n# Generating a workplane for sketch 0\nwp_sketch0 = cq.Workplane(cq.Plane(cq.Vector(-0.75, -0.2734375, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop0=wp_sketch0.moveTo(1.5, 0.0).lineTo(1.5, 0.5526315789473685).lineTo(0.0, 0.5526315789473685).lineTo(0.0, 0.0).close()\nsolid0=wp_sketch0.add(loop0).extrude(0.0703125)\nsolid=solid0", "answer_id": "RtqgtaeYGwUrkMSNMFW77R", "model_id": "CAD-Coder", "metadata": {}}
+{"question_id": 71404, "prompt": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words.", "text": "import cadquery as cq\n# Generating a workplane for sketch 0\nwp_sketch0 = cq.Workplane(cq.Plane(cq.Vector(-0.5, -0.75, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop0=wp_sketch0.moveTo(0.9947368421052631, 0.0).lineTo(0.9947368421052631, 1.5).lineTo(0.0, 1.5).lineTo(0.0, 0.0).close()\nsolid0=wp_sketch0.add(loop0).extrude(0.5)\nsolid=solid0\n# Generating a workplane for sketch 1\nwp_sketch1 = cq.Workplane(cq.Plane(cq.Vector(-0.125, -0.75, 0.5), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop1=wp_sketch1.moveTo(0.25263157894736843, 0.0).lineTo(0.25263157894736843, 1.5).lineTo(0.0, 1.5).lineTo(0.0, 0.0).close()\nsolid1=wp_sketch1.add(loop1).extrude(-0.375)\nsolid=solid.cut(solid1)\n# Generating a workplane for sketch 2\nwp_sketch2 = cq.Workplane(cq.Plane(cq.Vector(0.5, -0.75, 0.25), cq.Vector(3.749399456654644e-33, 1.0, -6.123233995736766e-17), cq.Vector(1.0, 0.0, 6.123233995736766e-17)))\nloop2=wp_sketch2.moveTo(0.06315789473684211, 0.0).circle(0.06315789473684211)\nsolid2=wp_sketch2.add(loop2).extrude(-0.9921875)\nsolid=solid.cut(solid2)\n# Generating a workplane for sketch 3\nwp_sketch3 = cq.Workplane(cq.Plane(cq.Vector(0.5, 0.5, 0.25), cq.Vector(3.749399456654644e-33, 1.0, -6.123233995736766e-17), cq.Vector(1.0, 0.0, 6.123233995736766e-17)))\nloop3=wp_sketch3.moveTo(0.06315789473684211, 0.0).circle(0.06315789473684211)\nsolid3=wp_sketch3.add(loop3).extrude(-0.9921875)\nsolid=solid.cut(solid3)", "answer_id": "XzCRDer5oPy3RZb3gWBFPC", "model_id": "CAD-Coder", "metadata": {}}
+{"question_id": 87756, "prompt": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words.", "text": "import cadquery as cq\n# Generating a workplane for sketch 0\nwp_sketch0 = cq.Workplane(cq.Plane(cq.Vector(-0.75, -0.453125, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop0=wp_sketch0.moveTo(1.5, 0.0).lineTo(1.5, 0.9).lineTo(0.0, 0.9).lineTo(0.0, 0.0).close()\nsolid0=wp_sketch0.add(loop0).extrude(0.2265625)\nsolid=solid0\n# Generating a workplane for sketch 1\nwp_sketch1 = cq.Workplane(cq.Plane(cq.Vector(-0.75, -0.453125, 0.2265625), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop1=wp_sketch1.moveTo(0.375, 0.0).lineTo(0.375, 0.375).lineTo(0.0, 0.375).lineTo(0.0, 0.0).close()\nsolid1=wp_sketch1.add(loop1).extrude(0.2265625)\nsolid=solid.union(solid1)\n# Generating a workplane for sketch 2\nwp_sketch2 = cq.Workplane(cq.Plane(cq.Vector(0.375, -0.453125, 0.2265625), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop2=wp_sketch2.moveTo(0.375, 0.0).lineTo(0.375, 0.375).lineTo(0.0, 0.375).lineTo(0.0, 0.0).close()\nsolid2=wp_sketch2.add(loop2).extrude(0.2265625)\nsolid=solid.union(solid2)\n# Generating a workplane for sketch 3\nwp_sketch3 = cq.Workplane(cq.Plane(cq.Vector(-0.375, -0.453125, 0.2265625), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop3=wp_sketch3.moveTo(0.375, 0.0).lineTo(0.375, 0.375).lineTo(0.0, 0.375).lineTo(0.0, 0.0).close()\nsolid3=wp_sketch3.add(loop3).extrude(0.2265625)\nsolid=solid.union(solid3)\n# Generating a workplane for sketch 4\nwp_sketch4 = cq.Workplane(cq.Plane(cq.Vector(-0.375, -0.453125, 0.453125), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop4=wp_sketch4.moveTo(0.375, 0.0).lineTo(0.375, 0.375).lineTo(0.0, 0.375).lineTo(0.0, 0.0).close()\nsolid4=wp_sketch4.add(loop4).extrude(0.2265625)\nsolid=solid.union(solid4)", "answer_id": "nWtvouNMETuapemmCjYNjw", "model_id": "CAD-Coder", "metadata": {}}
+{"question_id": 156570, "prompt": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words.", "text": "import cadquery as cq\n# Generating a workplane for sketch 0\nwp_sketch0 = cq.Workplane(cq.Plane(cq.Vector(-0.75, 0.0, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop0=wp_sketch0.moveTo(0.75, 0.0).lineTo(0.75, 0.75).lineTo(0.0, 0.75).lineTo(0.0, 0.0).close()\nsolid0=wp_sketch0.add(loop0).extrude(0.75)\nsolid=solid0\n# Generating a workplane for sketch 1\nwp_sketch1 = cq.Workplane(cq.Plane(cq.Vector(-0.75, 0.0, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop1=wp_sketch1.moveTo(0.75, 0.0).lineTo(0.75, 0.75).lineTo(0.0, 0.75).lineTo(0.0, 0.0).close()\nsolid1=wp_sketch1.add(loop1).extrude(0.75)\nsolid=solid.union(solid1)", "answer_id": "kCN4NreP5YXVdzL7hXW4R9", "model_id": "CAD-Coder", "metadata": {}}
+{"question_id": 114829, "prompt": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words.", "text": "import cadquery as cq\n# Generating a workplane for sketch 0\nwp_sketch0 = cq.Workplane(cq.Plane(cq.Vector(-0.75, -0.75, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop0=wp_sketch0.moveTo(1.5, 0.0).lineTo(1.5, 1.5).lineTo(0.0, 1.5).lineTo(0.0, 0.0).close()\nsolid0=wp_sketch0.add(loop0).extrude(0.078125)\nsolid=solid0\n# Generating a workplane for sketch 1\nwp_sketch1 = cq.Workplane(cq.Plane(cq.Vector(-0.75, -0.75, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop1=wp_sketch1.moveTo(0.12631578947368421, 0.0).lineTo(0.12631578947368421, 0.12631578947368421).lineTo(0.12631578947368421, 1.3736842105263158).lineTo(0.12631578947368421, 1.5).lineTo(0.0, 1.5).lineTo(0.0, 0.0).close()\nsolid1=wp_sketch1.add(loop1).extrude(0.125)\nsolid=solid.union(solid1)\n# Generating a workplane for sketch 2\nwp_sketch2 = cq.Workplane(cq.Plane(cq.Vector(0.625, -0.75, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop2=wp_sketch2.moveTo(0.12631578947368421, 0.0).lineTo(0.12631578947368421, 1.5).lineTo(0.0, 1.5).lineTo(0.0, 1.3736842105263158).lineTo(0.0, 0.12631578947368421).lineTo(0.0, 0.0).close()\nsolid2=wp_sketch2.add(loop2).extrude(0.125)\nsolid=solid.union(solid2)", "answer_id": "Dxb6WnfuJ9S8gndjVsXAxx", "model_id": "CAD-Coder", "metadata": {}}
+=== /workspace/official_runs/results/cad_coder/inference_outputs/metrics.json ===
+[
+  {
+    "stem": "00675497_0",
+    "gt_ok": true,
+    "pred_ok": true,
+    "cd": 0.0002639922140240292
+  },
+  {
+    "stem": "00442545_0",
+    "gt_ok": true,
+    "pred_ok": true,
+    "cd": 0.010797139006591452
+  },
+  {
+    "stem": "00534824_0",
+    "gt_ok": true,
+    "pred_ok": true,
+    "cd": 0.03207655744932479
+  },
+  {
+    "stem": "00955962_0",
+    "gt_ok": true,
+    "pred_ok": true,
+    "cd": 0.32890899398236795
+  },
+  {
+    "stem": "00694405_0",
+    "gt_ok": true,
+    "pred_ok": true,
+    "cd": 0.011983535623404453
+  }
+]=== /workspace/official_runs/results/cad_coder/prepared_inputs/cadquery_test_data_subset5.jsonl ===
+{"question_id": 111911, "image": "00675497_0.png", "text": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words.", "category": "default", "ground_truth": "import cadquery as cq\n# Generating a workplane for sketch 0\nwp_sketch0 = cq.Workplane(cq.Plane(cq.Vector(-0.75, 0.296875, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop0=wp_sketch0.moveTo(0.671875, 0.0).lineTo(0.671875, 0.24753289473684212).lineTo(0.0, 0.24753289473684212).lineTo(0.0, 0.0).close()\nsolid0=wp_sketch0.add(loop0).extrude(0.03125)\nsolid=solid0\n"}
+{"question_id": 71404, "image": "00442545_0.png", "text": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words.", "category": "default", "ground_truth": "import cadquery as cq\n# Generating a workplane for sketch 0\nwp_sketch0 = cq.Workplane(cq.Plane(cq.Vector(-0.5234375, -0.75, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop0=wp_sketch0.moveTo(1.0421052631578949, 0.0).lineTo(1.0421052631578949, 1.5).lineTo(0.0, 1.5).lineTo(0.0, 0.0).close()\nloop1=wp_sketch0.moveTo(0.5210526315789474, 0.1736842105263158).circle(0.04736842105263158)\nloop2=wp_sketch0.moveTo(0.5210526315789474, 1.3263157894736843).circle(0.04736842105263158)\nsolid0=wp_sketch0.add(loop0).add(loop1).add(loop2).extrude(0.546875)\nsolid=solid0\n# Generating a workplane for sketch 1\nwp_sketch1 = cq.Workplane(cq.Plane(cq.Vector(-0.1484375, 0.75, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop3=wp_sketch1.moveTo(0.0, -0.15394736842105264).threePointArc((0.15074013157894736, -0.3046875), (0.3014802631578947, -0.15394736842105264)).lineTo(0.3014802631578947, 0.0).lineTo(0.15074013157894736, 0.0).lineTo(0.0, 0.0).close()\nsolid1=wp_sketch1.add(loop3).extrude(0.4765625)\nsolid=solid.cut(solid1)\n# Generating a workplane for sketch 2\nwp_sketch2 = cq.Workplane(cq.Plane(cq.Vector(-0.1484375, -0.75, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop4=wp_sketch2.moveTo(0.15074013157894736, 0.0).lineTo(0.3014802631578947, 0.0).lineTo(0.3014802631578947, 0.15394736842105264).threePointArc((0.15074013157894736, 0.3046875), (0.0, 0.15394736842105264)).lineTo(0.0, 0.0).close()\nsolid2=wp_sketch2.add(loop4).extrude(0.4765625)\nsolid=solid.cut(solid2)\n"}
+{"question_id": 87756, "image": "00534824_0.png", "text": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words.", "category": "default", "ground_truth": "import cadquery as cq\n# Generating a workplane for sketch 0\nwp_sketch0 = cq.Workplane(cq.Plane(cq.Vector(-0.75, -0.453125, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop0=wp_sketch0.moveTo(1.5, 0.0).lineTo(1.5, 0.9157894736842106).lineTo(0.0, 0.9157894736842106).lineTo(0.0, 0.0).close()\nsolid0=wp_sketch0.add(loop0).extrude(0.21875)\nsolid=solid0\n# Generating a workplane for sketch 1\nwp_sketch1 = cq.Workplane(cq.Plane(cq.Vector(-0.75, -0.453125, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop1=wp_sketch1.moveTo(0.2501644736842105, 0.0).lineTo(0.2501644736842105, 0.9140625).lineTo(0.0, 0.9140625).lineTo(0.0, 0.0).close()\nsolid1=wp_sketch1.add(loop1).extrude(0.6484375)\nsolid=solid.union(solid1)\n# Generating a workplane for sketch 2\nwp_sketch2 = cq.Workplane(cq.Plane(cq.Vector(-0.5, -0.453125, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop2=wp_sketch2.moveTo(0.390625, 0.0).lineTo(0.390625, 0.28371710526315785).lineTo(0.0, 0.28371710526315785).lineTo(0.0, 0.0).close()\nsolid2=wp_sketch2.add(loop2).extrude(0.4296875)\nsolid=solid.union(solid2)\n# Generating a workplane for sketch 3\nwp_sketch3 = cq.Workplane(cq.Plane(cq.Vector(-0.5, 0.1953125, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop3=wp_sketch3.moveTo(0.38281250000000006, 0.0).lineTo(0.38281250000000006, 0.26192434210526316).lineTo(0.0, 0.26192434210526316).lineTo(0.0, 0.0).close()\nsolid3=wp_sketch3.add(loop3).extrude(0.4296875)\nsolid=solid.union(solid3)\n"}
+{"question_id": 156570, "image": "00955962_0.png", "text": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words.", "category": "default", "ground_truth": "import cadquery as cq\n# Generating a workplane for sketch 0\nwp_sketch0 = cq.Workplane(cq.Plane(cq.Vector(-0.7109375, 0.0, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop0=wp_sketch0.moveTo(0.7109375, 0.0).lineTo(0.7109375, 0.7109375).lineTo(0.561266447368421, 0.7109375).lineTo(0.561266447368421, 0.14967105263157895).lineTo(0.0, 0.14967105263157895).lineTo(0.0, 0.0).close()\nsolid0=wp_sketch0.add(loop0).extrude(0.75)\nsolid=solid0\n# Generating a workplane for sketch 1\nwp_sketch1 = cq.Workplane(cq.Plane(cq.Vector(-0.7109375, 0.0, 0.0), cq.Vector(1.0, 0.0, 0.0), cq.Vector(0.0, 0.0, 1.0)))\nloop1=wp_sketch1.moveTo(0.7109375, 0.0).lineTo(0.7109375, 0.7109375).lineTo(0.561266447368421, 0.7109375).lineTo(0.561266447368421, 0.14967105263157895).lineTo(0.0, 0.14967105263157895).lineTo(0.0, 0.0).close()\nsolid1=wp_sketch1.add(loop1).extrude(0.75)\nsolid=solid.union(solid1)\n"}
+{"question_id": 114829, "image": "00694405_0.png", "text": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words.", "category": "default", "ground_truth": "import cadquery as cq\n# Generating a workplane for sketch 0\nwp_sketch0 = cq.Workplane(cq.Plane(cq.Vector(0.0, 0.0, -0.078125), cq.Vector(1.0, 6.123233995736766e-17, -6.123233995736766e-17), cq.Vector(6.123233995736766e-17, -1.0, 6.123233995736766e-17)))\nloop0=wp_sketch0.moveTo(0.039473684210526314, 0.0).lineTo(0.039473684210526314, 0.05921052631578947).lineTo(0.29605263157894735, 0.05921052631578947).lineTo(0.29605263157894735, 0.0).lineTo(0.3289473684210526, 0.0).lineTo(0.3289473684210526, 0.05921052631578947).lineTo(0.5855263157894737, 0.05921052631578947).lineTo(0.5855263157894737, 0.0).lineTo(0.625, 0.0).lineTo(0.625, 0.07236842105263158).lineTo(0.0, 0.07236842105263158).lineTo(0.0, 0.0).close()\nsolid0=wp_sketch0.add(loop0).extrude(0.75)\nsolid=solid0\n"}
+=== /workspace/official_runs/results/cad_recode/inference_outputs/metrics.json ===
+[
+  {
+    "sample": "000",
+    "exec_ok": true,
+    "cd": 0.0005130286642875201,
+    "py_len": 371
+  },
+  {
+    "sample": "001",
+    "exec_ok": true,
+    "cd": 0.001732336328040083,
+    "py_len": 220
+  },
+  {
+    "sample": "002",
+    "exec_ok": true,
+    "cd": 0.0005399642792576319,
+    "py_len": 185
+  },
+  {
+    "sample": "003",
+    "exec_ok": false,
+    "cd": null,
+    "py_len": 578
+  },
+  {
+    "sample": "004",
+    "exec_ok": true,
+    "cd": 0.0006351294570483804,
+    "py_len": 559
+  }
+]=== /workspace/official_runs/results/cad_recode_mech2d_proxy3d/metrics.json ===
+[
+  {
+    "sample": "flange_drawing",
+    "status": "ok",
+    "seconds": 4.33,
+    "code_chars": 241
+  },
+  {
+    "sample": "hex_nut_drawing",
+    "status": "ok",
+    "seconds": 2.15,
+    "code_chars": 130
+  },
+  {
+    "sample": "l_bracket_drawing",
+    "status": "ok",
+    "seconds": 4.37,
+    "code_chars": 316
+  },
+  {
+    "sample": "spur_gear_drawing",
+    "status": "ok",
+    "seconds": 13.42,
+    "code_chars": 801
+  },
+  {
+    "sample": "stepped_shaft_drawing",
+    "status": "ok",
+    "seconds": 4.12,
+    "code_chars": 249
+  },
+  {
+    "sample": "t_bracket_orthographic",
+    "status": "ok",
+    "seconds": 3.46,
+    "code_chars": 253
+  }
+]=== /workspace/official_runs/results/cadrille/metrics.json ===
+{
+  "model": "Cadrille",
+  "samples": 5,
+  "syntax_ok": 5,
+  "exec_ok": 4,
+  "export_ok": 4,
+  "chamfer": [
+    0.0129502315602535,
+    0.02081722069305772,
+    0.015450443149250466,
+    0.029063453806194066
+  ],
+  "records": [
+    {
+      "sample": "000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766",
+      "prediction": "/workspace/official_runs/outputs/cadrille_webgt_pc_py/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766+0.py",
+      "syntax_ok": true,
+      "exec_ok": true,
+      "export_ok": true,
+      "error": "ModuleNotFoundError(\"No module named 'pyglet'\")",
+      "step": "/workspace/official_runs/results/cadrille/exports/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766_cadrille.step",
+      "stl": "/workspace/official_runs/results/cadrille/exports/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766_cadrille.stl",
+      "faces": 1028,
+      "watertight": true,
+      "chamfer": 0.0129502315602535,
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/validate_cadrille.py\", line 60, in <module>\n    render(pm,pred_png); render(gm,gt_png)\n    ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/validate_cadrille.py\", line 36, in render\n    scene=mesh.scene(); png=scene.save_image(resolution=(420,320), visible=True)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/scene/scene.py\", line 1066, in save_image\n    from ..viewer.windowed import render_scene\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/viewer/windowed.py\", line 14, in <module>\n    import pyglet\nModuleNotFoundError: No module named 'pyglet'\n"
+    },
+    {
+      "sample": "001_43f528fb-1cf9-0403-f87c-89ad92fcb66a",
+      "prediction": "/workspace/official_runs/outputs/cadrille_webgt_pc_py/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a+0.py",
+      "syntax_ok": true,
+      "exec_ok": true,
+      "export_ok": true,
+      "error": "ModuleNotFoundError(\"No module named 'pyglet'\")",
+      "step": "/workspace/official_runs/results/cadrille/exports/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a_cadrille.step",
+      "stl": "/workspace/official_runs/results/cadrille/exports/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a_cadrille.stl",
+      "faces": 1528,
+      "watertight": true,
+      "chamfer": 0.02081722069305772,
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/validate_cadrille.py\", line 60, in <module>\n    render(pm,pred_png); render(gm,gt_png)\n    ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/validate_cadrille.py\", line 36, in render\n    scene=mesh.scene(); png=scene.save_image(resolution=(420,320), visible=True)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/scene/scene.py\", line 1066, in save_image\n    from ..viewer.windowed import render_scene\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/viewer/windowed.py\", line 14, in <module>\n    import pyglet\nModuleNotFoundError: No module named 'pyglet'\n"
+    },
+    {
+      "sample": "002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4",
+      "prediction": "/workspace/official_runs/outputs/cadrille_webgt_pc_py/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4+0.py",
+      "syntax_ok": true,
+      "exec_ok": true,
+      "export_ok": true,
+      "error": "ModuleNotFoundError(\"No module named 'pyglet'\")",
+      "step": "/workspace/official_runs/results/cadrille/exports/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4_cadrille.step",
+      "stl": "/workspace/official_runs/results/cadrille/exports/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4_cadrille.stl",
+      "faces": 44,
+      "watertight": true,
+      "chamfer": 0.015450443149250466,
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/validate_cadrille.py\", line 60, in <module>\n    render(pm,pred_png); render(gm,gt_png)\n    ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/validate_cadrille.py\", line 36, in render\n    scene=mesh.scene(); png=scene.save_image(resolution=(420,320), visible=True)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/scene/scene.py\", line 1066, in save_image\n    from ..viewer.windowed import render_scene\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/viewer/windowed.py\", line 14, in <module>\n    import pyglet\nModuleNotFoundError: No module named 'pyglet'\n"
+    },
+    {
+      "sample": "003_483390ae-e220-3ad5-bef2-e7b4dceab6ca",
+      "prediction": "/workspace/official_runs/outputs/cadrille_webgt_pc_py/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca+0.py",
+      "syntax_ok": true,
+      "exec_ok": true,
+      "export_ok": true,
+      "error": "ModuleNotFoundError(\"No module named 'pyglet'\")",
+      "step": "/workspace/official_runs/results/cadrille/exports/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca_cadrille.step",
+      "stl": "/workspace/official_runs/results/cadrille/exports/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca_cadrille.stl",
+      "faces": 686,
+      "watertight": true,
+      "chamfer": 0.029063453806194066,
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/validate_cadrille.py\", line 60, in <module>\n    render(pm,pred_png); render(gm,gt_png)\n    ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/validate_cadrille.py\", line 36, in render\n    scene=mesh.scene(); png=scene.save_image(resolution=(420,320), visible=True)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/scene/scene.py\", line 1066, in save_image\n    from ..viewer.windowed import render_scene\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/viewer/windowed.py\", line 14, in <module>\n    import pyglet\nModuleNotFoundError: No module named 'pyglet'\n"
+    },
+    {
+      "sample": "004_03268468-a89c-ae45-89f1-65d64c461bc0",
+      "prediction": "/workspace/official_runs/outputs/cadrille_webgt_pc_py/004_03268468-a89c-ae45-89f1-65d64c461bc0+0.py",
+      "syntax_ok": true,
+      "exec_ok": false,
+      "export_ok": false,
+      "error": "StdFail_NotDone('GC_MakeArcOfCircle::Value() - no result')",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/validate_cadrille.py\", line 48, in <module>\n    ns={'cq':cq}; exec(code,ns); rec['exec_ok']=True\n                  ^^^^^^^^^^^^^\n  File \"<string>\", line 3, in <module>\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 375, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 867, in arc\n    val = Edge.makeThreePointArc(Vector(p1), Vector(p2), Vector(p3))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/occ_impl/shapes.py\", line 2616, in makeThreePointArc\n    ).Value()\n      ^^^^^^^\nOCP.OCP.StdFail.StdFail_NotDone: GC_MakeArcOfCircle::Value() - no result\n"
+    }
+  ]
+}=== /workspace/official_runs/results/lcnn/metrics.json ===
+{
+  "model": "LCNN",
+  "samples": 5,
+  "svg_outputs": 36,
+  "xml_valid": 30,
+  "records": [
+    {
+      "sample": "000_0000_00009254",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/000_0000_00009254-0.94.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/000_0000_00009254-0.94_comparison.png"
+    },
+    {
+      "sample": "000_0000_00009254",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/000_0000_00009254-0.95.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/000_0000_00009254-0.95_comparison.png"
+    },
+    {
+      "sample": "000_0000_00009254",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/000_0000_00009254-0.96.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/000_0000_00009254-0.96_comparison.png"
+    },
+    {
+      "sample": "000_0000_00009254",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/000_0000_00009254-0.97.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/000_0000_00009254-0.97_comparison.png"
+    },
+    {
+      "sample": "000_0000_00009254",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/000_0000_00009254-0.98.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/000_0000_00009254-0.98_comparison.png"
+    },
+    {
+      "sample": "000_0000_00009254",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/000_0000_00009254-0.99.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/000_0000_00009254-0.99_comparison.png"
+    },
+    {
+      "sample": "001_0000_00006588",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/001_0000_00006588-0.94.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/001_0000_00006588-0.94_comparison.png"
+    },
+    {
+      "sample": "001_0000_00006588",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/001_0000_00006588-0.95.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/001_0000_00006588-0.95_comparison.png"
+    },
+    {
+      "sample": "001_0000_00006588",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/001_0000_00006588-0.96.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/001_0000_00006588-0.96_comparison.png"
+    },
+    {
+      "sample": "001_0000_00006588",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/001_0000_00006588-0.97.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/001_0000_00006588-0.97_comparison.png"
+    },
+    {
+      "sample": "001_0000_00006588",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/001_0000_00006588-0.98.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/001_0000_00006588-0.98_comparison.png"
+    },
+    {
+      "sample": "001_0000_00006588",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/001_0000_00006588-0.99.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/001_0000_00006588-0.99_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/002_0000_00006004-0.94.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/002_0000_00006004-0.94_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/002_0000_00006004-0.95.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/002_0000_00006004-0.95_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/002_0000_00006004-0.96.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/002_0000_00006004-0.96_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/002_0000_00006004-0.97.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/002_0000_00006004-0.97_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/002_0000_00006004-0.98.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/002_0000_00006004-0.98_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/002_0000_00006004-0.99.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/002_0000_00006004-0.99_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/003_0000_00005082-0.94.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/003_0000_00005082-0.94_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/003_0000_00005082-0.95.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/003_0000_00005082-0.95_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/003_0000_00005082-0.96.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/003_0000_00005082-0.96_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/003_0000_00005082-0.97.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/003_0000_00005082-0.97_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/003_0000_00005082-0.98.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/003_0000_00005082-0.98_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/003_0000_00005082-0.99.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/003_0000_00005082-0.99_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/004_0000_00005083-0.94.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/004_0000_00005083-0.94_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/004_0000_00005083-0.95.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/004_0000_00005083-0.95_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/004_0000_00005083-0.96.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/004_0000_00005083-0.96_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/004_0000_00005083-0.97.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/004_0000_00005083-0.97_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/004_0000_00005083-0.98.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/004_0000_00005083-0.98_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/004_0000_00005083-0.99.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/004_0000_00005083-0.99_comparison.png"
+    }
+  ]
+}=== /workspace/official_runs/results/omnisvg/metrics.json ===
+{
+  "model": "OmniSVG",
+  "samples": 5,
+  "raw_svg": 9,
+  "xml_valid": 9,
+  "png_rendered": 9,
+  "records": [
+    {
+      "sample": "000_0000_00009254",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/000_0000_00009254.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/000_0000_00009254_candidate_1.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/000_0000_00009254_candidate_1_comparison.png"
+    },
+    {
+      "sample": "000_0000_00009254",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/000_0000_00009254.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/000_0000_00009254_candidate_2.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/000_0000_00009254_candidate_2_comparison.png"
+    },
+    {
+      "sample": "001_0000_00006588",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/001_0000_00006588.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/001_0000_00006588_candidate_1.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/001_0000_00006588_candidate_1_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/002_0000_00006004.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/002_0000_00006004_candidate_1.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/002_0000_00006004_candidate_1_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/002_0000_00006004.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/002_0000_00006004_candidate_2.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/002_0000_00006004_candidate_2_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/003_0000_00005082.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/003_0000_00005082_candidate_1.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/003_0000_00005082_candidate_1_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/003_0000_00005082.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/003_0000_00005082_candidate_2.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/003_0000_00005082_candidate_2_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/004_0000_00005083.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/004_0000_00005083_candidate_1.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/004_0000_00005083_candidate_1_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/004_0000_00005083.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/004_0000_00005083_candidate_2.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/004_0000_00005083_candidate_2_comparison.png"
+    }
+  ]
+}=== /workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/metrics.json ===
+[
+  {
+    "model": "CAD-Recode",
+    "sample": "flange_drawing",
+    "code": "/workspace/official_runs/results/cad_recode_mech2d_proxy3d/raw_outputs/flange_drawing.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/CAD_Recode/flange_drawing_comparison.png",
+    "exec_ok": true,
+    "stl_ok": true,
+    "step_ok": true,
+    "error": null,
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CAD_Recode/flange_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CAD_Recode/flange_drawing.step",
+    "chamfer_vs_proxy": 0.0003941118589123175
+  },
+  {
+    "model": "CAD-Recode",
+    "sample": "hex_nut_drawing",
+    "code": "/workspace/official_runs/results/cad_recode_mech2d_proxy3d/raw_outputs/hex_nut_drawing.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/CAD_Recode/hex_nut_drawing_comparison.png",
+    "exec_ok": true,
+    "stl_ok": true,
+    "step_ok": true,
+    "error": null,
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CAD_Recode/hex_nut_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CAD_Recode/hex_nut_drawing.step",
+    "chamfer_vs_proxy": 0.0005833624997317098
+  },
+  {
+    "model": "CAD-Recode",
+    "sample": "l_bracket_drawing",
+    "code": "/workspace/official_runs/results/cad_recode_mech2d_proxy3d/raw_outputs/l_bracket_drawing.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/CAD_Recode/l_bracket_drawing_comparison.png",
+    "exec_ok": true,
+    "stl_ok": true,
+    "step_ok": true,
+    "error": null,
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CAD_Recode/l_bracket_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CAD_Recode/l_bracket_drawing.step",
+    "chamfer_vs_proxy": 0.0003894829133820791
+  },
+  {
+    "model": "CAD-Recode",
+    "sample": "spur_gear_drawing",
+    "code": "/workspace/official_runs/results/cad_recode_mech2d_proxy3d/raw_outputs/spur_gear_drawing.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/CAD_Recode/spur_gear_drawing_comparison.png",
+    "exec_ok": false,
+    "stl_ok": false,
+    "step_ok": false,
+    "error": "File \"/workspace/official_runs/results/cad_recode_mech2d_proxy3d/raw_outputs/spur_gear_drawing.py\", line 3\n    r=w0.sketch().segment((-43,-25),(-35,-25)).arc((-34,-26),(-34,-27)).segment((-34,-36)).segment((-25,-36)).arc((-10,-41),(6,-41)).segment((-16,-38)).segment((-16,-36)).segment((-20,-36)).segment((-20,-32)).segment((-22,-32)).segment((-22,-31)).segment((-43,-26)).close().assemble().finalize().extrude(-11).union(w0.sketch().segment((-43,25),(-32,25)).arc((-49,-6),(-32,-36)).segment((-32,-27)).segment((-34,-27)).segment((-34,-25)).segment((-32,-25)).segment((-32,-23)).segment((-25,-23)).segment((-25,-25)).segment((-23,-25)).segment((-23,-27)).segment((-25,-27)).segment((-25,-36)).arc((-16,-41),(-6,-41)).segment((-1,-50)).import cadquery as cq\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ^^^^^^\nSyntaxError: invalid syntax",
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CAD_Recode/spur_gear_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CAD_Recode/spur_gear_drawing.step",
+    "chamfer_vs_proxy": null
+  },
+  {
+    "model": "CAD-Recode",
+    "sample": "stepped_shaft_drawing",
+    "code": "/workspace/official_runs/results/cad_recode_mech2d_proxy3d/raw_outputs/stepped_shaft_drawing.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/CAD_Recode/stepped_shaft_drawing_comparison.png",
+    "exec_ok": false,
+    "stl_ok": false,
+    "step_ok": false,
+    "error": "File \"/workspace/official_runs/results/cad_recode_mech2d_proxy3d/raw_outputs/stepped_shaft_drawing.py\", line 2\n    w0=cq.Workplane('XY',origin=(0, cadquery as cq\n                                             ^^\nSyntaxError: invalid syntax",
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CAD_Recode/stepped_shaft_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CAD_Recode/stepped_shaft_drawing.step",
+    "chamfer_vs_proxy": null
+  },
+  {
+    "model": "CAD-Recode",
+    "sample": "t_bracket_orthographic",
+    "code": "/workspace/official_runs/results/cad_recode_mech2d_proxy3d/raw_outputs/t_bracket_orthographic.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/CAD_Recode/t_bracket_orthographic_comparison.png",
+    "exec_ok": true,
+    "stl_ok": true,
+    "step_ok": true,
+    "error": null,
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CAD_Recode/t_bracket_orthographic.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CAD_Recode/t_bracket_orthographic.step",
+    "chamfer_vs_proxy": 0.0002622354413682312
+  },
+  {
+    "model": "Cadrille",
+    "sample": "flange_drawing",
+    "code": "/workspace/official_runs/results/cadrille_mech2d_proxy3d_official/raw_outputs/flange_drawing+0.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/Cadrille/flange_drawing_comparison.png",
+    "exec_ok": false,
+    "stl_ok": false,
+    "step_ok": false,
+    "error": "OCP.OCP.StdFail.StdFail_NotDone: GC_MakeArcOfCircle::Value() - no result",
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Cadrille/flange_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Cadrille/flange_drawing.step",
+    "chamfer_vs_proxy": null
+  },
+  {
+    "model": "Cadrille",
+    "sample": "hex_nut_drawing",
+    "code": "/workspace/official_runs/results/cadrille_mech2d_proxy3d_official/raw_outputs/hex_nut_drawing+0.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/Cadrille/hex_nut_drawing_comparison.png",
+    "exec_ok": false,
+    "stl_ok": false,
+    "step_ok": false,
+    "error": "OCP.OCP.StdFail.StdFail_NotDone: GC_MakeArcOfCircle::Value() - no result",
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Cadrille/hex_nut_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Cadrille/hex_nut_drawing.step",
+    "chamfer_vs_proxy": null
+  },
+  {
+    "model": "Cadrille",
+    "sample": "l_bracket_drawing",
+    "code": "/workspace/official_runs/results/cadrille_mech2d_proxy3d_official/raw_outputs/l_bracket_drawing+0.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/Cadrille/l_bracket_drawing_comparison.png",
+    "exec_ok": true,
+    "stl_ok": true,
+    "step_ok": true,
+    "error": null,
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Cadrille/l_bracket_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Cadrille/l_bracket_drawing.step",
+    "chamfer_vs_proxy": 0.14572875168270072
+  },
+  {
+    "model": "Cadrille",
+    "sample": "spur_gear_drawing",
+    "code": "/workspace/official_runs/results/cadrille_mech2d_proxy3d_official/raw_outputs/spur_gear_drawing+0.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/Cadrille/spur_gear_drawing_comparison.png",
+    "exec_ok": true,
+    "stl_ok": true,
+    "step_ok": true,
+    "error": null,
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Cadrille/spur_gear_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Cadrille/spur_gear_drawing.step",
+    "chamfer_vs_proxy": 0.2846427434615366
+  },
+  {
+    "model": "Cadrille",
+    "sample": "stepped_shaft_drawing",
+    "code": "/workspace/official_runs/results/cadrille_mech2d_proxy3d_official/raw_outputs/stepped_shaft_drawing+0.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/Cadrille/stepped_shaft_drawing_comparison.png",
+    "exec_ok": false,
+    "stl_ok": false,
+    "step_ok": false,
+    "error": "OCP.OCP.StdFail.StdFail_NotDone: GC_MakeArcOfCircle::Value() - no result",
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Cadrille/stepped_shaft_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Cadrille/stepped_shaft_drawing.step",
+    "chamfer_vs_proxy": null
+  },
+  {
+    "model": "Cadrille",
+    "sample": "t_bracket_orthographic",
+    "code": "/workspace/official_runs/results/cadrille_mech2d_proxy3d_official/raw_outputs/t_bracket_orthographic+0.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/Cadrille/t_bracket_orthographic_comparison.png",
+    "exec_ok": true,
+    "stl_ok": true,
+    "step_ok": true,
+    "error": null,
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Cadrille/t_bracket_orthographic.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Cadrille/t_bracket_orthographic.step",
+    "chamfer_vs_proxy": 0.025836631447559176
+  },
+  {
+    "model": "Zero-To-CAD",
+    "sample": "flange_drawing",
+    "code": "/workspace/official_runs/results/zero_to_cad_mech2d_proxy3d/raw_outputs/flange_drawing.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/Zero_To_CAD/flange_drawing_comparison.png",
+    "exec_ok": false,
+    "stl_ok": false,
+    "step_ok": false,
+    "error": "OCP.OCP.StdFail.StdFail_NotDone: BRep_API: command not done",
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Zero_To_CAD/flange_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Zero_To_CAD/flange_drawing.step",
+    "chamfer_vs_proxy": null
+  },
+  {
+    "model": "Zero-To-CAD",
+    "sample": "hex_nut_drawing",
+    "code": "/workspace/official_runs/results/zero_to_cad_mech2d_proxy3d/raw_outputs/hex_nut_drawing.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/Zero_To_CAD/hex_nut_drawing_comparison.png",
+    "exec_ok": true,
+    "stl_ok": true,
+    "step_ok": true,
+    "error": null,
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Zero_To_CAD/hex_nut_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Zero_To_CAD/hex_nut_drawing.step",
+    "chamfer_vs_proxy": 0.014750343525209804
+  },
+  {
+    "model": "Zero-To-CAD",
+    "sample": "l_bracket_drawing",
+    "code": "/workspace/official_runs/results/zero_to_cad_mech2d_proxy3d/raw_outputs/l_bracket_drawing.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/Zero_To_CAD/l_bracket_drawing_comparison.png",
+    "exec_ok": true,
+    "stl_ok": true,
+    "step_ok": true,
+    "error": null,
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Zero_To_CAD/l_bracket_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Zero_To_CAD/l_bracket_drawing.step",
+    "chamfer_vs_proxy": 0.09417032696289283
+  },
+  {
+    "model": "Zero-To-CAD",
+    "sample": "spur_gear_drawing",
+    "code": "/workspace/official_runs/results/zero_to_cad_mech2d_proxy3d/raw_outputs/spur_gear_drawing.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/Zero_To_CAD/spur_gear_drawing_comparison.png",
+    "exec_ok": true,
+    "stl_ok": true,
+    "step_ok": true,
+    "error": null,
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Zero_To_CAD/spur_gear_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Zero_To_CAD/spur_gear_drawing.step",
+    "chamfer_vs_proxy": 0.0006345429080944472
+  },
+  {
+    "model": "Zero-To-CAD",
+    "sample": "stepped_shaft_drawing",
+    "code": "/workspace/official_runs/results/zero_to_cad_mech2d_proxy3d/raw_outputs/stepped_shaft_drawing.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/Zero_To_CAD/stepped_shaft_drawing_comparison.png",
+    "exec_ok": true,
+    "stl_ok": true,
+    "step_ok": true,
+    "error": null,
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Zero_To_CAD/stepped_shaft_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Zero_To_CAD/stepped_shaft_drawing.step",
+    "chamfer_vs_proxy": 0.16258110615919297
+  },
+  {
+    "model": "Zero-To-CAD",
+    "sample": "t_bracket_orthographic",
+    "code": "/workspace/official_runs/results/zero_to_cad_mech2d_proxy3d/raw_outputs/t_bracket_orthographic.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/Zero_To_CAD/t_bracket_orthographic_comparison.png",
+    "exec_ok": true,
+    "stl_ok": true,
+    "step_ok": true,
+    "error": null,
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Zero_To_CAD/t_bracket_orthographic.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/Zero_To_CAD/t_bracket_orthographic.step",
+    "chamfer_vs_proxy": 0.05958524546086052
+  },
+  {
+    "model": "CADReasoner",
+    "sample": "flange_drawing",
+    "code": "/workspace/official_runs/results/cadreasoner_mech2d_proxy3d_official/raw_outputs/cadreasoner_stl/1/flange_drawing/pred0.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/CADReasoner/flange_drawing_comparison.png",
+    "exec_ok": false,
+    "stl_ok": false,
+    "step_ok": false,
+    "error": "File \"/workspace/official_runs/results/cadreasoner_mech2d_proxy3d_official/raw_outputs/cadreasoner_stl/1/flange_drawing/pred0.py\", line 1\n    \ufffd\u0644UIAlertAction\u05d9\u05e8\u05d9\u05e8\u62db\u80a1\u4e66 centsUIAlertAction\u4e9a\u9a6c\u900a\u05d9\u05e8\u05d9\u05e8departureday\u4e9a\u9a6c\u900a\u4e9a\u9a6c\u900aba\u043b\u043e\u0436\u0435\u043d\u0438\u044f\u6710babaarmadepartureday neuroscience cents juvenile\u043b\u043e\u0436\u0435\u043d\u0438\u044f neuroscience_Dba\u043b\u043e\u0436\u0435\u043d\u0438\u044f\u043b\u043e\u0436\u0435\u043d\u0438\u044fbaba\u65e5\u62a5\u9053ba\u6f47\u6d12 metaph\u6f47\u6d12departureday neuroscienceba Actual \u043e\u0440\u0433\u0430\u043d\u0438\u0437\u043c.xr.xr.xrdeparturedaydeparturedayba richt.xr\u1802 DiveBOVE\u043b\u043e\u0436\u0435\u043d\u0438\u044farma standdeparturedayBOVEdeparturedayBOVE ISO\u05d9\u05e8\u4e9a\u9a6c\u900a juvenile\u05d9\u05e8 ISOdepartureday\u4e9a\u9a6c\u900aba\u043b\u043e\u0436\u0435\u043d\u0438\u044f neuroscience\u6f47\u6d12\u05d9\u05e8departuredayBOVE_Dba']],\n    ^\nSyntaxError: invalid syntax",
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CADReasoner/flange_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CADReasoner/flange_drawing.step",
+    "chamfer_vs_proxy": null
+  },
+  {
+    "model": "CADReasoner",
+    "sample": "hex_nut_drawing",
+    "code": "/workspace/official_runs/results/cadreasoner_mech2d_proxy3d_official/raw_outputs/cadreasoner_stl/1/hex_nut_drawing/pred0.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/CADReasoner/hex_nut_drawing_comparison.png",
+    "exec_ok": false,
+    "stl_ok": false,
+    "step_ok": false,
+    "error": "File \"/workspace/official_runs/results/cadreasoner_mech2d_proxy3d_official/raw_outputs/cadreasoner_stl/1/hex_nut_drawing/pred0.py\", line 1\n    .xr\ud835\udc6doperands\u1ec9nh \u0645\u0648\u062c\u0648\u062f \u0645\u0648\u062c\u0648\u062fgaard\u4ea4\u901a\u67a2\u7ebd raindeparturedayba \u0645\u0648\u062c\u0648\u062fba standba\u30d7\u30ed\u30b8\u30a7\u0633\u0644ba\u8d70\u8fc7departureday Erdogandepartureday.xr\u30d7\u30ed\u30b8\u30a7departuredaybaba\ua994.xr\u30d7\u30ed\u30b8\u30a7 \ucc98\uc74cbababa-West\ua994.xr\u30d7\u30ed\u30b8\u30a7 raindepartureday Symdepartureday\u30d7\u30ed\u30b8\u30a7\ud835\udc6d.xr\u30d7\u30ed\u30b8\u30a7\ud835\udc6d.xr\u30d7\u30ed\u30b8\u30a7\ufbda groot groot\u3313.xr\u30d7\u30ed\u30b8\u30a7departuredayarmadepartureday\u30d7\u30ed\u30b8\u30a7\u30d7\u30ed\u30b8\u30a7\ud835\udc6d.xr\ud835\udc6d.xr\u30d7\u30ed\u30b8\u30a7\u8d70\u8fc7departureday.xr raindeparturedaybaba-West\u8d70\u8fc7babababa\u8d70\u8fc7departureday.xr\ufbda.xr\ud835\udc6d-Westbababababababababababababababababababababababababababababababababa\ufffd \u00fcniversite\u67e5\u660e MILbabahealthbabaBUMbabababa-Westbababababababababababababababababababababababa-Westdeparturedaybababa DividerdeparturedaybaBUMbabahealthbabaBUMdepartureday\u05de\u05d9\u05ea\u05d9Nibababa standbabaBUMbabaBUM\u8d70\u8fc7bababababababababababababa-Westba superstarbabaBUMbaba standUIAlertAction(getApplicationContext Pricesipherals\u4ea4\u901a\u67a2\u7ebd SmallbaBUMbababababababababababa-West \ucc98\uc74cbabaBUM \ucc98\uc74cbabaBUMbabaBUMbabaBUM\u05de\u05d9\u05ea\u05d9 DivebabaBUM \ucc98\uc74cbababaBUMbabaBUMbababababababababababababababadepartureday attributionUIAlertActionbabaBUMbababababababa\ufffd\u1802babaBUMbababaBUMdeparturedaytain DivebababaBUMdepartureday\u05de\u05d9\u05ea\u05d9wi\u015bciebababaBUMdepartureday\ufffdtainbabaBUMdepartureday\ufffdtainbabaBUM DivebabababababababababababababadeparturedaytainbabababababababababababababababababababababababababababababababaBUMdepartureday Divebaba\u043b\u043e\u0436\u0435\u043d\u0438\u044f \ucc98\uc74cbaba\u043b\u043e\u0436\u0435\u043d\u0438\u044f\u05de\u05d9\u05ea\u05d9tainbaba Actualbababababababababababababababababababababababababababababababababababababababababababa-West-West-Westba \u0645\u0648\u062c\u0648\u062fba \ucc98\uc74cbababaBUMdepartureday \ucc98\uc74cbaba\u043b\u043e\u0436\u0435\u043d\u0438\u044f neurosciencebababa\u043b\u043e\u0436\u0435\u043d\u0438\u044f\u05de\u05d9\u05ea\u05d9ipheralstain polygons polygonsUIAlertActionBOVEbaBUMdeparturedaydeparturedaybaDEST.xr\u1802 Diveba \ucc98\uc74cbababaBUMdepartureday(\"|departureday(\"|babaBUMdepartureday Divebababa\u043b\u043e\u0436\u0435\u043d\u0438\u044f neurosciencebababababababababababababa(\"|UIAlertActionbababababababababa \ucc98\uc74cbababababa \ucc98\uc74cbababababababababa \ucc98\uc74cbabaBUMdepartureday Diveba\u05d9\u05e8babaBUMba Diveba\u05d9\u05e8baUIAlertActionBOVE DiveUIAlertAction\u05d9\u05e8\u05d9\u05e8ba DivebaBOVEUIAlertActionBOVEUIAlertActionBOVE DiveUIAlertActionBOVEbabaBUM \u0645\u0627\u064a\u0648UIAlertAction \ucc98\uc74cbababababababa \ucc98\uc74cbaba \ucc98\uc74cbababa \ucc98\uc74cUIAlertAction\u05d9\u05e8\u05d9\u05e8UIAlertAction\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8UIAlertAction\u05e7\u05dc\u05d9BOVEbabaBUMropaBOVE DiveBOVE Dive\u751f\u6001\u7cfb\u7edf juvenileba\u05d9\u05e8ba\u05d9\u05e8BOVE DiveBOVEBOVE\u05de\u05d9\u05ea\u05d9BOVEparticle fadeIn\u751f\u6001\u7cfb\u7edfbabaBUMdeparturedayBOVE Diveba DiveBOVE juvenileBOVE fadeIn\u751f\u6001\u7cfb\u7edfbaba NULL standUIAlertAction\u05d9\u05e8 anv polygonsUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8\u6625\u5929\u77eb\u6b63 juvenile polygonsbababaBUM DivebabaBUMUIAlertAction\u05d9\u05e8\u02f3\u05de\u05d9\u05ea\u05d9vere\u751f\u6001\u7cfb\u7edf polygonsbababa.xr \u0e02\u0e13\u0e30\u0e17\u0e35\u0e48 \u043e\u0440\u0433\u0430\u043d\u0438\u0437\u043c\u6625\u5929 polygons Divedepartureday\u05d9\u05e8\u8d70\u8fc7 polygons polygonsBOVE Diveba\u05d9\u05e8baba\u51fa\u5dee\u05d9\u05e8 polygons Piper \ucc98\uc74cba\u51fa\u5dee\u05d9\u05e8.xr\u1802 Dive\u6625\u5929 DivebaBOVE DiveBOVE Actual \ucc98\uc74cbababa\u043b\u043e\u0436\u0435\u043d\u0438\u044f\u6710 DivebabaBUM.panel Dive\u6625\u5929BOVE juvenilebabaBUM DivebabababaFailure\u56db\u65b9 Dive \u00fcniversite \u00fcniversitebaba\u8d70\u8fc7ookeeper \u0645\u0648\u062c\u0648\u062fbaba.xrdeparturedaydepartureday\u6625\u5929 Dive\u6625\u5929BOVE juvenileBOVE Diveba.weights\u05d9\u05e8ba Divebaba\u043b\u043e\u0436\u0435\u043d\u0438\u044f.xr\u1802 fk fk \u0645\u0627\u064a\u0648departuredayBOVE\u751f\u6001\u7cfb\u7edf\u751f\u6001\u7cfb\u7edfBOVE fadeIn\u751f\u6001\u7cfb\u7edf.xr\u1802departureday\u062a\u064a\u0646 Divebababa\u043b\u043e\u0436\u0435\u043d\u0438\u044f neuroscienceBOVEropaBOVEipheralsBOVE DiveBOVEBOVE\u3313 neuroscienceBOVE Divebaba.weightsdepartureday neuroscienceBOVEMoBOVE Diveba \ucc98\uc74c fk\u770b\u8d77\u6765\u6625\u5929 Diveba.xr                                                   BOVE Diveba Diveba DiveBOVEBOVE Diveba DiveBOVE juvenile\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8ba\u05d9\u05e8UIAlertActionBOVE juvenileBOVE DiveBOVE fadeInBOVE fadeIn\u751f\u6001\u7cfb\u7edfBOVEBOVE juvenile DiveBOVEparticle fadeInBOVEookeeper \ucc98\uc74cbaba\u043b\u043e\u0436\u0435\u043d\u0438\u044f Diveba\u05d9\u05e8ba Dive\u6f47\u6d12\u05d9\u05e8UIAlertActionBOVE DiveBOVE DiveBOVEBOVE fadeInBOVE fadeInBOVE fadeInBOVE fadeInBOVE fadeIn\u751f\u6001\u7cfb\u7edf\u043b\u043e\u0436\u0435\u043d\u0438\u044f neuroscienceUIAlertAction\u6f47\u6d12departureday\u6f47\u6d12departureday\u6f47\u6d12departuredaydepartureday Diveba\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8UIAlertAction\u80ab \ucc98\uc74cba DivedeparturedayBOVE fadeIn\u751f\u6001\u7cfb\u7edf polygonsBOVE fadeInBOVEparticle(MPI\u6f47\u6d12babababababababababababababababababababababababa\u043b\u043e\u0436\u0435\u043d\u0438\u044f neuroscienceBOVE DiveBOVE fadeInBOVEsenseBOVE DiveBOVE fadeIn\u751f\u6001\u7cfb\u7edf\u751f\u6001\u7cfb\u7edfUIAlertActionBOVE\u043b\u043e\u0436\u0435\u043d\u0438\u044f neuroscience \ub118\uc5b4UIAlertActionUIAlertActionUIAlertAction Divebaba\u043b\u043e\u0436\u0435\u043d\u0438\u044f\u6710UIAlertActionBOVE DiveBOVEvereBOVE\u751f\u6001\u7cfb\u7edf DiveBOVE fadeInBOVE fadeIn\u751f\u6001\u7cfb\u7edf polygonsBOVE fadeIn\u751f\u6001\u7cfb\u7edf\u05d9\u05e8departureday\ud835\udc6ddepartureday\u6f47\u6d12departuredaydepartureday neuroscience\u751f\u6001\u7cfb\u7edfUIAlertAction DiveBOVE fadeIn.xrdepartureday\ufffdBOVEarma Dive DiveBOVEdepartureday neuroscienceUIAlertActionUIAlertAction\u05d9\u05e8departuredayBOVE DiveBOVE fadeInBOVE fadeIn\u751f\u6001\u7cfb\u7edf\u1802 DiveBOVE fadeInBOVEvereBOVEBOVEvere\u751f\u6001\u7cfb\u7edf\u1802 DiveBOVE DiveBOVE fadeInBOVE juveniledeparturedayBOVE DiveBOVE DiveBOVE\u751f\u6001\u7cfb\u7edf Downloads necklaceUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertAction fk \ucc98\uc74c neuroscience \ucc98\uc74c \ucc98\uc74c neuroscience \ub118\uc5b4UIAlertActionBOVEUIAlertAction polygonsUIAlertAction Dive fk\u751f\u6001\u7cfb\u7edfUIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertActionUIAlertActionBOVEUIAlertAction Dive\u501f\u6b3e\u6f47\u6d12departuredaybaba\u043b\u043e\u0436\u0435\u043d\u0438\u044f neuroscienceUIAlertActionUIAlertActionUIAlertAction Diveba\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertActionBOVEUIAlertActionBOVEUIAlertActionBOVE\u751f\u6001\u7cfb\u7edf\u1802BOVEUIAlertActionBOVE\u043b\u043e\u0436\u0435\u043d\u0438\u044fUIAlertActionBOVEUIAlertActionBOVEUIAlertActionBOVEUIAlertActionBOVEUIAlertActionBOVEUIAlertActionBOVE fadeIn\u751f\u6001\u7cfb\u7edf\u1802 DiveUIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertActionUIAlertActionUIAlertActionUIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertActionBOVEUIAlertActionBOVE NULL\u751f\u6001\u7cfb\u7edf\u624dUIAlertAction\u05d9\u05e8UIAlertAction DiveUIAlertActionBOVE \u05d4\u05d7\u05d3\u05e9\u05d4UIAlertAction\u05d9\u05e8\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertActionBOVEUIAlertAction DiveBOVEUIAlertActionBOVEUIAlertActionBOVEUIAlertActionBOVE juvenileBOVEUIAlertActionBOVE fadeInUIAlertAction\u05d9\u05e8UIAlertAction Dive\u501f\u6b3e\u05d9\u05e8\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction DiveUIAlertActionBOVE fadeInBOVE fadeInBOVEparticle \u00fe \u00fe juvenileUIAlertActionBOVE fadeInUIAlertAction\u05d9\u05e8UIAlertActionBOVEUIAlertActionBOVEUIAlertActionBOVE fadeInBOVE fadeInBOVE fadeInBOVEparticle fadeInBOVE fadeInBOVE \u00fe fadeInBOVE fadeInBOVE fadeInBOVE fadeInBOVEparticle\u6f47\u6d12UIAlertAction\u6f47\u6d12UIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionBOVEparticle fadeInBOVE fadeInBOVE fadeIn\u751f\u6001\u7cfb\u7edf\u05d9\u05e8UIAlertActionBOVE fadeInUIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertActionBOVE fadeInUIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertActionBOVE fadeInUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionBOVE fadeInBOVE fadeInUIAlertActionUIAlertActionUIAlertActionBOVEUIAlertAction DiveUIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertActionBOVE\u6f47\u6d12UIAlertActionUIAlertActionBOVE\u6f47\u6d12UIAlertActionUIAlertActionUIAlertActionBOVEUIAlertActionBOVEUIAlertActionBOVEUIAlertActionBOVEUIAlertActionBOVEUIAlertActionBOVEUIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertActionBOVE NULLUIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertActionUIAlertActionUIAlertActionUIAlertActionBOVEUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertAction\u05d9\u05e8UIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionBOVEUIAlertActionBOVE fadeInUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertAction neuroscienceUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionBOVE\u6f47\u6d12UIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertAction\u6710UIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertAction\u6710 Pricesdepartureday grease\u751f\u6001\u7cfb\u7edfUIAlertActionBOVEUIAlertActionUIAlertActionUIAlertAction fadeInUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertActionUIAlertAction\n                                                                                                                                                                                                                                            ^\nSyntaxError: invalid character '\u3313' (U+3313)",
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CADReasoner/hex_nut_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CADReasoner/hex_nut_drawing.step",
+    "chamfer_vs_proxy": null
+  },
+  {
+    "model": "CADReasoner",
+    "sample": "l_bracket_drawing",
+    "code": "/workspace/official_runs/results/cadreasoner_mech2d_proxy3d_official/raw_outputs/cadreasoner_stl/1/l_bracket_drawing/pred0.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/CADReasoner/l_bracket_drawing_comparison.png",
+    "exec_ok": false,
+    "stl_ok": false,
+    "step_ok": false,
+    "error": "File \"/workspace/official_runs/results/cadreasoner_mech2d_proxy3d_official/raw_outputs/cadreasoner_stl/1/l_bracket_drawing/pred0.py\", line 1\n    .xr\ud835\udc6d paranormal paranormal paranormal paranormal paranormal paranormal paranormalba\u7684\u6240\u6709ba\u7684\u6240\u6709baBUMba giorn\u1802armabaBUM \u00fcniversite paranormalba-WestbaBUM rain']],\n                                                                                                            ^\nSyntaxError: invalid character '\u1802' (U+1802)",
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CADReasoner/l_bracket_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CADReasoner/l_bracket_drawing.step",
+    "chamfer_vs_proxy": null
+  },
+  {
+    "model": "CADReasoner",
+    "sample": "spur_gear_drawing",
+    "code": "/workspace/official_runs/results/cadreasoner_mech2d_proxy3d_official/raw_outputs/cadreasoner_stl/1/spur_gear_drawing/pred0.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/CADReasoner/spur_gear_drawing_comparison.png",
+    "exec_ok": false,
+    "stl_ok": false,
+    "step_ok": false,
+    "error": "File \"/workspace/official_runs/results/cadreasoner_mech2d_proxy3d_official/raw_outputs/cadreasoner_stl/1/spur_gear_drawing/pred0.py\", line 1\n    .xr\ud835\udc6dhealth \ucc98\uc74c grease \ucc98\uc74c CAPbaomalybadeparturedaydeparturedaydeparturedayba\u67e5\u660ehealthbahealth lingbabahealth \ucc98\uc74cbabadeparturedaybahealth.Product \u043f\u043e\u0434\u0445\u043e\u0434babadepartureday.xr metaph metaph metaph metaph metaph metaph metaph \u0631\u062f\ua994.xr\ud835\udc6d\ud835\udc6d\ud835\udc6d.xr\ud835\udc6d.xrPASSWORDdepartureday\u30d7\u30ed\u30b8\u30a7\u6df1\u52a0\u5de5baba\u6df1\u52a0\u5de5bababahealthhealthdepartureday\u6df1\u52a0\u5de5SDK\u8d70\u8fc7bahealth \u0645\u0648\u062c\u0648\u062fbababa-West \ucc98\uc74cbababababababababababababababababababababababababababababababababababababahealthbababababababababababa\ufffddeparturedaydepartureday\"]').\u67e5\u660ebabababababababababababababababababa superstar vazge\u00e7babaipheralsipherals\"]').\ud835\udc6d\ud835\udc6d\ud835\udc6d_SLbabababababababababababababababa\ufffd\u8001\u65e7\u1802healthbababahealth\"]').:\n                                                                                                                                                                                                                                                                                                                                                                                                                                                      ^\nSyntaxError: invalid character '\ufffd' (U+FFFD)",
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CADReasoner/spur_gear_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CADReasoner/spur_gear_drawing.step",
+    "chamfer_vs_proxy": null
+  },
+  {
+    "model": "CADReasoner",
+    "sample": "stepped_shaft_drawing",
+    "code": "/workspace/official_runs/results/cadreasoner_mech2d_proxy3d_official/raw_outputs/cadreasoner_stl/1/stepped_shaft_drawing/pred0.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/CADReasoner/stepped_shaft_drawing_comparison.png",
+    "exec_ok": false,
+    "stl_ok": false,
+    "step_ok": false,
+    "error": "File \"/workspace/official_runs/results/cadreasoner_mech2d_proxy3d_official/raw_outputs/cadreasoner_stl/1/stepped_shaft_drawing/pred0.py\", line 1\n    .xr\ud835\udc6d paranormal paranormal paranormalipheralsarma paranormal paranormal paranormalipherals superstaripherals paranormal paranormal)):\n                                                                                                                                      ^\nSyntaxError: unmatched ')'",
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CADReasoner/stepped_shaft_drawing.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CADReasoner/stepped_shaft_drawing.step",
+    "chamfer_vs_proxy": null
+  },
+  {
+    "model": "CADReasoner",
+    "sample": "t_bracket_orthographic",
+    "code": "/workspace/official_runs/results/cadreasoner_mech2d_proxy3d_official/raw_outputs/cadreasoner_stl/1/t_bracket_orthographic/pred0.py",
+    "panel": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/comparison_panels/CADReasoner/t_bracket_orthographic_comparison.png",
+    "exec_ok": false,
+    "stl_ok": false,
+    "step_ok": false,
+    "error": "File \"/workspace/official_runs/results/cadreasoner_mech2d_proxy3d_official/raw_outputs/cadreasoner_stl/1/t_bracket_orthographic/pred0.py\", line 1\n    .xr\ud835\udc6d paranormal paranormal paranormalbaarma\u0410\u0417ba \u0645\u0648\u062c\u0648\u062fba superstarbaba-Westdepartureday superstarbahealthbahealthhealth\u73b2bahealthdepartureday paranormalba\ua994.xr\ufbda.xr\u30d7\u30ed\u30b8\u30a7baba-West\ufbda\ufbda metaph \u00fcniversite metaph\u8d70\u8fc7babababababa\ufffd.xrPASSWORDdepartureday.xr \u0645\u0648\u062c\u0648\u062fbaba.xr\ud835\udc6d metaph\u67e5\u660e \u0645\u0648\u062c\u0648\u062f \ucc98\uc74cbaba-West\u8d70\u8fc7babababababa-West\ufffd.xr.xr\u30d7\u30ed\u30b8\u30a7 metaphbabababababababababababababababahealth \u0645\u0648\u062c\u0648\u062f \u0645\u0648\u062c\u0648\u062f \u0645\u0648\u062c\u0648\u062f \u0645\u0648\u062c\u0648\u062fhealthbabababababababababababababababababa\ufffd \u00fcniversite\u67e5\u660e superstarbabababababababababa\ufffd\"]'). Symbababababababababababababababa\ufffd\ufffd\ufffdtributebaba\u67e5\u660ebababababababababababababababababababababababa\ufffddeparturedaybabaBUMbabababahealth \ucc98\uc74cbabababababababababamqbabababa\ufffd\u6710babababa\ufffddeparturedaygaardbabababababababababa\ufffd \ucc98\uc74cbababababababababababa\ufffd \ucc98\uc74cbababahealthhealth NULL necklace \ucc98\uc74cbababa-West \ucc98\uc74cbabababababababababa\ufffd\u6710bababa\ufffd \u0645\u0648\u062c\u0648\u062fbabababa\ufffd\u1802babababababa\ufffd\u6840babababababababa\ufffddeparturedaydeparturedaybabababababababababa\ufffddeparturedaybabaBUMbabaBUMbababaBUM Divebabababababababababababababadeparturedaybabababababababababababa\ufffdbabababaBUMbababababababababababababababaBUMdeparturedayhealthbaba\u043b\u043e\u0436\u0435\u043d\u0438\u044fhealth_mentbabababababa Actualbababababababababababababababa\u51fa\u5deebababababababababababababababababababababababababababa(\"|\u51fa\u5deedepartureday \ucc98\uc74cbababababababababababababababa\u51fa\u5deebaba \ucc98\uc74cbababababababababababababa(\"|ba\ufffd \ucc98\uc74c \ucc98\uc74cbabababababadeparturedaydeparturedaydeparturedaydeparturedayba\u51fa\u5deebabaBUMdepartureday(\"|ba \ucc98\uc74cbabaBUMdeparturedaybaDESTgaard \u0e02\u0e13\u0e30\u0e17\u0e35\u0e48baDESThealthbababababababababababababababababababababa \ucc98\uc74cbaba \ucc98\uc74cbaba \ucc98\uc74cbababaBUMdeparturedaybaDESTgaardipheralsbaipherals Divebabaipherals DivebabaBUMdepartureday \ucc98\uc74cbaipherals Diveba Divebabaipherals Divebaba\u043b\u043e\u0436\u0435\u043d\u0438\u044fdepartureday.xr\u5929\u7a7a_SUFFIX \ucc98\uc74cbaba \ucc98\uc74cba \ucc98\uc74cipheralsUIAlertAction Diveba Diveba \ucc98\uc74cbaipherals Diveba Diveba Diveba Diveba Diveba Diveba Diveba Dive\u751f\u6001\u7cfb\u7edf\u05d9\u05e8UIAlertAction\u05d9\u05e8UIAlertAction Diveba DiveBOVE Diveba DiveUIAlertAction\u751f\u6001\u7cfb\u7edf polygons Dive DiveBOVE DiveBOVE SmallBOVE\u4e0d\u6765departureday\u05de\u05d9\u05ea\u05d9wi\u015bcie Divebababababa \ucc98\uc74cbaba \ucc98\uc74cUIAlertAction\u05de\u05d9\u05ea\u05d9\u05de\u05d9\u05ea\u05d9 DivebabahealthLOCALbababababa \ucc98\uc74c Diveba \ucc98\uc74cbaipherals Diveba \ucc98\uc74cba \ucc98\uc74c \ucc98\uc74cBreak                                                    fart Diveba Diveba.xr.xr\u1802istrar Divebaba\u043b\u043e\u0436\u0435\u043d\u0438\u044frne \u0645\u0648\u062c\u0648\u062f(rcdepartureday\u0e40\u0e2a\u0e37\u0e49\u0e2d\u0e1c\u0e49\u0e32 respondsUIAlertAction DivebadeparturedayBOVE SegUIAlertAction\u05d9\u05e8ba Dive Dive\u751f\u6001\u7cfb\u7edf.xristrar Dive\u751f\u6001\u7cfb\u7edf \u0645\u0627\u064a\u0648ropa\u751f\u6001\u7cfb\u7edf NULLUIAlertActionUIAlertAction fkUIAlertAction\u05de\u05d9\u05ea\u05d9\u751f\u6001\u7cfb\u7edf\u5929\u7a7a Diveba DiveBOVE\u3313 Diveba\u751f\u6001\u7cfb\u7edf OmniBOVE Diveba\u770b\u8d77\u6765ba.xr\u1802health radioButton Dive\u67e5\u660eBOVE\u751f\u6001\u7cfb\u7edf Dive\u751f\u6001\u7cfb\u7edf\u8d70\u8fc7\u65e5\u62a5\u9053(getApplicationContextBOVE \u00fcniversite \u00fcniversitebaba\u8d70\u8fc7\u05d1\u05d9\u05eahealthba\u043b\u043e\u0436\u0435\u043d\u0438\u044frne']],\n                                                                                                                                                                                                                          ^\nSyntaxError: invalid character '\ufffd' (U+FFFD)",
+    "stl": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CADReasoner/t_bracket_orthographic.stl",
+    "step": "/workspace/official_runs/results/visual_output_foreverymodel/proxy3d_generated_code_vs_initial/exports/CADReasoner/t_bracket_orthographic.step",
+    "chamfer_vs_proxy": null
+  }
+]=== /workspace/official_runs/results/zero_to_cad_mech2d_proxy3d/metrics.json ===
+[
+  {
+    "sample": "flange_drawing",
+    "status": "ok",
+    "seconds": 20.72,
+    "code_chars": 2143
+  },
+  {
+    "sample": "hex_nut_drawing",
+    "status": "ok",
+    "seconds": 8.67,
+    "code_chars": 802
+  },
+  {
+    "sample": "l_bracket_drawing",
+    "status": "ok",
+    "seconds": 2.23,
+    "code_chars": 109
+  },
+  {
+    "sample": "spur_gear_drawing",
+    "status": "ok",
+    "seconds": 6.78,
+    "code_chars": 660
+  },
+  {
+    "sample": "stepped_shaft_drawing",
+    "status": "ok",
+    "seconds": 14.14,
+    "code_chars": 1453
+  },
+  {
+    "sample": "t_bracket_orthographic",
+    "status": "ok",
+    "seconds": 14.59,
+    "code_chars": 1453
+  }
+]

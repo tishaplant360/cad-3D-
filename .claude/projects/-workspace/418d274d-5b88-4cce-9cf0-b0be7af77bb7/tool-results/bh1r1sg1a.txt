@@ -1,0 +1,925 @@
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (37) must match the size of tensor b (36) at non-singleton dimension 2
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (39) must match the size of tensor b (38) at non-singleton dimension 3
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (55) must match the size of tensor b (54) at non-singleton dimension 3
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (185) must match the size of tensor b (184) at non-singleton dimension 3
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (47) must match the size of tensor b (46) at non-singleton dimension 3
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (69) must match the size of tensor b (68) at non-singleton dimension 3
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (37) must match the size of tensor b (36) at non-singleton dimension 2
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (37) must match the size of tensor b (36) at non-singleton dimension 2
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (39) must match the size of tensor b (38) at non-singleton dimension 3
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (39) must match the size of tensor b (38) at non-singleton dimension 3
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (55) must match the size of tensor b (54) at non-singleton dimension 3
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (55) must match the size of tensor b (54) at non-singleton dimension 3
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (185) must match the size of tensor b (184) at non-singleton dimension 3
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (185) must match the size of tensor b (184) at non-singleton dimension 3
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (47) must match the size of tensor b (46) at non-singleton dimension 3
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (47) must match the size of tensor b (46) at non-singleton dimension 3
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (69) must match the size of tensor b (68) at non-singleton dimension 3
+Traceback (most recent call last):
+  File "/workspace/scripts/run_hawp_all.py", line 111, in <module>
+    res = infer(img_path)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scripts/run_hawp_all.py", line 75, in infer
+    out = hawp_model(img_t, targets=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 217, in forward
+    return self.forward_test(images, annotations=annotations)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/model/models.py", line 304, in forward_test
+    outputs, features = self.backbone(images)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 175, in forward
+    y = self.hg[i](x)
+        ^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cadenv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 93, in forward
+    return self._hour_glass_forward(self.depth, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 84, in _hour_glass_forward
+    low2 = self._hour_glass_forward(n - 1, low1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/hawp/hawp/fsl/backbones/stacked_hg.py", line 89, in _hour_glass_forward
+    out = up1 + up2
+          ~~~~^~~~~
+RuntimeError: The size of tensor a (69) must match the size of tensor b (68) at non-singleton dimension 3
+Total images: 18
+Building HAWP model ...
+  missing=0  unexpected=0
+  loaded.
+  flange_drawing: ERROR The size of tensor a (37) must match the size of tensor b (36) at non-singleton dimension 2
+  hex_nut_drawing: ERROR The size of tensor a (39) must match the size of tensor b (38) at non-singleton dimension 3
+  l_bracket_drawing: ERROR The size of tensor a (55) must match the size of tensor b (54) at non-singleton dimension 3
+  spur_gear_drawing: ERROR The size of tensor a (185) must match the size of tensor b (184) at non-singleton dimension 3
+  stepped_shaft_drawing: ERROR The size of tensor a (47) must match the size of tensor b (46) at non-singleton dimension 3
+  t_bracket_orthographic: ERROR The size of tensor a (69) must match the size of tensor b (68) at non-singleton dimension 3
+  flange_drawing_grayscale: ERROR The size of tensor a (37) must match the size of tensor b (36) at non-singleton dimension 2
+  flange_drawing_scanned: ERROR The size of tensor a (37) must match the size of tensor b (36) at non-singleton dimension 2
+  hex_nut_drawing_grayscale: ERROR The size of tensor a (39) must match the size of tensor b (38) at non-singleton dimension 3
+  hex_nut_drawing_scanned: ERROR The size of tensor a (39) must match the size of tensor b (38) at non-singleton dimension 3
+  l_bracket_drawing_grayscale: ERROR The size of tensor a (55) must match the size of tensor b (54) at non-singleton dimension 3
+  l_bracket_drawing_scanned: ERROR The size of tensor a (55) must match the size of tensor b (54) at non-singleton dimension 3
+  spur_gear_drawing_grayscale: ERROR The size of tensor a (185) must match the size of tensor b (184) at non-singleton dimension 3
+  spur_gear_drawing_scanned: ERROR The size of tensor a (185) must match the size of tensor b (184) at non-singleton dimension 3
+  stepped_shaft_drawing_grayscale: ERROR The size of tensor a (47) must match the size of tensor b (46) at non-singleton dimension 3
+  stepped_shaft_drawing_scanned: ERROR The size of tensor a (47) must match the size of tensor b (46) at non-singleton dimension 3
+  t_bracket_orthographic_grayscale: ERROR The size of tensor a (69) must match the size of tensor b (68) at non-singleton dimension 3
+  t_bracket_orthographic_scanned: ERROR The size of tensor a (69) must match the size of tensor b (68) at non-singleton dimension 3
+
+
+HAWP summary: 0/18 images OK
+  ✗ flange_drawing: The size of tensor a (37) must match the size of tensor b (3
+  ✗ hex_nut_drawing: The size of tensor a (39) must match the size of tensor b (3
+  ✗ l_bracket_drawing: The size of tensor a (55) must match the size of tensor b (5
+  ✗ spur_gear_drawing: The size of tensor a (185) must match the size of tensor b (
+  ✗ stepped_shaft_drawing: The size of tensor a (47) must match the size of tensor b (4
+  ✗ t_bracket_orthographic: The size of tensor a (69) must match the size of tensor b (6
+  ✗ flange_drawing_grayscale: The size of tensor a (37) must match the size of tensor b (3
+  ✗ flange_drawing_scanned: The size of tensor a (37) must match the size of tensor b (3
+  ✗ hex_nut_drawing_grayscale: The size of tensor a (39) must match the size of tensor b (3
+  ✗ hex_nut_drawing_scanned: The size of tensor a (39) must match the size of tensor b (3
+  ✗ l_bracket_drawing_grayscale: The size of tensor a (55) must match the size of tensor b (5
+  ✗ l_bracket_drawing_scanned: The size of tensor a (55) must match the size of tensor b (5
+  ✗ spur_gear_drawing_grayscale: The size of tensor a (185) must match the size of tensor b (
+  ✗ spur_gear_drawing_scanned: The size of tensor a (185) must match the size of tensor b (
+  ✗ stepped_shaft_drawing_grayscale: The size of tensor a (47) must match the size of tensor b (4
+  ✗ stepped_shaft_drawing_scanned: The size of tensor a (47) must match the size of tensor b (4
+  ✗ t_bracket_orthographic_grayscale: The size of tensor a (69) must match the size of tensor b (6
+  ✗ t_bracket_orthographic_scanned: The size of tensor a (69) must match the size of tensor b (6

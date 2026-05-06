@@ -1,15 +1,23 @@
+# Python
 __pycache__/
+*.pyc
 .ipynb_checkpoints/
+
+# Environments
+env/
 envs/
+venv/
 cadenv/
-models/
-outputs/
-official_runs/
-reports/
-previous/
+
+# Large ML files
 *.pt
 *.pth
 *.ckpt
 *.bin
-*.log
-*.tmp
+*.safetensors
+
+
+
+# System
+.DS_Store
+repos/

@@ -1,0 +1,86 @@
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from mpl_toolkits.mplot3d.art3d import Poly3DCollection
+import trimesh, numpy as np, json
+from pathlib import Path
+from PIL import Image, ImageDraw
+
+EXPORTS = Path('/workspace/official_runs/results/cadrille/exports')
+RENDER  = Path('/workspace/official_runs/results/cadrille/rendered_outputs')
+METRICS = Path('/workspace/official_runs/results/cadrille/metrics.json')
+VAL_DIR = Path('/workspace/official_runs/validated/cadrille')
+RENDER.mkdir(parents=True, exist_ok=True)
+VAL_DIR.mkdir(parents=True, exist_ok=True)
+
+GT = {
+    '000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766': '/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766/gt.stl',
+    '001_43f528fb-1cf9-0403-f87c-89ad92fcb66a': '/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a/gt.stl',
+    '002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4': '/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4/gt.stl',
+    '003_483390ae-e220-3ad5-bef2-e7b4dceab6ca': '/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca/gt.stl',
+}
+
+def render_stl(stl_path, out_png, color, title):
+    mesh = trimesh.load(str(stl_path), force='mesh')
+    v, f = mesh.vertices.copy(), mesh.faces
+    v -= v.mean(0)
+    s = np.abs(v).max()
+    if s > 0: v /= s
+    fig = plt.figure(figsize=(5, 4), facecolor='#f5f5f5')
+    ax  = fig.add_subplot(111, projection='3d', facecolor='#f5f5f5')
+    poly = Poly3DCollection(v[f], alpha=0.88, linewidth=0.05)
+    poly.set_facecolor(color)
+    poly.set_edgecolor('#333333')
+    ax.add_collection3d(poly)
+    ax.set_xlim(-1, 1); ax.set_ylim(-1, 1); ax.set_zlim(-1, 1)
+    ax.set_axis_off()
+    ax.view_init(elev=22, azim=40)
+    ax.set_title(title, fontsize=9, pad=2)
+    plt.tight_layout(pad=0.3)
+    plt.savefig(out_png, dpi=130, bbox_inches='tight')
+    plt.close()
+    return True
+
+def make_panel(gt_png, pred_png, sid, chamfer, out_png):
+    gt_img   = Image.open(gt_png).convert('RGB')
+    pred_img = Image.open(pred_png).convert('RGB')
+    W, H = gt_img.size
+    gap  = 8
+    panel = Image.new('RGB', (W*2 + gap*3, H + 44), '#e0e0e0')
+    panel.paste(gt_img,   (gap,       30))
+    panel.paste(pred_img, (W+gap*2,   30))
+    draw = ImageDraw.Draw(panel)
+    draw.text((gap,     8), 'Ground Truth',        fill='#222222')
+    draw.text((W+gap*2, 8), 'Cadrille Prediction', fill='#222222')
+    cd_str = f'Chamfer={chamfer:.5f}' if isinstance(chamfer, float) else 'exec failed'
+    draw.text((gap, H+34), f'{sid[:36]}   {cd_str}', fill='#555555')
+    panel.save(out_png)
+    print(f'  panel saved: {Path(out_png).name}')
+
+metrics = json.loads(METRICS.read_text())
+
+for rec in metrics['records']:
+    sid     = rec['sample']
+    gt_key  = next((k for k in GT if k in sid), None)
+    if gt_key is None:
+        idx    = int(sid.split('_')[0])
+        gt_key = list(GT.keys())[idx]
+    gt_stl  = GT[gt_key]
+    pred_stl = rec.get('stl')
+    chamfer  = rec.get('chamfer')
+
+    gt_png   = str(RENDER / f'{sid}_gt.png')
+    pred_png = str(RENDER / f'{sid}_pred.png')
+    panel    = str(RENDER / f'{sid}_panel.png')
+
+    print(f'Rendering {sid} …')
+    render_stl(gt_stl, gt_png, '#4a90d9', 'Ground Truth')
+
+    if pred_stl and Path(pred_stl).exists():
+        render_stl(pred_stl, pred_png, '#e87040', 'Cadrille Pred')
+        make_panel(gt_png, pred_png, sid, chamfer, panel)
+    else:
+        print(f'  no pred STL — skipping panel')
+
+(VAL_DIR / 'metrics.json').write_text(METRICS.read_text())
+print('\nDone. Panels in:', RENDER)

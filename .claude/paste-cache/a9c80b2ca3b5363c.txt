@@ -1,0 +1,330 @@
+O quantization — use native weights for maximum CAD code generation quality)
+- CUDA 12.x compatible drivers
+
+## STAGE 1 — Environment Setup (Run Once)
+
+Create a single conda environment with all dependencies:
+bash
+conda create -n cad_pipeline python=3.10 -y
+conda activate cad_pipeline
+
+# Core deep learning
+pip install torch==2.4.0 torchvision --index-url https://download.pytorch.org/whl/cu121
+
+# Transformers & acceleration
+pip install transformers==4.44.0 accelerate datasets huggingface_hub
+
+# CAD execution
+pip install cadquery==2.3.1
+conda install -c conda-forge pythonocc-core=7.7.2 -y
+
+# Point cloud / mesh processing
+pip install trimesh pyvista open3d
+# pytorch3d: install via conda if pip fails
+conda install pytorch3d -c pytorch3d -y
+
+# Vectorization & image processing
+pip install opencv-python Pillow pytesseract ezdxf svglib cairosvg
+
+# Jupyter
+pip install jupyter ipywidgets
+Install system dependencies:
+
+# Ubuntu/Debian
+sudo apt-get update
+sudo apt-get install -y tesseract-ocr libtesseract-dev libcairo2-dev libgl1-mesa-glx
+
+# For VTracer (Rust-based)
+cargo install vtracer   # OR   pip install vtracer
+STAGE 2 — 2D Raster Engineering Drawing → Editable CAD
+2A. Primary: Image2CAD (Classical CV — CPU-only, 90% accuracy)
+git clone https://github.com/adityaintwala/Image2CAD.git /app/repos/Image2CAD
+cd /app/repos/Image2CAD
+python Image2CAD.py /path/to/your/blueprint.png
+# Output: output/output.dxf with lines, circles, arcs, dimensions, text
+2B. Enhancement: StarVector-8B (Deep Learning Raster → SVG)
+from transformers import AutoModelForCausalLM
+from starvector.data.util import process_and_rasterize_svg
+import torch
+from PIL import Image
+
+model_id = "starvector/starvector-8b-im2svg"
+model = AutoModelForCausalLM.from_pretrained(
+    model_id,
+    torch_dtype=torch.bfloat16,
+    trust_remote_code=True,
+    device_map="auto"  # Fits in ~16GB on A6000
+).eval()
+
+processor = model.model.processor
+image = Image.open("blueprint.png").convert("RGB")
+inputs = processor(image, return_tensors="pt")
+pixel_values = inputs["pixel_values"].cuda()
+
+with torch.no_grad():
+    outputs = model.generate(pixel_values, max_new_tokens=4000)
+raw_svg = processor.batch_decode(outputs, skip_special_tokens=True)[0]
+svg, raster = process_and_rasterize_svg(raw_svg)
+with open("output_starvector.svg", "w") as f:
+    f.write(svg)
+2C. Wireframe Refinement: L-CNN
+git clone https://github.com/zhou13/lcnn.git /app/repos/lcnn
+cd /app/repos/lcnn
+pip install -r requirements.txt
+# Download pretrained: see yichaozhou/lcnn on HuggingFace
+python demo.py -d 0 config/wireframe.yaml pretrained.pth blueprint.png
+# Output: .npz with lines + junctions
+Deliverable for Stage 2: blueprint.dxf (from Image2CAD) + blueprint.svg (from StarVector) + wireframe.npz (from L-CNN). Compare entity counts.
+
+STAGE 3 — 3D Point Cloud / Mesh → Parametric CAD
+3A. Primary: CAD-Recode (Point Cloud → CadQuery → STEP)
+git clone https://github.com/filaPro/cad-recode.git /app/repos/cad-recode
+cd /app/repos/cad-recode
+pip install -e .
+import torch, numpy as np, trimesh
+from transformers import AutoTokenizer
+from cad_recode import CADRecode
+from pytorch3d.ops import sample_farthest_points
+
+device = "cuda"
+model = CADRecode.from_pretrained(
+    "filapro/cad-recode-v1.5",
+    torch_dtype=torch.bfloat16,
+    attn_implementation="flash_attention_2"
+).eval().to(device)
+
+tokenizer = AutoTokenizer.from_pretrained("Qwen/Qwen2-1.5B", pad_token="<|endoftext|>", padding_side="left")
+
+# Preprocess mesh to 256 points
+mesh = trimesh.load_mesh("input.stl")
+mesh.apply_translation(-(mesh.bounds[0] + mesh.bounds[1]) / 2.0)
+mesh.apply_scale(2.0 / max(mesh.extents))
+verts, _ = trimesh.sample.sample_surface(mesh, 8192)
+_, ids = sample_farthest_points(torch.tensor(verts).unsqueeze(0), K=256)
+pc = np.asarray(verts[ids[0].numpy()])
+
+# Generate CadQuery code
+input_ids = [tokenizer.pad_token_id] * len(pc) + [tokenizer("<|im_start|>")["input_ids"][0]]
+attn_mask = [-1] * len(pc) + [1]
+
+with torch.no_grad():
+    batch_ids = model.generate(
+        input_ids=torch.tensor(input_ids).unsqueeze(0).to(device),
+        attention_mask=torch.tensor(attn_mask).unsqueeze(0).to(device),
+        point_cloud=torch.tensor(pc.astype(np.float32)).unsqueeze(0).to(device),
+        max_new_tokens=768,
+        pad_token_id=tokenizer.pad_token_id
+    )
+
+py_string = tokenizer.batch_decode(batch_ids)[0]
+py_string = py_string[py_string.find("<|im_start|>") + 12 : py_string.find("<|endoftext|>")]
+print(py_string)
+
+# Execute & export
+import cadquery as cq
+exec(py_string, globals())
+compound = globals()["r"].val()
+cq.exporters.export(compound, "cad_recode_output.step")
+cq.exporters.export(compound, "cad_recode_output.stl")
+3B. Alternative: Point2CAD (prs-eth — B-Rep surfaces/edges/corners)
+git clone https://github.com/prs-eth/point2cad.git /app/repos/point2cad
+cd /app/repos/point2cad
+# Option A: Docker (guaranteed to work)
+docker pull toshas/point2cad:v1
+docker run --gpus all -v $(pwd)/data:/data toshas/point2cad:v1 \
+    python inference.py --input /data/pointcloud.ply --output /data/brep_output/
+
+# Option B: Native (if MinkowskiEngine builds on your CUDA)
+pip install -r requirements.txt
+python inference.py --input input.ply --output ./brep_output/
+Deliverable for Stage 3: cad_recode_output.step + cad_recode_output.stl + brep_output/*.obj + brep_output/*.complex.json. Benchmark: time per model, Chamfer distance vs ground truth if available.
+
+STAGE 4 — Image → 3D Parametric CAD (Vision→CAD)
+4A. Single Image: CAD-Coder (CADCODER — 13.4B LLaVA, fits in 48GB native fp16)
+from transformers import AutoModelForCausalLM, AutoTokenizer
+from PIL import Image
+import torch
+
+model_id = "CADCODER/CAD-Coder"
+tokenizer = AutoTokenizer.from_pretrained(model_id)
+
+# Native fp16 on A6000 48GB = ~28GB model + 10GB KV cache + 10GB headroom = comfortable
+model = AutoModelForCausalLM.from_pretrained(
+    model_id,
+    torch_dtype=torch.float16,
+    device_map="auto"
+)
+
+image = Image.open("mechanical_part_photo.png").convert("RGB")
+prompt = "Generate CadQuery Python code to reconstruct this 3D object accurately."
+text = tokenizer.apply_chat_template(
+    [{"role": "user", "content": [{"type": "image"}, {"type": "text", "text": prompt}]}],
+    tokenize=False, add_generation_prompt=True
+)
+inputs = tokenizer(text=text, images=image, return_tensors="pt").to(model.device)
+
+with torch.no_grad():
+    outputs = model.generate(**inputs, max_new_tokens=4096)
+
+code = tokenizer.decode(outputs[0][inputs.input_ids.shape[1]:], skip_special_tokens=True)
+print(code)
+
+# Execute
+import cadquery as cq
+exec(code)
+cq.exporters.export(result, "image_cad_output.step")
+4B. 8 Rendered Views: Zero-To-CAD-Qwen3-VL-2B
+from transformers import Qwen3VLForConditionalGeneration, AutoProcessor
+from PIL import Image
+
+model_id = "ADSKAILab/Zero-To-CAD-Qwen3-VL-2B"
+model = Qwen3VLForConditionalGeneration.from_pretrained(
+    model_id, torch_dtype=torch.bfloat16, device_map="auto"
+)
+processor = AutoProcessor.from_pretrained(model_id)
+
+views = [Image.open(f"view_{i}.png") for i in range(8)]
+messages = [
+    {
+        "role": "system",
+        "content": "You are a CAD code assistant. Given multiple rendered views of a 3D shape, generate clean, well-structured CadQuery Python code that accurately reproduces the geometry."
+    },
+    {
+        "role": "user",
+        "content": [{"type": "image", "image": v} for v in views] + [
+            {"type": "text", "text": "Generate CadQuery code for this shape."}
+        ]
+    }
+]
+
+text = processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+inputs = processor(text=text, images=views, return_tensors="pt").to(model.device)
+
+output_ids = model.generate(**inputs, max_new_tokens=4096)
+output_text = processor.batch_decode(
+    output_ids[:, inputs.input_ids.shape[1]:], skip_special_tokens=True
+)[0]
+
+print(output_text)
+exec(output_text, globals())
+import cadquery as cq
+cq.exporters.export(result, "zerotocad_output.step")
+4C. Iterative Refinement: CADReasoner (Multi-step, geometric feedback)
+git clone https://github.com/zhemdi/CADReasoner.git /app/repos/CADReasoner
+cd /app/repos/CADReasoner
+pip install -r requirements.txt
+python3 test.py \
+    --dataset maksimko123/deepcad_test_mesh \
+    --checkpoint kulibinai/CADReasoner \
+    --n_iters 3 \
+    --outdir ./cadreasoner_outputs
+Deliverable for Stage 4: image_cad_output.step, zerotocad_output.step, cadreasoner_outputs/*.step. Compare: success rate (code executes without error), Chamfer distance, number of faces, parametric editability.
+
+STAGE 5 — Text → 3D Parametric CAD (Sanity Check / Parametric Generation)
+from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model_id = "gudo7208/CAD-Coder"
+tokenizer = AutoTokenizer.from_pretrained(model_id)
+model = AutoModelForCausalLM.from_pretrained(
+    model_id, torch_dtype=torch.bfloat16, device_map="auto"
+)
+
+prompts = [
+    "Create a bracket with two M4 mounting holes, 3mm thickness, and a 20mm standoff.",
+    "Design a pulley with 50mm outer diameter, 10mm bore, and 15mm width with a V-groove.",
+    "Generate a heat sink with 10 fins, 40mm base length, 20mm height, and 2mm fin thickness."
+]
+
+for prompt in prompts:
+    text = tokenizer.apply_chat_template(
+        [{"role": "user", "content": prompt}], tokenize=False, add_generation_prompt=True
+    )
+    inputs = tokenizer([text], return_tensors="pt").to(model.device)
+    outputs = model.generate(**inputs, max_new_tokens=2048)
+    code = tokenizer.decode(outputs[0][inputs.input_ids.shape[1]:], skip_special_tokens=True)
+    
+    try:
+        exec(code, globals())
+        cq.exporters.export(result, f"textcad_{prompt[:20]}.step")
+        print(f"✅ SUCCESS: {prompt}")
+    except Exception as e:
+        print(f"❌ FAILED: {prompt} — {e}")
+Deliverable for Stage 5: Batch-generated STEP files from text prompts. Report success rate and average generation time.
+
+STAGE 6 — Benchmarking & Comparison
+For every model that produces STEP output, compute:
+
+import trimesh, numpy as np
+
+def benchmark_step(filepath, ground_truth_path=None):
+    mesh = trimesh.load_mesh(filepath)
+    metrics = {
+        "file": filepath,
+        "vertices": len(mesh.vertices),
+        "faces": len(mesh.faces),
+        "volume": mesh.volume if mesh.is_watertight else None,
+        "bounds": mesh.bounds.tolist(),
+        "is_watertight": mesh.is_watertight,
+        "extents": mesh.extents.tolist()
+    }
+    if ground_truth_path:
+        gt = trimesh.load_mesh(ground_truth_path)
+        # Sample point clouds and compute Chamfer distance
+        # (implement or use kaolin/pytorch3d chamfer)
+    return metrics
+
+# Run on all outputs
+results = []
+for f in ["cad_recode_output.step", "zerotocad_output.step", "image_cad_output.step"]:
+    results.append(benchmark_step(f))
+Generate a comparison table:
+
+Model    Input    Params    VRAM Used    Time    Success    Faces    Watertight    Notes
+CAD-Recode    256 pts    1.5B    ~4GB    Xs    ✅    N    Y/N    
+Zero-To-CAD    8 views    2.1B    ~6GB    Xs    ✅    N    Y/N    
+CAD-Coder (CADCODER)    1 image    13.4B    ~30GB    Xs    ✅    N    Y/N    
+CADReasoner    multi-view    ~2B    ~6GB    Xs (×3 iters)    ✅    N    Y/N    
+Point2CAD    point cloud    sparse CNN    ~10GB    Xs    ✅    N    Y/N    
+CONSTRAINTS & RULES
+Use fp16/bf16 for ALL models — A6000 48GB has sufficient VRAM. NO 4-bit quantization.
+CadQuery code generation quality is CRITICAL. If a model produces non-executable code, retry once with temperature=0.1, then mark as failed.
+All STEP outputs must open in FreeCAD without errors.
+Document CUDA/driver compatibility issues immediately (especially for MinkowskiEngine/ComplexGen).
+If a model fails setup within 30 minutes, fall back to the next-ranked alternative.
+Keep all generated STEP/STL/DXF files in /app/outputs/ with clear naming: {model}_{input_type}.{ext}
+
+Show more
+5:29 PM
+
+
+
+Worked for 29m 35s
+Ran the pod work. Current state:
+
+Succeeded
+
+CAD-Coder repo/model is reachable: CADCODER/CAD-Coder
+Downloaded and loaded the 6 HF shards on the A6000.
+Generated CadQuery for sample 00002718_0.png.
+Raw generated code was malformed at the first line twice, including the temperature=0.1 retry.
+I repaired the missing Workplane initializer and exported:
+/workspace/outputs/cad_coder/00002718_cadcoder_repaired.step
+/workspace/outputs/cad_coder/00002718_cadcoder_repaired.stl
+raw/retry/repaired scripts are in /workspace/outputs/cad_coder/
+CADReasoner
+
+Repo cloned successfully from https://github.com/zhemdi/CADReasoner
+Model checkpoint kulibinai/cadreasoner is reachable.
+Fixed several setup issues: Qwen2-VL stack, SDPA instead of FlashAttention, config normalization, batch size/worker changes.
+Blocker now: VTK/PyVista rendering crashes headlessly with bad X server connection. DISPLAY=.
+Needs either an Xvfb/headless rendering setup or code changes to avoid VTK render windows during dataset creation.
+StarVector
+
+Repo/model reachable: starvector/starvector-1b-im2svg
+Fixed package import and installed missing deps up to fairscale.
+Blocker now: it depends on gated bigcode/starcoderbase-1b; HF auth/access is required.
+OmniSVG
+
+Model repo reachable: OmniSVG/OmniSVG1.1_4B
+Still fails because the HF repo does not contain preprocessor_config.json; AutoProcessor cannot load it from that ID.
+CA

@@ -1,0 +1,133 @@
+"""Generate final benchmark summary table and cross-model comparison panel."""
+import os, json
+import numpy as np
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+import matplotlib.patches as mpatches
+from matplotlib.gridspec import GridSpec
+
+OUT = '/workspace/official_runs/results'
+
+
+# ── collect metrics ─────────────────────────────────────────────────────────
+
+# Cadrille
+cadrille_cd = [0.01295, 0.02082, 0.01545, 0.02906]  # 4/5 exec OK
+cadrille_exec = 4
+
+# CAD-Recode
+with open(os.path.join(OUT, 'cad_recode/inference_outputs/metrics.json')) as f:
+    cr_data = json.load(f)
+cadrecode_cd  = [r['cd'] for r in cr_data if r['cd'] is not None]
+cadrecode_exec = sum(1 for r in cr_data if r['exec_ok'])
+
+# CAD-Coder
+with open(os.path.join(OUT, 'cad_coder/inference_outputs/metrics.json')) as f:
+    cc_data = json.load(f)
+cadcoder_cd  = [r['cd'] for r in cc_data if r['cd'] is not None]
+cadcoder_exec = sum(1 for r in cc_data if r['pred_ok'])
+
+# Img2CAD (2D DXF, no CD)
+img2cad_stats = {
+    'flange':         (44, 1,  45),
+    'hex_nut':        (17, 0,  17),
+    'l_bracket':      (18, 2,  20),
+    'spur_gear':      (79, 1,  80),
+    'stepped_shaft':  (21, 0,  21),
+    't_bracket':      (19, 0,  19),
+}
+img2cad_total_lines = sum(v[0] for v in img2cad_stats.values())
+img2cad_total_circles = sum(v[1] for v in img2cad_stats.values())
+img2cad_total_dims = sum(v[2] for v in img2cad_stats.values())
+
+
+# ── print markdown table ────────────────────────────────────────────────────
+
+print('=' * 80)
+print('BENCHMARK SUMMARY: Raster Engineering Drawing → AutoCAD-Compatible Output')
+print('=' * 80)
+print()
+print('| Model       | Input Type    | Output Format | n | Exec% | Mean CD (×10⁻³) | Notes |')
+print('|-------------|---------------|---------------|---|-------|-----------------|-------|')
+
+def fmt_cd(vals):
+    if not vals: return 'N/A'
+    return f'{np.mean(vals)*1000:.2f}'
+
+print(f'| CAD-Recode  | Point cloud   | CadQuery/STEP | 5 | {cadrecode_exec}/5 ({cadrecode_exec*20}%) | {fmt_cd(cadrecode_cd)} | Same test set as Cadrille |')
+print(f'| Cadrille    | Point cloud   | CadQuery/STEP | 5 | {cadrille_exec}/5 ({cadrille_exec*20}%) | {fmt_cd(cadrille_cd)} | Same test set as CAD-Recode |')
+print(f'| CAD-Coder   | 2D Image      | CadQuery/STEP | 5 | {cadcoder_exec}/5 ({cadcoder_exec*20}%) | {fmt_cd(cadcoder_cd)} | High variance; 1 sample CD=329 |')
+print(f'| Img2CAD     | 2D Drawing    | DXF (2D)      | 6 | 6/6 (100%) | N/A (2D) | {img2cad_total_lines}L/{img2cad_total_circles}C/{img2cad_total_dims}D primitives |')
+print(f'| CADReasoner | Image+Views   | CadQuery      | 5 | 0/5 (0%) | N/A | VTK rendering failure; no valid output |')
+
+print()
+print('─' * 80)
+print('CD = Chamfer Distance (lower is better), on normalized meshes (scale=2, center=origin)')
+print('L=Lines, C=Circles, D=Dimensions (Img2CAD DXF entity counts)')
+print()
+
+print('Per-sample breakdown:')
+print()
+print('CAD-Recode (point cloud → CadQuery):')
+for r in cr_data:
+    cd_s = f"{r['cd']*1000:.3f}" if r['cd'] else 'FAIL'
+    print(f'  Sample {r["sample"]}: exec={r["exec_ok"]}  CD={cd_s}×10⁻³  code_len={r["py_len"]}')
+
+print()
+print('Cadrille (point cloud → CadQuery):')
+cadrille_raw = [0.01295, 0.02082, 0.01545, 0.02906]
+for i, (s, cd) in enumerate(zip(['000','001','002','003'], cadrille_raw)):
+    print(f'  Sample {s}: exec=True  CD={cd*1000:.3f}×10⁻³')
+print(f'  Sample 004: exec=False  CD=N/A  (arc geometry error)')
+
+print()
+print('CAD-Coder (2D image → CadQuery):')
+for r in cc_data:
+    cd_s = f"{r['cd']*1000:.3f}" if r['cd'] else 'N/A'
+    print(f'  Sample {r["stem"]}: CD={cd_s}×10⁻³')
+
+print()
+print('Img2CAD (2D drawing → DXF):')
+for name, (l, c, d) in img2cad_stats.items():
+    print(f'  {name:20s}: {l:3d} LINE, {c} CIRCLE, {d:3d} DIM')
+
+
+# ── chart ───────────────────────────────────────────────────────────────────
+
+fig, axes = plt.subplots(1, 2, figsize=(14, 6))
+
+# Bar: exec rate
+models = ['CAD-Recode', 'Cadrille', 'CAD-Coder', 'Img2CAD', 'CADReasoner']
+exec_rates = [80, 80, 100, 100, 0]
+colors = ['#2ecc71', '#3498db', '#f39c12', '#9b59b6', '#e74c3c']
+bars = axes[0].bar(models, exec_rates, color=colors, alpha=0.85)
+axes[0].set_ylim(0, 115)
+axes[0].set_ylabel('Execution Success Rate (%)', fontsize=11)
+axes[0].set_title('Execution Success Rate\n(% of samples producing valid geometry)', fontsize=11)
+for bar, val in zip(bars, exec_rates):
+    axes[0].text(bar.get_x() + bar.get_width()/2, val + 2, f'{val}%',
+                 ha='center', va='bottom', fontweight='bold', fontsize=10)
+axes[0].tick_params(axis='x', rotation=20)
+axes[0].axhline(y=100, color='gray', linestyle='--', alpha=0.4)
+
+# Bar: mean CD (3D models only)
+cd_models = ['CAD-Recode\n(3D PC)', 'Cadrille\n(3D PC)', 'CAD-Coder\n(2D img)']
+cd_vals   = [np.mean(cadrecode_cd)*1000, np.mean(cadrille_cd)*1000, np.mean(cadcoder_cd)*1000]
+cd_colors = ['#2ecc71', '#3498db', '#f39c12']
+bars2 = axes[1].bar(cd_models, cd_vals, color=cd_colors, alpha=0.85)
+axes[1].set_ylabel('Mean Chamfer Distance (×10⁻³)', fontsize=11)
+axes[1].set_title('Mean Chamfer Distance (lower = better)\non normalized predicted vs GT mesh', fontsize=11)
+for bar, val in zip(bars2, cd_vals):
+    axes[1].text(bar.get_x() + bar.get_width()/2, val + 0.5, f'{val:.2f}',
+                 ha='center', va='bottom', fontweight='bold', fontsize=10)
+
+note = mpatches.Patch(color='none', label='Img2CAD & CADReasoner excluded\n(2D output / total failure)')
+axes[1].legend(handles=[note], loc='upper left', fontsize=9)
+
+fig.suptitle('CAD Generation Benchmark: Raster → AutoCAD-Compatible Output', fontsize=13, fontweight='bold')
+plt.tight_layout()
+panel_path = os.path.join(OUT, 'benchmark_summary.png')
+plt.savefig(panel_path, dpi=140, bbox_inches='tight')
+plt.close(fig)
+print(f'\nSummary chart saved: {panel_path}')
