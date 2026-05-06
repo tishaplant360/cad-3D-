@@ -1,0 +1,225 @@
+﻿Deep Learning Architectures and Generative Paradigms for Autonomous Raster-to-CAD Conversion in Mechanical Engineering
+The digitization of legacy mechanical drawings represents a primary hurdle in the modernization of industrial manufacturing and engineering design workflows. For decades, the primary repositories of engineering knowledge—ranging from maritime engine schematics to aerospace assembly blueprints—have been stored in non-editable raster formats such as TIF, PNG, or physically as scanned hard copies.1 While simple raster-to-vector (R2V) software has existed for some time, these tools frequently fail to capture the semantic depth and parametric relationships required for functional Computer-Aided Design (CAD) environments.1 The recent advent of Geometric Deep Learning (GDL), vision-language models (VLMs), and transformer-based architectures has catalyzed a fundamental shift toward "intelligent vectorization," where the goal is no longer mere edge detection but the complete reconstruction of parametric intent and boundary representation (B-Rep) topology.4
+The Crisis of Legacy Data in Modern Mechanical Design
+Mechanical engineering firms possess vast collections of historical blueprints that serve as the foundation for sustaining engineering, maintenance, and the iterative design of complex systems.2 These legacy drawings, however, are essentially "dead" data. When scanned, the resulting raster files are composed of a discrete grid of pixels where lines and arcs are merely clusters of colored points.1 This format precludes direct modification, prevents the application of assembly constraints, and obstructs the integration of the parts into modern Product Lifecycle Management (PLM) systems.1
+Traditional R2V conversion often involves significant manual intervention, where designers must redraw the raster image within a CAD environment—a process that is time-consuming, prone to error, and costly.1 While commercial toolsets like AutoCAD Raster Design provide basic utilities for despeckling, mirroring, and primitive manipulation within a DWG environment, they often lack the deep structural understanding necessary to interpret complex intersections or infer hidden geometric constraints.10 The emergence of AI-powered platforms, such as HP’s next-generation Scan to CAD platform, indicates an industry trend toward reducing drafting time by up to 85% through the use of neural-driven vectorization.9
+Computational Evolution: From Skeletal Extraction to Deep Feature Representation
+The technical trajectory of raster-to-CAD conversion has evolved through several distinct phases, moving from basic morphological operations to complex neural program synthesis.4
+Morphological and Graph-Based Foundations
+Initial approaches to vectorization were rooted in computer vision heuristics.7 The "image-to-vector" paradigm typically divides the process into three primary stages: edge detection to highlight outlines, feature extraction to identify critical junctions (corners, intersections), and path connection to reconstruct the graphics lines.7 A common intermediate representation in these systems is the graph object, where key points represent nodes and lines represent links.7
+Skeletal extraction remains a cornerstone of these methods. By applying binarization and thinning functions to a raster image, a "skeleton" is produced that approximates the medial axis of the drawing’s lines.7 Morphological functions, such as MorphologicalGraph, allow for the conversion of this skeleton into a list of vertices and links.7 However, these methods are notoriously sensitive to noise and frequently produce erroneous representations at intersections, where the thinning process may "smear" or create artifacts that do not reflect the original design intent.11
+
+
+Method Component
+	Traditional Morphological Approach
+	Deep Learning-Based Approach
+	Edge Detection
+	Canny, Sobel, or Laplacian filters.7
+	CNN-based cleaners and feature extractors.12
+	Key Point Identification
+	Harris Corner Detection, Hough Circles/Lines.14
+	Neural keypoint prediction and transformer embeddings.12
+	Topology Handling
+	Heuristic path tracing (e.g., Douglas-Peucker).7
+	Autoregressive transformers and pointer networks.17
+	Noise Sensitivity
+	Extremely high; requires clean binarization.7
+	High robustness via pre-trained vision encoders.4
+	Semantic Extraction
+	Primarily limited to geometry.7
+	Captures parametric operations and design history.6
+	The Deep Vectorization Pipeline
+Modern architectures, such as the "Deep Vectorization of Technical Drawings" framework, replace heuristic stages with learned components.12 This pipeline typically begins with a deep learning-based cleaning stage to eliminate background clutter, fill in missing stroke segments, and normalize the image.12 Following this, a transformer-based network estimates vector primitives—lines and circular arcs—within small patches of the image.12
+The final configuration is achieved through an optimization procedure that aligns these estimated primitives with the underlying raster.12 This optimization is often modeled as an energy functional   , which incorporates several competing terms per primitive    23:
+  
+
+The coverage term ensures the primitive accurately reflects the raster intensities, while the overlap term prevents the redundant placement of multiple primitives in the same region.12 The repulsion term, based on the energy of interaction between unit point charges, is particularly critical for technical drawings, as it causes overlapping collinear primitives to collapse into a single, clean vector segment.23
+Semantic Program Synthesis: The CAD-as-Code Revolution
+A transformative insight in recent research is that CAD models are inherently code-like, consisting of ordered sequences of commands with specific parameters.4 This has led to the development of models that generate executable scripts in languages like CadQuery or OpenSCAD directly from raster images.21
+CAD-Coder and Vision-Language Integration
+The CAD-Coder model represents a significant milestone in this domain, utilizing a vision-language model (VLM) fine-tuned for generating parametric CAD code from images.4 Unlike models that output static meshes or voxels, CAD-Coder produces readily-executable Python code, which ensures that the resulting design is both modifiable and reusable—essential requirements for professional engineering.4
+The architecture of CAD-Coder is based on LLaVA 1.5, integrating a pre-trained vision encoder (CLIP-ViT-L-336px) with a large language model (LLM), typically Vicuna-13B or Qwen-14B.20 The training process is divided into two primary stages: feature alignment, which maps image features to LLM word embeddings, and instruction tuning, which trains the model to maximize the autoregressive likelihood of generating specific CAD commands given an image and a text prompt.4
+
+
+Model Variant
+	Backbone
+	Training Samples
+	Valid Syntax Rate
+	IoU Performance
+	CAD-Coder (Standard)
+	Vicuna-13B
+	163k (GenCAD-Code)
+	100% 20
+	0.675 20
+	CAD-Coder-Qwen
+	Qwen2.5-14B
+	163k (GenCAD-Code)
+	94% 20
+	0.501 20
+	GPT-4.5 (Baseline)
+	Closed-source
+	Zero-shot
+	92% 20
+	0.524 20
+	Tiny-CAD-Coder
+	1B Code Model
+	Omni-CAD
+	N/A 25
+	Competitive 25
+	The GenCAD-Code dataset, used to train CAD-Coder, contains 163,671 image-code pairs where each sample consists of an isometric rendering and its corresponding CadQuery script.20 This dataset was created by translating domain-specific language (DSL) commands into Python code, allowing the model to learn the syntactic and semantic priors of standard CAD operations such as "Sketch Line," "Sketch Arc," and "Extrude".20
+Iterative Program Editing with CADReasoner
+A major challenge in code-based CAD generation is the high sensitivity of CAD kernels to small parameter errors; a single misplaced coordinate can result in a non-manifold solid or a failed compile.26 CADReasoner addresses this through an iterative editing paradigm.28 Instead of a one-shot prediction, the model follows a loop:
+1. Generate an initial CadQuery program.28
+2. Render the predicted shape using a solid modeling kernel.28
+3. Compare the render to the target target raster or point cloud using geometric discrepancy feedback.28
+4. Feed the discrepancy back into the VLM to refine the program over multiple iterations.28
+This iterative refinement allows the system to recover fine details and improve geometric alignment, significantly outperforming one-shot baseline models in complex reverse engineering tasks.28
+Autoregressive B-Rep Synthesis and Topology Consistency
+While code-based models are highly flexible, direct Boundary Representation (B-Rep) synthesis models offer an alternative that focuses on the fundamental data format of CAD models.5 B-Reps define shapes by their vertices, edges, and faces, along with the topological relationships between them.17
+SolidGen and the Indexed B-Rep
+SolidGen is an autoregressive neural network designed to construct B-Reps element-by-element.17 The core innovation of SolidGen is the Indexed B-Rep representation, which explicitly tracks hierarchical references between topological elements.17 For example, a face references a loop of edges, which in turn references vertices.17
+The SolidGen architecture utilizes transformers and pointer networks to predict the coordinates of vertices and the indices of edges and faces.17 By "pointing back" to previously generated entities, the model maintains a coherent, watertight structure throughout the generation process.17 SolidGen can be conditioned on multiple modalities, including class labels, voxels, and—crucially for vectorization—raster images.18
+BrepGen: Diffusion on Latent Trees
+BrepGen advances the direct B-Rep synthesis field by employing a diffusion-based approach rather than a strictly sequential autoregressive one.17 It represents a B-Rep as a structured latent tree, where the root node represents the solid and child nodes represent faces, edges, and vertices.17
+During the denoising diffusion process, surface geometry is progressively refined from noisy samples into structured topological elements.17 This method enables the generation of more intricate surfaces and complex topologies, such as curved or freeform geometry, which often pose difficulties for sequential sketch-and-extrude models.17
+
+
+Feature
+	SolidGen (Autoregressive)
+	BrepGen (Diffusion)
+	Generation Strategy
+	Element-by-element (Sequential).17
+	Hierarchical denoising (Parallel/Tree).17
+	Data Representation
+	Indexed B-Rep (List/Sequence).17
+	Structured Latent Tree.17
+	Geometric Fidelity
+	High for prismatic shapes.31
+	Superior for freeform and curved surfaces.17
+	Validity Check
+	Implicit through pointer networks.17
+	Explicit merging of duplicated nodes.17
+	Self-Supervised Rendering and Cross-Modal Grounding
+The scarcity of large-scale, parametrically annotated datasets of real-world mechanical drawings is a primary bottleneck for supervised learning.32 Recent models have introduced self-supervised techniques to bridge this gap.32
+PICASSO and Differentiable Rendering
+The PICASSO framework introduces a method for Parametric Inference of CAD Sketches via Rendering Self-Supervision.32 PICASSO is composed of two primary components: a Sketch Parameterization Network (SPN), which predicts parametric primitives from images, and a Sketch Rendering Network (SRN), which renders these primitives in a differentiable manner.32
+By leveraging the SRN, the framework can compute an image-to-image loss between the predicted rendering and the original raster input.32 This allows the SPN to be pre-trained on massive datasets of unannotated drawings, drastically reducing the reliance on parameter-level annotations.32 PICASSO has demonstrated state-of-the-art performance in zero-shot and few-shot learning scenarios for both precise engineering drawings and hand-drawn sketches.33
+BRepGround and Natural Language Anchoring
+Another novel approach is the BRepGround architecture, which addresses the task of grounding textual descriptions to specific geometric primitives within a B-Rep.26 In modern CAD workflows, designers frequently perform operations like "filleting an edge" or "shelling a face".26 BRepGround employs a transformer-based model to map textual queries (e.g., "the top circular edge") to the corresponding topological entities in the B-Rep graph.26
+This grounding capability is integrated into the FutureCAD paradigm, which unifies LLM-based program generation with primitive grounding.26 By combining these modalities, the system can synthesize high-fidelity CAD models that accurately reflect complex, feature-based design intent.26
+Comparative Evaluation of Industrial Datasets and Benchmarks
+The development of robust raster-to-CAD models is deeply tied to the quality and scale of available training data.5 Mechanical drawings are distinct from organic sketches; they require precise geometric alignments and adhere to rigid drafting standards.32
+SketchGraphs: The Foundation of Relational Geometry
+SketchGraphs is a dataset of 15 million sketches extracted from real-world CAD models hosted on the Onshape platform.33 Each sketch is represented as a geometric constraint graph where nodes are primitives (lines, arcs) and edges are designer-imposed relationships (perpendicularity, coincidence).37 SketchGraphs has become the de-facto standard for training models to reason about relational geometry and autoconstrain partially specified sketches.37
+ParaCAD: Integrating the Annotation Layer
+While SketchGraphs focuses on the geometry of the part, ParaCAD addresses a critical missing link: the annotation layer.38 Standard engineering drawings include dimension lines, leader notes, and tolerance callouts that are essential for manufacturing but are often stripped away in synthetic datasets.26 ParaCAD comprises over 10 million annotated drawings, providing the first large-scale benchmark for Progressive Hierarchical Tuning (PHT), where models learn to perceive individual primitives, infer structural constraints, and align annotation layers with geometric representations.38
+CAD-Recode and Omni-CAD
+For 3D reverse engineering, the CAD-Recode dataset offers approximately 1 million procedurally generated CAD models written in CadQuery.41 This dataset is an order of magnitude larger than previous benchmarks like DeepCAD (180k models) and facilitates the training of large-scale transformer models for point-cloud-to-code tasks.41 Omni-CAD further complements these by providing handcrafted CAD models sourced from the web, which reflect more complex, real-world topological structures that are often absent in procedural datasets.25
+
+
+Dataset
+	Type
+	Models / Samples
+	Key Feature
+	SketchGraphs
+	2D Sketches
+	15,000,000 37
+	Geometric Constraint Graphs.
+	DeepCAD
+	3D Sequences
+	178,238 43
+	Primary benchmark for sketch-extrude.
+	ParaCAD
+	2D Drawings
+	10,260,000 38
+	Includes annotation layers (dimensions).
+	CAD-Recode
+	3D Code
+	1,000,000 41
+	Procedural CadQuery programs.
+	ABC Dataset
+	3D B-Rep/Mesh
+	1,000,000+ 37
+	Focus on curves and surfaces.
+	Omni-CAD
+	3D Models
+	Diverse 41
+	Handcrafted, multi-modal designs.
+	Implementation Frameworks: Pretrained Weights and Inference Deployment
+For professional peers looking to deploy these technologies, the following section synthesizes the availability of source code, pretrained weights, and inference procedures for the leading models in the field.12
+Accessing Pretrained Models and Weights
+Many state-of-the-art projects provide public access to their weights through Hugging Face or Google Drive, though environment configuration can be complex due to the cross-disciplinary nature of CAD and deep learning.21
+1. CAD-Coder (anniedoris/CAD-Coder):
+   * Weights: Available on Hugging Face under the model path CADCODER/CAD-Coder.21
+   * Inference: Requires two separate environments: llava (for the VLM) and cad_iou (for CadQuery/STEP generation).21
+   * Output: Generates .step files and executable Python scripts.21
+2. Deep Vectorization (adasegroup/Deep-vectorization-PR):
+   * Weights: Pretrained models for both line and curve primitives are hosted on Google Drive.24
+   * Inference: A comprehensive pipeline is provided via scripts/run_pipeline.sh. The repository includes Jupyter notebooks specifically for working with the pretrained line and curve models.24
+   * Docker: A Dockerfile is provided to ensure a reproducible environment for the Torch7 and Python 2.7 dependencies.24
+3. Drawing2CAD (lllssc/Drawing2CAD):
+   * Weights: Data and model checkpoints can be found via the Google Drive link in the repository.45
+   * Inference: Run test.py with input options for isometric (1x), orthographic (3x), or combined (4x) views.45
+   * Visualization: Relies on the DeepCAD utility scripts (show.py and export2step.py) which require the pythonocc (OpenCASCADE) library.45
+4. CAD-Recode (filaPro/cad-recode):
+   * Weights: Trained upon the Qwen2-1.5B backbone, with weights available in the project releases or on Hugging Face.42
+   * Inference: Provides an inference demo for transforming point clouds into CadQuery code.42
+5. PICASSO (zhemdi/PICASSO - or similar forks):
+   * Weights: Typically provided through the authors’ project pages; the model is designed for zero-shot and few-shot evaluation on the SketchGraphs dataset.32
+Technical Prerequisites and Dependencies
+Mechanical drawing vectorization models often sit at the intersection of deep learning and industrial geometry kernels.21 The following libraries are frequently required across repositories:
+* Geometry Kernels: OpenCASCADE (OCCT) is the de-facto standard for B-Rep modeling in Python (via pythonocc) and C++.5
+* CAD APIs: CadQuery and OpenSCAD are preferred for program synthesis due to their clean, composable APIs.21
+* Vector Utilities: ezdxf is the primary library for Python-based DXF file creation and manipulation.15
+* Differentiable Renderers: Custom implementations (like the SRN in PICASSO) or libraries like PyTorch3D are used for rendering-based supervision.32
+Conclusion: Towards Fully Autonomous Design Reconstruction
+The transition from raster mechanical drawings to editable AutoCAD formats has entered a mature phase where neural architectures are capable of inferring not just lines, but the very logic of the design.4 The integration of vision-language models like CAD-Coder and iterative refinement loops like CADReasoner has significantly improved the valid syntax and geometric fidelity of generated CAD programs.20
+Furthermore, the development of specialized benchmarks like ParaCAD and datasets like CAD-Recode has provided the necessary training signal to handle the nuances of industrial drafting standards and complex B-Rep topologies.38 For professional practitioners, the path forward involves the adoption of these deep generative frameworks, which offer a 100% valid syntax rate and the ability to produce modular, parametric designs that are ready for immediate integration into the production-ready CAD environment.9 As differentiable rendering and cross-modal grounding continue to evolve, the goal of a fully autonomous "Raster-to-CAD" pipeline is no longer a research aspiration but a burgeoning industrial reality.26
+Works cited
+1. Raster to Vector Conversion for Mechanical Engineering Drawings - CAD / CAM Services, accessed April 29, 2026, https://www.cadcam.org/blog/raster-to-vector-conversion-for-mechanical-engineering-drawings
+2. Legacy Drawing Conversion Services - Vee Technologies, accessed April 29, 2026, https://www.veetechnologies.com/industries/engineering-services-and-solutions/product-engineering-manufacturing/sustaining-engineering/legacy-drawing-conversion.htm
+3. Advances in Symbol Recognition Techniques | PDF | Image Segmentation - Scribd, accessed April 29, 2026, https://www.scribd.com/document/457278966/Symbol-Recognition-Current-Advances-and-Perspective-in-AI
+4. cad-coder: an open-source vision-language model for computer-aided design code generation - DeCoDe Lab - MIT, accessed April 29, 2026, https://decode.mit.edu/assets/papers/IDETC_CadCode_decodeweb.pdf
+5. Geometric Deep Learning for Computer-Aided Design: A Survey - arXiv, accessed April 29, 2026, https://arxiv.org/html/2402.17695v1
+6. CADParser: A Learning Approach of Sequence Modeling for B-Rep CAD - IJCAI, accessed April 29, 2026, https://www.ijcai.org/proceedings/2023/0200.pdf
+7. syaltamimi/image-to-vector: Convert Pixel Image into Vector Graphics using Wolfram Language - GitHub, accessed April 29, 2026, https://github.com/syaltamimi/image-to-vector
+8. Service Provider of Engineering Services by Astercadd Engineering Services, Thane - IndiaMART, accessed April 29, 2026, https://www.indiamart.com/aster-cadd-engineeringservices/
+9. Turn Scanned Blueprints into CAD in Minutes — Powered by AI - Drexel Technologies, accessed April 29, 2026, https://www.drexeltech.com/convert-scans-to-cad/
+10. Raster Design Toolset in Autodesk AutoCAD | Features, accessed April 29, 2026, https://www.autodesk.com/products/autocad/included-toolsets/autocad-raster-design
+11. Single-Line Drawing Vectorization, accessed April 29, 2026, https://igl.ethz.ch/projects/sld-vectorization/single-line-drawing-vectorization-pacific-graphics-2025-magne-et-al.pdf
+12. Deep Vectorization of Technical Drawings - ECVA, accessed April 29, 2026, https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123580579.pdf
+13. [2003.05471] Deep Vectorization of Technical Drawings - arXiv, accessed April 29, 2026, https://arxiv.org/abs/2003.05471
+14. Aditya Intwala adityaintwala - GitHub, accessed April 29, 2026, https://github.com/adityaintwala
+15. GitHub - adityaintwala/Image2CAD: An application to translate raster image of CAD drawing sheet to a user editable DXF format., accessed April 29, 2026, https://github.com/adityaintwala/Image2CAD
+16. Deep Sketch Vectorization via Implicit Surface Extraction - Yotam Gingold, accessed April 29, 2026, https://cragl.cs.gmu.edu/sketchvector/
+17. Direct CAD Generative Models - Karl D.D. Willis, accessed April 29, 2026, https://www.karlddwillis.com/direct-cad-generative-models/
+18. SolidGen: An Autoregressive Model for Direct B-rep Synthesis | OpenReview, accessed April 29, 2026, https://openreview.net/forum?id=ZR2CDgADRo
+19. visioncortex/vtracer: Raster to Vector Graphics Converter ... - GitHub, accessed April 29, 2026, https://github.com/visioncortex/vtracer
+20. [Literature Review] CAD-Coder: An Open-Source Vision-Language Model for Computer-Aided Design Code Generation, accessed April 29, 2026, https://www.themoonlight.io/en/review/cad-coder-an-open-source-vision-language-model-for-computer-aided-design-code-generation
+21. anniedoris/CAD-Coder · GitHub - GitHub, accessed April 29, 2026, https://github.com/anniedoris/CAD-Coder
+22. Deep Vectorization of Technical Drawings - Alexey Artemov, accessed April 29, 2026, https://artonson.github.io/publications/2020-deep-vectorization/
+23. (PDF) Deep Vectorization of Technical Drawings - ResearchGate, accessed April 29, 2026, https://www.researchgate.net/publication/339898843_Deep_Vectorization_of_Technical_Drawings
+24. adasegroup/Deep-vectorization-PR · GitHub - GitHub, accessed April 29, 2026, https://github.com/adasegroup/Deep-vectorization-PR
+25. Tiny-CAD-Coder: Leveraging Pre-trained Code Models for Improved CAD Generation | OpenReview, accessed April 29, 2026, https://openreview.net/forum?id=gTEQwGUxVz
+26. Towards High-Fidelity CAD Generation via LLM-Driven Program Generation and Text-Based B-Rep Primitive Grounding - arXiv, accessed April 29, 2026, https://arxiv.org/html/2603.11831v1
+27. CAD-Coder-NextGen: AI Platform That Turns Ideas Into CAD-Ready Code | by Avpalaparthi | Institute for Applied Computational Science | Medium, accessed April 29, 2026, https://medium.com/institute-for-applied-computational-science/cad-coder-nextgen-ai-platform-that-turns-ideas-into-cad-ready-code-d8a4df202859
+28. CADReasoner: Iterative Program Editing for CAD Reverse Engineering - GitHub, accessed April 29, 2026, https://github.com/zhemdi/CADReasoner
+29. CADReasoner: Iterative Program Editing for CAD Reverse Engineering - arXiv, accessed April 29, 2026, https://arxiv.org/html/2603.29847v1
+30. SolidGen: An Autoregressive Model for Direct B-rep Synthesis - Autodesk Research, accessed April 29, 2026, https://www.research.autodesk.com/publications/solidgen/
+31. DTGBrepGen: A Novel B-rep Generative Model through Decoupling Topology and Geometry - arXiv, accessed April 29, 2026, https://arxiv.org/html/2503.13110v1
+32. PICASSO: A Feed-Forward Framework for Parametric Inference of CAD Sketches via Rendering Self-Supervision, accessed April 29, 2026, https://openaccess.thecvf.com/content/WACV2025/papers/Karadeniz_PICASSO_A_Feed-Forward_Framework_for_Parametric_Inference_of_CAD_Sketches_WACV_2025_paper.pdf
+33. PICASSO: A Feed-Forward Framework for Parametric Inference of CAD Sketches via Rendering Self-Supervision - arXiv, accessed April 29, 2026, https://arxiv.org/html/2407.13394v2
+34. (PDF) PICASSO: A Feed-Forward Framework for Parametric Inference of CAD Sketches via Rendering Self-Supervision - ResearchGate, accessed April 29, 2026, https://www.researchgate.net/publication/382363176_PICASSO_A_Feed-Forward_Framework_for_Parametric_Inference_of_CAD_Sketches_via_Rendering_Self-Supervision
+35. PICASSO: A Feed-Forward Framework for Parametric Inference of CAD Sketches via Rendering Self-Supervision - ORBilu, accessed April 29, 2026, https://orbilu.uni.lu/bitstream/10993/63541/1/2407.13394v2.pdf
+36. PHT-CAD: Efficient CAD Parametric Primitive Analysis with Progressive Hierarchical Tuning, accessed April 29, 2026, https://arxiv.org/html/2503.18147v2
+37. SketchGraphs: A Large-Scale Dataset for Modeling Relational Geometry in Computer-Aided Design, accessed April 29, 2026, https://lips.cs.princeton.edu/pdfs/seff2020sketchgraphs.pdf
+38. yuwen-chen616/PHT-CAD - GitHub, accessed April 29, 2026, https://github.com/yuwen-chen616/PHT-CAD
+39. UniSketch: A Unified Framework for Parametric Sketch Generation and Constraint Prediction - AAAI Publications, accessed April 29, 2026, https://ojs.aaai.org/index.php/AAAI/article/download/39525/43486
+40. CadVLM: Bridging Language and Vision in the Generation of Parametric CAD Sketches, accessed April 29, 2026, https://arxiv.org/html/2409.17457v1
+41. cadrille: Multimodal CAD Reconstruction with Reinforcement Learning - arXiv, accessed April 29, 2026, https://arxiv.org/html/2505.22914v3
+42. [ICCV2025] CAD-Recode: Reverse Engineering CAD Code from Point Clouds - GitHub, accessed April 29, 2026, https://github.com/filaPro/cad-recode
+43. code for our ICCV 2021 paper "DeepCAD: A Deep Generative Network for Computer-Aided Design Models" - GitHub, accessed April 29, 2026, https://github.com/rundiwu/DeepCAD
+44. GitHub - art-programmer/FloorplanTransformation: Raster-to-Vector: Revisiting Floorplan Transformation, accessed April 29, 2026, https://github.com/art-programmer/FloorplanTransformation
+45. lllssc/Drawing2CAD: Implementation code for our paper ... - GitHub, accessed April 29, 2026, https://github.com/lllssc/Drawing2CAD
+46. mlightcad/awesome-cad: A curated list of valuable open-source CAD (Computer-Aided Design) software, libraries, and tools, organized by category. - GitHub, accessed April 29, 2026, https://github.com/mlightcad/awesome-cad
+47. Code for "Point2CAD: Reverse Engineering CAD Models from 3D Point Clouds" - GitHub, accessed April 29, 2026, https://github.com/prs-eth/point2cad

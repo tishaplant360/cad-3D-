@@ -1,0 +1,188 @@
+{
+  "model": "LCNN",
+  "samples": 5,
+  "svg_outputs": 36,
+  "xml_valid": 30,
+  "records": [
+    {
+      "sample": "000_0000_00009254",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/000_0000_00009254-0.94.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/000_0000_00009254-0.94_comparison.png"
+    },
+    {
+      "sample": "000_0000_00009254",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/000_0000_00009254-0.95.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/000_0000_00009254-0.95_comparison.png"
+    },
+    {
+      "sample": "000_0000_00009254",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/000_0000_00009254-0.96.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/000_0000_00009254-0.96_comparison.png"
+    },
+    {
+      "sample": "000_0000_00009254",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/000_0000_00009254-0.97.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/000_0000_00009254-0.97_comparison.png"
+    },
+    {
+      "sample": "000_0000_00009254",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/000_0000_00009254-0.98.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/000_0000_00009254-0.98_comparison.png"
+    },
+    {
+      "sample": "000_0000_00009254",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/000_0000_00009254-0.99.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/000_0000_00009254-0.99_comparison.png"
+    },
+    {
+      "sample": "001_0000_00006588",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/001_0000_00006588-0.94.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/001_0000_00006588-0.94_comparison.png"
+    },
+    {
+      "sample": "001_0000_00006588",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/001_0000_00006588-0.95.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/001_0000_00006588-0.95_comparison.png"
+    },
+    {
+      "sample": "001_0000_00006588",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/001_0000_00006588-0.96.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/001_0000_00006588-0.96_comparison.png"
+    },
+    {
+      "sample": "001_0000_00006588",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/001_0000_00006588-0.97.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/001_0000_00006588-0.97_comparison.png"
+    },
+    {
+      "sample": "001_0000_00006588",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/001_0000_00006588-0.98.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/001_0000_00006588-0.98_comparison.png"
+    },
+    {
+      "sample": "001_0000_00006588",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/001_0000_00006588-0.99.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/001_0000_00006588-0.99_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/002_0000_00006004-0.94.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/002_0000_00006004-0.94_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/002_0000_00006004-0.95.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/002_0000_00006004-0.95_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/002_0000_00006004-0.96.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/002_0000_00006004-0.96_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/002_0000_00006004-0.97.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/002_0000_00006004-0.97_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/002_0000_00006004-0.98.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/002_0000_00006004-0.98_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/002_0000_00006004-0.99.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/002_0000_00006004-0.99_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/003_0000_00005082-0.94.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/003_0000_00005082-0.94_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/003_0000_00005082-0.95.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/003_0000_00005082-0.95_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/003_0000_00005082-0.96.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/003_0000_00005082-0.96_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/003_0000_00005082-0.97.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/003_0000_00005082-0.97_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/003_0000_00005082-0.98.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/003_0000_00005082-0.98_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/003_0000_00005082-0.99.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/003_0000_00005082-0.99_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/004_0000_00005083-0.94.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/004_0000_00005083-0.94_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/004_0000_00005083-0.95.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/004_0000_00005083-0.95_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/004_0000_00005083-0.96.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/004_0000_00005083-0.96_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/004_0000_00005083-0.97.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/004_0000_00005083-0.97_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/004_0000_00005083-0.98.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/004_0000_00005083-0.98_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "svg": "/workspace/official_runs/results/lcnn/raw_outputs/004_0000_00005083-0.99.svg",
+      "xml_valid": true,
+      "panel": "/workspace/official_runs/results/lcnn/rendered_outputs/004_0000_00005083-0.99_comparison.png"
+    }
+  ]
+}

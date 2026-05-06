@@ -1,0 +1,4 @@
+import cadquery as cq
+w0=cq.Workplane('YZ',origin=(-43,0,0))
+w1=cq.Workplane('YZ',origin=(0,0,0))
+r=w0.sketch().segment((-100,-100),(-94,-100)).arc((-98,-96),(-100,-92)).close().assemble().reset().face(w0.sketch().arc((-100,-68),(-98,-64),(-94,-60)).segment((-100,-60)).close().assemble()).reset().face(w0.sketch().segment((-70,-100),(-64,-100)).segment((-64,-92)).arc((-67,-96),(-70,-100)).assemble()).reset().face(w0.sketch().arc((-70,-60),(-67,-64),(-64,-68)).segment((-64,-60)).close().assemble()).reset().face(w0.sketch().arc((-58,-92),(-56,-96),(-54,-100)).segment((-14,-100)).segment((-14,-57)).segment((-58,-57)).close().assemble()).finalize().extrude(-57).union(w1.workplane(offset=100/2).moveTo(-58,-96).cylinder(100,2))

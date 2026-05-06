@@ -1,0 +1,38 @@
+{
+  "classical_cv": {
+    "n_successful": 6,
+    "n_failed": 0,
+    "avg_runtime_sec": 1.6946916182835896,
+    "avg_gpu_mb": NaN
+  },
+  "hawp": {
+    "n_successful": 0,
+    "n_failed": 3,
+    "avg_runtime_sec": 0,
+    "avg_gpu_mb": 0
+  },
+  "cad_recode": {
+    "n_successful": 0,
+    "n_failed": 1,
+    "avg_runtime_sec": 0,
+    "avg_gpu_mb": 0
+  },
+  "star_vector": {
+    "n_successful": 0,
+    "n_failed": 3,
+    "avg_runtime_sec": 0,
+    "avg_gpu_mb": 0
+  },
+  "omnisvg": {
+    "n_successful": 0,
+    "n_failed": 2,
+    "avg_runtime_sec": 0,
+    "avg_gpu_mb": 0
+  },
+  "cadrille": {
+    "n_successful": 0,
+    "n_failed": 3,
+    "avg_runtime_sec": 0,
+    "avg_gpu_mb": 0
+  }
+}

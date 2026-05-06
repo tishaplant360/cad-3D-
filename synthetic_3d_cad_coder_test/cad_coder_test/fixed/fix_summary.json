@@ -1,0 +1,42 @@
+{
+  "block_center_hole": {
+    "1": {
+      "status": "ok",
+      "stl": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/fixed/block_center_hole_attempt1_fixed.stl"
+    },
+    "2": {
+      "status": "ok",
+      "stl": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/fixed/block_center_hole_attempt2_fixed.stl"
+    }
+  },
+  "l_bracket_two_holes": {
+    "1": {
+      "status": "ok",
+      "stl": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/fixed/l_bracket_two_holes_attempt1_fixed.stl"
+    },
+    "2": {
+      "status": "ok",
+      "stl": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/fixed/l_bracket_two_holes_attempt2_fixed.stl"
+    }
+  },
+  "round_flange_4holes": {
+    "1": {
+      "status": "ok",
+      "stl": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/fixed/round_flange_4holes_attempt1_fixed.stl"
+    },
+    "2": {
+      "status": "ok",
+      "stl": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/fixed/round_flange_4holes_attempt2_fixed.stl"
+    }
+  },
+  "stepped_shaft": {
+    "1": {
+      "status": "ok",
+      "stl": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/fixed/stepped_shaft_attempt1_fixed.stl"
+    },
+    "2": {
+      "status": "ok",
+      "stl": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/fixed/stepped_shaft_attempt2_fixed.stl"
+    }
+  }
+}

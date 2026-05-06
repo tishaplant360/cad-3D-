@@ -1,0 +1,1362 @@
+{
+  "gt_inventory": {
+    "synthetic_cadcoder_gt": [
+      "/workspace/synthetic_3d_cad_coder_test/gt/block_center_hole_gt.stl",
+      "/workspace/synthetic_3d_cad_coder_test/gt/l_bracket_two_holes_gt.stl",
+      "/workspace/synthetic_3d_cad_coder_test/gt/round_flange_4holes_gt.stl",
+      "/workspace/synthetic_3d_cad_coder_test/gt/stepped_shaft_gt.stl"
+    ],
+    "task2_pointcloud_refs": [
+      "/workspace/inputs/000_cylinder_shaft.npz",
+      "/workspace/inputs/001_stepped_shaft.npz",
+      "/workspace/inputs/002_rectangular_block.npz",
+      "/workspace/inputs/003_sphere_ball.npz",
+      "/workspace/inputs/004_cone_nozzle.npz",
+      "/workspace/inputs/005_flange.npz",
+      "/workspace/inputs/006_l_bracket.npz",
+      "/workspace/inputs/007_bracket_with_hole.npz",
+      "/workspace/inputs/008_t_bracket.npz",
+      "/workspace/inputs/009_torus_ring.npz",
+      "/workspace/inputs/010_hex_nut.npz"
+    ],
+    "task2_engineering_gt_cad": []
+  },
+  "cad": [
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/000_cylinder_shaft_pc.py",
+      "name": "000_cylinder_shaft_pc",
+      "code_chars": 515,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/000_cylinder_shaft_pc.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/000_cylinder_shaft_pc.stl",
+      "mesh_metrics": {
+        "vertices": 30,
+        "faces": 48,
+        "watertight": true,
+        "volume": 3508.6142085679458,
+        "bounds": [
+          [
+            -99.0,
+            -193.0,
+            -97.0
+          ],
+          [
+            99.0,
+            -95.0,
+            100.0
+          ]
+        ],
+        "extents": [
+          198.0,
+          98.0,
+          197.0
+        ]
+      },
+      "pointcloud_ref_metrics": {
+        "chamfer_norm_mean": 0.3179767971781021,
+        "a_to_b_mean": 0.347548842051946,
+        "b_to_a_mean": 0.4362860938487866
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/000_cylinder_shaft_text.py",
+      "name": "000_cylinder_shaft_text",
+      "code_chars": 241,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/000_cylinder_shaft_text.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/000_cylinder_shaft_text.stl",
+      "mesh_metrics": {
+        "vertices": 252,
+        "faces": 500,
+        "watertight": true,
+        "volume": 766.2311390636792,
+        "bounds": [
+          [
+            -2.0,
+            -99.99938,
+            -30.0
+          ],
+          [
+            2.0,
+            -96.00062,
+            31.0
+          ]
+        ],
+        "extents": [
+          4.0,
+          3.99876,
+          61.0
+        ]
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/001_stepped_shaft_pc.py",
+      "name": "001_stepped_shaft_pc",
+      "code_chars": 426,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/001_stepped_shaft_pc.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/001_stepped_shaft_pc.stl",
+      "mesh_metrics": {
+        "vertices": 136,
+        "faces": 269,
+        "watertight": false,
+        "volume": null,
+        "bounds": [
+          [
+            -99.0,
+            -99.0,
+            -96.0
+          ],
+          [
+            -36.0,
+            -67.96136,
+            93.0
+          ]
+        ],
+        "extents": [
+          63.0,
+          31.03864,
+          189.0
+        ]
+      },
+      "pointcloud_ref_metrics": {
+        "chamfer_norm_mean": 0.005802319807979678,
+        "a_to_b_mean": 0.04763449851756536,
+        "b_to_a_mean": 0.0403236907849617
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/001_stepped_shaft_text.py",
+      "name": "001_stepped_shaft_text",
+      "code_chars": 330,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/001_stepped_shaft_text.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/001_stepped_shaft_text.stl",
+      "mesh_metrics": {
+        "vertices": 266,
+        "faces": 520,
+        "watertight": true,
+        "volume": 1510.360968622108,
+        "bounds": [
+          [
+            -100.0,
+            -2.99938,
+            -52.0
+          ],
+          [
+            100.0,
+            1.0,
+            52.0
+          ]
+        ],
+        "extents": [
+          200.0,
+          3.99938,
+          104.0
+        ]
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/002_rectangular_block_pc.py",
+      "name": "002_rectangular_block_pc",
+      "code_chars": 586,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/002_rectangular_block_pc.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/002_rectangular_block_pc.stl",
+      "mesh_metrics": {
+        "vertices": 98,
+        "faces": 98,
+        "watertight": false,
+        "volume": null,
+        "bounds": [
+          [
+            -96.0,
+            -92.31139,
+            -93.0
+          ],
+          [
+            -81.0,
+            -87.0,
+            94.0
+          ]
+        ],
+        "extents": [
+          15.0,
+          5.31139,
+          187.0
+        ]
+      },
+      "pointcloud_ref_metrics": {
+        "chamfer_norm_mean": 0.21413528406444912,
+        "a_to_b_mean": 0.13815680826422083,
+        "b_to_a_mean": 0.4208904976816722
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/002_rectangular_block_text.py",
+      "name": "002_rectangular_block_text",
+      "code_chars": 183,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/002_rectangular_block_text.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/002_rectangular_block_text.stl",
+      "mesh_metrics": {
+        "vertices": 252,
+        "faces": 500,
+        "watertight": true,
+        "volume": 5228.583306684327,
+        "bounds": [
+          [
+            -3.0,
+            -99.99907,
+            -92.0
+          ],
+          [
+            3.0,
+            -94.00093,
+            93.0
+          ]
+        ],
+        "extents": [
+          6.0,
+          5.99814,
+          185.0
+        ]
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/003_sphere_ball_pc.py",
+      "name": "003_sphere_ball_pc",
+      "code_chars": 618,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/003_sphere_ball_pc.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/003_sphere_ball_pc.stl",
+      "mesh_metrics": {
+        "vertices": 235,
+        "faces": 456,
+        "watertight": false,
+        "volume": null,
+        "bounds": [
+          [
+            -100.0,
+            -186.23553,
+            -97.0
+          ],
+          [
+            -83.0,
+            -87.0,
+            182.0
+          ]
+        ],
+        "extents": [
+          17.0,
+          99.23553,
+          279.0
+        ]
+      },
+      "pointcloud_ref_metrics": {
+        "chamfer_norm_mean": 0.16438404004296503,
+        "a_to_b_mean": 0.21276404386584305,
+        "b_to_a_mean": 0.31591396197861576
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/003_sphere_ball_text.py",
+      "name": "003_sphere_ball_text",
+      "code_chars": 265,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/003_sphere_ball_text.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/003_sphere_ball_text.stl",
+      "mesh_metrics": {
+        "vertices": 756,
+        "faces": 1508,
+        "watertight": true,
+        "volume": 263.78442033938535,
+        "bounds": [
+          [
+            -22.0,
+            -99.99907,
+            -1.0
+          ],
+          [
+            99.0,
+            0.99938,
+            12.0
+          ]
+        ],
+        "extents": [
+          121.0,
+          100.99845,
+          13.0
+        ]
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/004_cone_nozzle_pc.py",
+      "name": "004_cone_nozzle_pc",
+      "code_chars": 666,
+      "syntax_ok": true,
+      "exec_export_ok": false,
+      "error": "StdFail_NotDone('BRep_API: command not done')",
+      "trace": "Traceback (most recent call last):\n  File \"/tmp/validate_task2_outputs.py\", line 29, in export_worker\n    exec(code, ns, ns)\n  File \"<string>\", line 4, in <module>\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 960, in close\n    self.segment(self._endPoint(), self._startPoint(), tag)\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 375, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 825, in segment\n    val = Edge.makeLine(Vector(p1), Vector(p2))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/occ_impl/shapes.py\", line 2647, in makeLine\n    BRepBuilderAPI_MakeEdge(Vector(v1).toPnt(), Vector(v2).toPnt()).Edge()\nOCP.OCP.StdFail.StdFail_NotDone: BRep_API: command not done\n"
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/004_cone_nozzle_text.py",
+      "name": "004_cone_nozzle_text",
+      "code_chars": 283,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/004_cone_nozzle_text.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/004_cone_nozzle_text.stl",
+      "mesh_metrics": {
+        "vertices": 262,
+        "faces": 704,
+        "watertight": false,
+        "volume": null,
+        "bounds": [
+          [
+            -100.0,
+            -1.0,
+            -1.0
+          ],
+          [
+            100.0,
+            100.0,
+            1.0
+          ]
+        ],
+        "extents": [
+          200.0,
+          101.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/005_flange_pc.py",
+      "name": "005_flange_pc",
+      "code_chars": 437,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/005_flange_pc.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/005_flange_pc.stl",
+      "mesh_metrics": {
+        "vertices": 340,
+        "faces": 540,
+        "watertight": false,
+        "volume": null,
+        "bounds": [
+          [
+            -99.0,
+            -100.0,
+            -98.0
+          ],
+          [
+            99.0,
+            -72.88374,
+            97.0
+          ]
+        ],
+        "extents": [
+          198.0,
+          27.11626,
+          195.0
+        ]
+      },
+      "pointcloud_ref_metrics": {
+        "chamfer_norm_mean": 0.1120306883022836,
+        "a_to_b_mean": 0.15688162768448033,
+        "b_to_a_mean": 0.24432072574312427
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/006_l_bracket_pc.py",
+      "name": "006_l_bracket_pc",
+      "code_chars": 678,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/006_l_bracket_pc.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/006_l_bracket_pc.stl",
+      "mesh_metrics": {
+        "vertices": 451,
+        "faces": 753,
+        "watertight": false,
+        "volume": null,
+        "bounds": [
+          [
+            -100.25508,
+            -197.05983,
+            -90.0
+          ],
+          [
+            91.0,
+            -9.0,
+            109.0
+          ]
+        ],
+        "extents": [
+          191.25508,
+          188.05983,
+          199.0
+        ]
+      },
+      "pointcloud_ref_metrics": {
+        "chamfer_norm_mean": 0.4565146001941224,
+        "a_to_b_mean": 0.44797013010262077,
+        "b_to_a_mean": 0.39199055832491375
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/007_bracket_with_hole_pc.py",
+      "name": "007_bracket_with_hole_pc",
+      "code_chars": 791,
+      "syntax_ok": true,
+      "exec_export_ok": false,
+      "error": "StdFail_NotDone('BRep_API: command not done')",
+      "trace": "Traceback (most recent call last):\n  File \"/tmp/validate_task2_outputs.py\", line 29, in export_worker\n    exec(code, ns, ns)\n  File \"<string>\", line 4, in <module>\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 375, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 835, in segment\n    val = Edge.makeLine(p1, Vector(p2))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/occ_impl/shapes.py\", line 2647, in makeLine\n    BRepBuilderAPI_MakeEdge(Vector(v1).toPnt(), Vector(v2).toPnt()).Edge()\nOCP.OCP.StdFail.StdFail_NotDone: BRep_API: command not done\n"
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/008_t_bracket_pc.py",
+      "name": "008_t_bracket_pc",
+      "code_chars": 483,
+      "syntax_ok": true,
+      "exec_export_ok": false,
+      "error": "StdFail_NotDone('BRep_API: command not done')",
+      "trace": "Traceback (most recent call last):\n  File \"/tmp/validate_task2_outputs.py\", line 29, in export_worker\n    exec(code, ns, ns)\n  File \"<string>\", line 4, in <module>\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 960, in close\n    self.segment(self._endPoint(), self._startPoint(), tag)\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 375, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 825, in segment\n    val = Edge.makeLine(Vector(p1), Vector(p2))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/occ_impl/shapes.py\", line 2647, in makeLine\n    BRepBuilderAPI_MakeEdge(Vector(v1).toPnt(), Vector(v2).toPnt()).Edge()\nOCP.OCP.StdFail.StdFail_NotDone: BRep_API: command not done\n"
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/009_torus_ring_pc.py",
+      "name": "009_torus_ring_pc",
+      "code_chars": 710,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/009_torus_ring_pc.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/009_torus_ring_pc.stl",
+      "mesh_metrics": {
+        "vertices": 257,
+        "faces": 506,
+        "watertight": false,
+        "volume": null,
+        "bounds": [
+          [
+            -99.0,
+            -100.0,
+            -39.0
+          ],
+          [
+            -31.62168,
+            -89.0,
+            48.0
+          ]
+        ],
+        "extents": [
+          67.37832,
+          11.0,
+          87.0
+        ]
+      },
+      "pointcloud_ref_metrics": {
+        "chamfer_norm_mean": 0.09410810898238853,
+        "a_to_b_mean": 0.16572797988907523,
+        "b_to_a_mean": 0.2006159792751678
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/010_hex_nut_pc.py",
+      "name": "010_hex_nut_pc",
+      "code_chars": 687,
+      "syntax_ok": true,
+      "exec_export_ok": false,
+      "error": "StdFail_NotDone('GC_MakeArcOfCircle::Value() - no result')",
+      "trace": "Traceback (most recent call last):\n  File \"/tmp/validate_task2_outputs.py\", line 29, in export_worker\n    exec(code, ns, ns)\n  File \"<string>\", line 4, in <module>\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 375, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 881, in arc\n    val = Edge.makeThreePointArc(Vector(p1), Vector(p2), Vector(p3))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/occ_impl/shapes.py\", line 2616, in makeThreePointArc\n    ).Value()\n      ^^^^^^^\nOCP.OCP.StdFail.StdFail_NotDone: GC_MakeArcOfCircle::Value() - no result\n"
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/flange_drawing_img.py",
+      "name": "flange_drawing_img",
+      "code_chars": 833,
+      "syntax_ok": true,
+      "exec_export_ok": false,
+      "error": "StdFail_NotDone('GC_MakeArcOfCircle::Value() - no result')",
+      "trace": "Traceback (most recent call last):\n  File \"/tmp/validate_task2_outputs.py\", line 29, in export_worker\n    exec(code, ns, ns)\n  File \"<string>\", line 4, in <module>\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 375, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 881, in arc\n    val = Edge.makeThreePointArc(Vector(p1), Vector(p2), Vector(p3))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/occ_impl/shapes.py\", line 2616, in makeThreePointArc\n    ).Value()\n      ^^^^^^^\nOCP.OCP.StdFail.StdFail_NotDone: GC_MakeArcOfCircle::Value() - no result\n"
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/hex_nut_drawing_img.py",
+      "name": "hex_nut_drawing_img",
+      "code_chars": 895,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/hex_nut_drawing_img.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/hex_nut_drawing_img.stl",
+      "mesh_metrics": {
+        "vertices": 230,
+        "faces": 442,
+        "watertight": false,
+        "volume": null,
+        "bounds": [
+          [
+            -50.0,
+            -100.0,
+            -100.0
+          ],
+          [
+            21.0,
+            100.0,
+            62.0
+          ]
+        ],
+        "extents": [
+          71.0,
+          200.0,
+          162.0
+        ]
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/l_bracket_drawing_img.py",
+      "name": "l_bracket_drawing_img",
+      "code_chars": 855,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/l_bracket_drawing_img.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/l_bracket_drawing_img.stl",
+      "mesh_metrics": {
+        "vertices": 193,
+        "faces": 378,
+        "watertight": true,
+        "volume": 54498.82042687506,
+        "bounds": [
+          [
+            -41.0,
+            -100.0,
+            -62.11173
+          ],
+          [
+            2.0,
+            100.0,
+            50.0
+          ]
+        ],
+        "extents": [
+          43.0,
+          200.0,
+          112.11173
+        ]
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/spur_gear_drawing_img.py",
+      "name": "spur_gear_drawing_img",
+      "code_chars": 709,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/spur_gear_drawing_img.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/spur_gear_drawing_img.stl",
+      "mesh_metrics": {
+        "vertices": 534,
+        "faces": 1048,
+        "watertight": true,
+        "volume": 382847.23815528,
+        "bounds": [
+          [
+            -42.0,
+            -100.0,
+            -59.99969
+          ],
+          [
+            63.0,
+            100.0,
+            100.0
+          ]
+        ],
+        "extents": [
+          105.0,
+          200.0,
+          159.99969
+        ]
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/stepped_shaft_drawing_img.py",
+      "name": "stepped_shaft_drawing_img",
+      "code_chars": 669,
+      "syntax_ok": true,
+      "exec_export_ok": true,
+      "var": "r",
+      "step": "/workspace/outputs/task2/validation/cad_exports/stepped_shaft_drawing_img.step",
+      "stl": "/workspace/outputs/task2/validation/cad_exports/stepped_shaft_drawing_img.stl",
+      "mesh_metrics": {
+        "vertices": 16,
+        "faces": 28,
+        "watertight": false,
+        "volume": null,
+        "bounds": [
+          [
+            -3.0,
+            -100.0,
+            28.0
+          ],
+          [
+            3.0,
+            -89.0,
+            45.0
+          ]
+        ],
+        "extents": [
+          6.0,
+          11.0,
+          17.0
+        ]
+      }
+    },
+    {
+      "model": "cadrille",
+      "file": "/workspace/outputs/task2/cadrille/t_bracket_orthographic_img.py",
+      "name": "t_bracket_orthographic_img",
+      "code_chars": 1436,
+      "syntax_ok": true,
+      "exec_export_ok": false,
+      "error": "StdFail_NotDone('GC_MakeArcOfCircle::Value() - no result')",
+      "trace": "Traceback (most recent call last):\n  File \"/tmp/validate_task2_outputs.py\", line 29, in export_worker\n    exec(code, ns, ns)\n  File \"<string>\", line 4, in <module>\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 375, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 881, in arc\n    val = Edge.makeThreePointArc(Vector(p1), Vector(p2), Vector(p3))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/occ_impl/shapes.py\", line 2616, in makeThreePointArc\n    ).Value()\n      ^^^^^^^\nOCP.OCP.StdFail.StdFail_NotDone: GC_MakeArcOfCircle::Value() - no result\n"
+    },
+    {
+      "model": "zerotocad",
+      "file": "/workspace/outputs/task2/zerotocad/000_cylinder_shaft_from_pc.py",
+      "name": "000_cylinder_shaft_from_pc",
+      "code_chars": 3135,
+      "syntax_ok": false,
+      "syntax_error": "SyntaxError(\"'(' was never closed\", ('<unknown>', 63, 35, 'p0 = p0.lineTo(0.0, 0.0).setOrigin(0.0, 0\\n', 63, 0))"
+    },
+    {
+      "model": "zerotocad",
+      "file": "/workspace/outputs/task2/zerotocad/001_stepped_shaft_from_pc.py",
+      "name": "001_stepped_shaft_from_pc",
+      "code_chars": 6882,
+      "syntax_ok": true,
+      "exec_export_ok": false,
+      "error": "TypeError('Workplane.moveTo() takes from 1 to 3 positional arguments but 4 were given')",
+      "trace": "Traceback (most recent call last):\n  File \"/tmp/validate_task2_outputs.py\", line 29, in export_worker\n    exec(code, ns, ns)\n  File \"<string>\", line 26, in <module>\nTypeError: Workplane.moveTo() takes from 1 to 3 positional arguments but 4 were given\n"
+    },
+    {
+      "model": "zerotocad",
+      "file": "/workspace/outputs/task2/zerotocad/002_rectangular_block_from_pc.py",
+      "name": "002_rectangular_block_from_pc",
+      "code_chars": 4396,
+      "syntax_ok": false,
+      "syntax_error": "SyntaxError(\"'(' was never closed\", ('<unknown>', 68, 31, 'sphere = cq.Workplane(cq.Plane(cq.Vector\\n', 68, 0))"
+    },
+    {
+      "model": "zerotocad",
+      "file": "/workspace/outputs/task2/zerotocad/003_sphere_ball_from_pc.py",
+      "name": "003_sphere_ball_from_pc",
+      "code_chars": 8357,
+      "syntax_ok": true,
+      "exec_export_ok": false,
+      "error": "RuntimeError('no exportable CadQuery object variable found')",
+      "trace": "Traceback (most recent call last):\n  File \"/tmp/validate_task2_outputs.py\", line 40, in export_worker\n    raise RuntimeError('no exportable CadQuery object variable found')\nRuntimeError: no exportable CadQuery object variable found\n"
+    },
+    {
+      "model": "zerotocad",
+      "file": "/workspace/outputs/task2/zerotocad/004_cone_nozzle_from_pc.py",
+      "name": "004_cone_nozzle_from_pc",
+      "code_chars": 2182,
+      "syntax_ok": false,
+      "syntax_error": "SyntaxError(\"'(' was never closed\", ('<unknown>', 7, 18, 'rect = plane.rect(0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,\\n', 7, 0))"
+    },
+    {
+      "model": "zerotocad",
+      "file": "/workspace/outputs/task2/zerotocad/flange_drawing.py",
+      "name": "flange_drawing",
+      "code_chars": 6724,
+      "syntax_ok": true,
+      "exec_export_ok": false,
+      "error": "TypeError(\"Plane.__init__() missing 1 required positional argument: 'origin'\")",
+      "trace": "Traceback (most recent call last):\n  File \"/tmp/validate_task2_outputs.py\", line 29, in export_worker\n    exec(code, ns, ns)\n  File \"<string>\", line 11, in <module>\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 435, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\nTypeError: Plane.__init__() missing 1 required positional argument: 'origin'\n"
+    },
+    {
+      "model": "zerotocad",
+      "file": "/workspace/outputs/task2/zerotocad/hex_nut_drawing.py",
+      "name": "hex_nut_drawing",
+      "code_chars": 5278,
+      "syntax_ok": false,
+      "syntax_error": "SyntaxError(\"'(' was never closed\", ('<unknown>', 142, 23, 'thread = thread.lineTo(0,\\n', 142, 0))"
+    },
+    {
+      "model": "zerotocad",
+      "file": "/workspace/outputs/task2/zerotocad/l_bracket_drawing.py",
+      "name": "l_bracket_drawing",
+      "code_chars": 6758,
+      "syntax_ok": true,
+      "exec_export_ok": false,
+      "error": "RuntimeError('no exportable CadQuery object variable found')",
+      "trace": "Traceback (most recent call last):\n  File \"/tmp/validate_task2_outputs.py\", line 40, in export_worker\n    raise RuntimeError('no exportable CadQuery object variable found')\nRuntimeError: no exportable CadQuery object variable found\n"
+    },
+    {
+      "model": "zerotocad",
+      "file": "/workspace/outputs/task2/zerotocad/spur_gear_drawing.py",
+      "name": "spur_gear_drawing",
+      "code_chars": 3524,
+      "syntax_ok": false,
+      "syntax_error": "SyntaxError(\"'(' was never closed\", ('<unknown>', 203, 9, 'p.lineTo(0.5,\\n', 203, 0))"
+    },
+    {
+      "model": "zerotocad",
+      "file": "/workspace/outputs/task2/zerotocad/stepped_shaft_drawing.py",
+      "name": "stepped_shaft_drawing",
+      "code_chars": 6968,
+      "syntax_ok": true,
+      "exec_export_ok": false,
+      "error": "RuntimeError('no exportable CadQuery object variable found')",
+      "trace": "Traceback (most recent call last):\n  File \"/tmp/validate_task2_outputs.py\", line 40, in export_worker\n    raise RuntimeError('no exportable CadQuery object variable found')\nRuntimeError: no exportable CadQuery object variable found\n"
+    },
+    {
+      "model": "zerotocad",
+      "file": "/workspace/outputs/task2/zerotocad/t_bracket_orthographic.py",
+      "name": "t_bracket_orthographic",
+      "code_chars": 6413,
+      "syntax_ok": true,
+      "exec_export_ok": false,
+      "error": "DispatchError('__init__: 0 methods found', (<class 'cadquery.occ_impl.geom.Plane'>, <class 'cadquery.occ_impl.geom.Vector'>, <class 'cadquery.occ_impl.geom.Vector'>, <class 'cadquery.occ_impl.geom.Vector'>, <class 'cadquery.occ_impl.geom.Vector'>), set())",
+      "trace": "Traceback (most recent call last):\n  File \"/tmp/validate_task2_outputs.py\", line 29, in export_worker\n    exec(code, ns, ns)\n  File \"<string>\", line 21, in <module>\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 434, in __call__\n    func = self.dispatch(*params)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 365, in dispatch\n    return self[types]\n           ~~~~^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 360, in __missing__\n    return self.setdefault(types, self.select(types, self.parents(types)))\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 352, in select\n    raise DispatchError(f\"{self.__name__}: {len(keys)} methods found\", types, keys)\nmultimethod.DispatchError: ('__init__: 0 methods found', (<class 'cadquery.occ_impl.geom.Plane'>, <class 'cadquery.occ_impl.geom.Vector'>, <class 'cadquery.occ_impl.geom.Vector'>, <class 'cadquery.occ_impl.geom.Vector'>, <class 'cadquery.occ_impl.geom.Vector'>), set())\n"
+    }
+  ],
+  "svg": [
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0001_A solid cylinder shaft_ mechanical part_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 4,
+      "paths": 3,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.9902582168579102,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0001_A solid cylinder shaft_ mechanical part_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 7,
+      "paths": 6,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.6717681884765625,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0002_A stepped shaft with two different diameters_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 10,
+      "paths": 9,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.7706699371337891,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0002_A stepped shaft with two different diameters_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 8,
+      "paths": 7,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.7706699371337891,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0003_A rectangular block_ simple box shape_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 6,
+      "paths": 5,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.4051523208618164,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0003_A rectangular block_ simple box shape_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 4,
+      "paths": 3,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.42902374267578125,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0004_A sphere or ball bearing_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 2,
+      "paths": 1,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.23767471313476562,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0004_A sphere or ball bearing_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 2,
+      "paths": 1,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.23872661590576172,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0005_A cone-shaped nozzle_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 2,
+      "paths": 1,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.05297088623046875,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0005_A cone-shaped nozzle_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 5,
+      "paths": 4,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.36821842193603516,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0006_A circular flange with bolt holes_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 4,
+      "paths": 3,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.1652078628540039,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0006_A circular flange with bolt holes_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 2,
+      "paths": 1,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.6622095108032227,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0007_An L-shaped bracket_ right angle metal bracket_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 2,
+      "paths": 1,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.04336357116699219,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0007_An L-shaped bracket_ right angle metal bracket_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 2,
+      "paths": 1,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.04336357116699219,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0008_A bracket with a central mounting hole_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 6,
+      "paths": 5,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.5146827697753906,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0008_A bracket with a central mounting hole_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 12,
+      "paths": 11,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.06750869750976562,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0009_A T-shaped bracket_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 5,
+      "paths": 4,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.4437704086303711,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0009_A T-shaped bracket_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 2,
+      "paths": 1,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.12834739685058594,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0010_A torus or ring shape_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 2,
+      "paths": 1,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.2623443603515625,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0010_A torus or ring shape_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 2,
+      "paths": 1,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.09276962280273438,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0011_A hexagonal nut with threaded hole_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 3,
+      "paths": 2,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.38065528869628906,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/text_to_svg/0011_A hexagonal nut with threaded hole_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 2,
+      "paths": 1,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.2473926544189453,
+      "task": "text_to_svg"
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/image_to_svg/flange_drawing_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 16,
+      "paths": 15,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.12637805938720703,
+      "task": "image_to_svg",
+      "image_similarity": {
+        "mse_0_1": 0.041555434465408325,
+        "ink_iou": 0.11683742109075856
+      }
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/image_to_svg/flange_drawing_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 42,
+      "paths": 41,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.08961772918701172,
+      "task": "image_to_svg",
+      "image_similarity": {
+        "mse_0_1": 0.0321367084980011,
+        "ink_iou": 0.07861242825056151
+      }
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/image_to_svg/hex_nut_drawing_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 6,
+      "paths": 5,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.11726093292236328,
+      "task": "image_to_svg",
+      "image_similarity": {
+        "mse_0_1": 0.11244583129882812,
+        "ink_iou": 0.050377274744784734
+      }
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/image_to_svg/hex_nut_drawing_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 6,
+      "paths": 5,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.12727642059326172,
+      "task": "image_to_svg",
+      "image_similarity": {
+        "mse_0_1": 0.11855608969926834,
+        "ink_iou": 0.07683413916333824
+      }
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/image_to_svg/l_bracket_drawing_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 39,
+      "paths": 38,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.032586097717285156,
+      "task": "image_to_svg",
+      "image_similarity": {
+        "mse_0_1": 0.02344846911728382,
+        "ink_iou": 0.06939985181526302
+      }
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/image_to_svg/l_bracket_drawing_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 64,
+      "paths": 63,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.02126312255859375,
+      "task": "image_to_svg",
+      "image_similarity": {
+        "mse_0_1": 0.018091000616550446,
+        "ink_iou": 0.1531900375298533
+      }
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/image_to_svg/spur_gear_drawing_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 2,
+      "paths": 1,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.08922290802001953,
+      "task": "image_to_svg",
+      "image_similarity": {
+        "mse_0_1": 0.08357778936624527,
+        "ink_iou": 0.050454360504543605
+      }
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/image_to_svg/t_bracket_orthographic_candidate_1.svg",
+      "parse_ok": true,
+      "elements": 4,
+      "paths": 3,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.0240020751953125,
+      "task": "image_to_svg",
+      "image_similarity": {
+        "mse_0_1": 0.024938590824604034,
+        "ink_iou": 0.03350515463917526
+      }
+    },
+    {
+      "path": "/workspace/outputs/task2/omnisvg/image_to_svg/t_bracket_orthographic_candidate_2.svg",
+      "parse_ok": true,
+      "elements": 33,
+      "paths": 32,
+      "tags": [
+        "path",
+        "svg"
+      ],
+      "png_exists": true,
+      "png_size": [
+        1024,
+        1024
+      ],
+      "png_nonwhite_frac": 0.16268539428710938,
+      "task": "image_to_svg",
+      "image_similarity": {
+        "mse_0_1": 0.15050716698169708,
+        "ink_iou": 0.10027590963959303
+      }
+    }
+  ],
+  "summary": {
+    "cad_files": 33,
+    "cad_syntax_ok": 28,
+    "cad_exec_export_ok": 16,
+    "svg_files": 31,
+    "svg_parse_ok": 31,
+    "svg_png_exists": 31,
+    "cad_by_model": {
+      "cadrille": {
+        "n": 22,
+        "syntax": 22,
+        "exec": 16
+      },
+      "zerotocad": {
+        "n": 11,
+        "syntax": 6,
+        "exec": 0
+      }
+    },
+    "svg_by_task": {
+      "text_to_svg": {
+        "n": 22,
+        "parse": 22,
+        "png": 22
+      },
+      "image_to_svg": {
+        "n": 9,
+        "parse": 9,
+        "png": 9
+      }
+    }
+  }
+}

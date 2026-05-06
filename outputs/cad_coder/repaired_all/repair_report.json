@@ -1,0 +1,79 @@
+[
+  {
+    "file": "00002718_cadcoder.py",
+    "returncode": 0,
+    "step_exists": true,
+    "stl_exists": true,
+    "stderr_tail": "",
+    "stdout_tail": "",
+    "repaired_py": "/workspace/outputs/cad_coder/repaired_all/00002718_cadcoder_repaired.py",
+    "step": "/workspace/outputs/cad_coder/repaired_all/00002718_cadcoder_repaired.step",
+    "stl": "/workspace/outputs/cad_coder/repaired_all/00002718_cadcoder_repaired.stl"
+  },
+  {
+    "file": "flange_drawing_cadcoder.py",
+    "returncode": 0,
+    "step_exists": true,
+    "stl_exists": true,
+    "stderr_tail": "",
+    "stdout_tail": "",
+    "repaired_py": "/workspace/outputs/cad_coder/repaired_all/flange_drawing_cadcoder_repaired.py",
+    "step": "/workspace/outputs/cad_coder/repaired_all/flange_drawing_cadcoder_repaired.step",
+    "stl": "/workspace/outputs/cad_coder/repaired_all/flange_drawing_cadcoder_repaired.stl"
+  },
+  {
+    "file": "hex_nut_drawing_cadcoder.py",
+    "returncode": 0,
+    "step_exists": true,
+    "stl_exists": true,
+    "stderr_tail": "",
+    "stdout_tail": "",
+    "repaired_py": "/workspace/outputs/cad_coder/repaired_all/hex_nut_drawing_cadcoder_repaired.py",
+    "step": "/workspace/outputs/cad_coder/repaired_all/hex_nut_drawing_cadcoder_repaired.step",
+    "stl": "/workspace/outputs/cad_coder/repaired_all/hex_nut_drawing_cadcoder_repaired.stl"
+  },
+  {
+    "file": "l_bracket_drawing_cadcoder.py",
+    "returncode": 0,
+    "step_exists": true,
+    "stl_exists": true,
+    "stderr_tail": "",
+    "stdout_tail": "",
+    "repaired_py": "/workspace/outputs/cad_coder/repaired_all/l_bracket_drawing_cadcoder_repaired.py",
+    "step": "/workspace/outputs/cad_coder/repaired_all/l_bracket_drawing_cadcoder_repaired.step",
+    "stl": "/workspace/outputs/cad_coder/repaired_all/l_bracket_drawing_cadcoder_repaired.stl"
+  },
+  {
+    "file": "spur_gear_drawing_cadcoder.py",
+    "returncode": 0,
+    "step_exists": true,
+    "stl_exists": true,
+    "stderr_tail": "",
+    "stdout_tail": "",
+    "repaired_py": "/workspace/outputs/cad_coder/repaired_all/spur_gear_drawing_cadcoder_repaired.py",
+    "step": "/workspace/outputs/cad_coder/repaired_all/spur_gear_drawing_cadcoder_repaired.step",
+    "stl": "/workspace/outputs/cad_coder/repaired_all/spur_gear_drawing_cadcoder_repaired.stl"
+  },
+  {
+    "file": "stepped_shaft_drawing_cadcoder.py",
+    "returncode": 0,
+    "step_exists": true,
+    "stl_exists": true,
+    "stderr_tail": "",
+    "stdout_tail": "",
+    "repaired_py": "/workspace/outputs/cad_coder/repaired_all/stepped_shaft_drawing_cadcoder_repaired.py",
+    "step": "/workspace/outputs/cad_coder/repaired_all/stepped_shaft_drawing_cadcoder_repaired.step",
+    "stl": "/workspace/outputs/cad_coder/repaired_all/stepped_shaft_drawing_cadcoder_repaired.stl"
+  },
+  {
+    "file": "t_bracket_orthographic_cadcoder.py",
+    "returncode": 0,
+    "step_exists": true,
+    "stl_exists": true,
+    "stderr_tail": "",
+    "stdout_tail": "",
+    "repaired_py": "/workspace/outputs/cad_coder/repaired_all/t_bracket_orthographic_cadcoder_repaired.py",
+    "step": "/workspace/outputs/cad_coder/repaired_all/t_bracket_orthographic_cadcoder_repaired.step",
+    "stl": "/workspace/outputs/cad_coder/repaired_all/t_bracket_orthographic_cadcoder_repaired.stl"
+  }
+]

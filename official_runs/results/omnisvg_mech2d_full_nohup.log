@@ -1,0 +1,2 @@
+nohup: ignoring input
+/workspace/official_runs/wrappers/run_omnisvg_mech2d_full.sh: line 18: 138888 Segmentation fault      (core dumped) python inference.py --task image-to-svg --input "$IN" --output "$OUT/raw_outputs" --model-size 8B --num-candidates 2 --temperature 0.1 --save-all-candidates > "$LOG" 2>&1

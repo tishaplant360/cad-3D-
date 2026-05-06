@@ -1,0 +1,27 @@
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+============================================================
+OmniSVG Inference Script
+============================================================
+Task: image-to-svg
+Model Size: 4B
+Input: /workspace/official_runs/preprocessed_mech2d_full/omnisvg
+Output: /workspace/official_runs/results/omnisvg_mech2d_full_official_4b/raw_outputs
+Default Device: cuda:0
+Precision: torch.bfloat16
+Num Candidates: 2
+Max Length: 1536
+============================================================
+
+============================================================
+Loading 4B Model
+============================================================
+Qwen model: Qwen/Qwen2.5-VL-3B-Instruct
+OmniSVG weights: OmniSVG/OmniSVG1.1_4B
+Precision: torch.bfloat16
+
+[1/3] Loading tokenizer and processor...
+Tokenizer and processor loaded successfully!
+
+[2/3] Initializing SketchDecoder...
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:04<00:04,  4.08s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  4.28s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  4.25s/it]
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`

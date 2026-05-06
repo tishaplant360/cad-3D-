@@ -1,0 +1,3 @@
+import cadquery as cq
+w0=cq.Workplane('XY',origin=(0,0,-10))
+r=w0.sketch().segment((-96,-11),(-62,-11)).segment((-62,-58)).segment((-1,-58)).segment((-1,-11)).segment((33,-11)).segment((33,11)).segment((-1,11)).segment((-1,58)).segment((-62,58)).segment((-62,11)).segment((-96,11)).close().assemble().finalize().extrude(5).union(w0.sketch().segment((-100,-62),(100,-62)).segment((100,62)).segment((75,62)).arc((63,60),(51,62)).segment((-100,62)).close().assemble().push([(-75,0)]).circle(15,mode='s').push([(75,0)]).circle(15,mode='s').finalize().extrude(20))

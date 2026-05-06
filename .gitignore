@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+envs/
+cadenv/
+models/
+outputs/
+official_runs/
+reports/
+previous/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.log
+*.tmp

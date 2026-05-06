@@ -1,0 +1,24 @@
+[0m[31m2026-05-06 09:19:23.577 (   0.024s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 51 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.578 (   0.024s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 52 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.578 (   0.025s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 53 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.578 (   0.025s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 54 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.578 (   0.025s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 55 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.578 (   0.025s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 56 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.578 (   0.025s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 60 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.578 (   0.025s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 61 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.578 (   0.025s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 62 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.578 (   0.025s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 63 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.578 (   0.025s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 64 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.578 (   0.025s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 65 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.578 (   0.025s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 66 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.578 (   0.025s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 67 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.578 (   0.025s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 74 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 09:19:23.579 (   0.026s) [    7F80BF82B000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x2a540b10): Unsupported cell type: 81 Setting to vtkEmptyCell[0m
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repos/point2cad/point2cad/main.py", line 10, in <module>
+    from point2cad.io_utils import save_unclipped_meshes, save_clipped_meshes, save_topology
+  File "/workspace/repos/point2cad/point2cad/io_utils.py", line 4, in <module>
+    import pymesh
+ModuleNotFoundError: No module named 'pymesh'

@@ -1,0 +1,32 @@
+[
+  {
+    "model": "hawp",
+    "input": "/workspace/inputs/engineering_drawings/flange_drawing.png",
+    "runtime_sec": 2.1224942207336426,
+    "gpu_mb_peak": 0.0,
+    "primitives": {},
+    "metrics": {},
+    "error": "Traceback (most recent call last):\n  File \"/workspace/notebooks/raster_to_cad_benchmark.py\", line 373, in run_hawp\n    from hawp.fsl.model import HAWP as HAWPModel\nImportError: cannot import name 'HAWP' from 'hawp.fsl.model' (/workspace/repos/hawp/hawp/fsl/model/__init__.py)\n",
+    "status": "error"
+  },
+  {
+    "model": "hawp",
+    "input": "/workspace/inputs/engineering_drawings/hex_nut_drawing.png",
+    "runtime_sec": 0.0002372264862060547,
+    "gpu_mb_peak": 0.0,
+    "primitives": {},
+    "metrics": {},
+    "error": "Traceback (most recent call last):\n  File \"/workspace/notebooks/raster_to_cad_benchmark.py\", line 373, in run_hawp\n    from hawp.fsl.model import HAWP as HAWPModel\nImportError: cannot import name 'HAWP' from 'hawp.fsl.model' (/workspace/repos/hawp/hawp/fsl/model/__init__.py)\n",
+    "status": "error"
+  },
+  {
+    "model": "hawp",
+    "input": "/workspace/inputs/engineering_drawings/l_bracket_drawing.png",
+    "runtime_sec": 0.00015354156494140625,
+    "gpu_mb_peak": 0.0,
+    "primitives": {},
+    "metrics": {},
+    "error": "Traceback (most recent call last):\n  File \"/workspace/notebooks/raster_to_cad_benchmark.py\", line 373, in run_hawp\n    from hawp.fsl.model import HAWP as HAWPModel\nImportError: cannot import name 'HAWP' from 'hawp.fsl.model' (/workspace/repos/hawp/hawp/fsl/model/__init__.py)\n",
+    "status": "error"
+  }
+]

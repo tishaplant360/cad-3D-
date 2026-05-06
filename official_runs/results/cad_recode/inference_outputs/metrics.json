@@ -1,0 +1,32 @@
+[
+  {
+    "sample": "000",
+    "exec_ok": true,
+    "cd": 0.0005130286642875201,
+    "py_len": 371
+  },
+  {
+    "sample": "001",
+    "exec_ok": true,
+    "cd": 0.001732336328040083,
+    "py_len": 220
+  },
+  {
+    "sample": "002",
+    "exec_ok": true,
+    "cd": 0.0005399642792576319,
+    "py_len": 185
+  },
+  {
+    "sample": "003",
+    "exec_ok": false,
+    "cd": null,
+    "py_len": 578
+  },
+  {
+    "sample": "004",
+    "exec_ok": true,
+    "cd": 0.0006351294570483804,
+    "py_len": 559
+  }
+]

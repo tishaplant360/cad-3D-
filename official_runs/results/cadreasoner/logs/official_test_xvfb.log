@@ -1,0 +1,75 @@
+nohup: ignoring input
+[0m[31m2026-05-06 04:26:39.758 (   0.269s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 51 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.758 (   0.269s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 52 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.759 (   0.269s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 53 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.759 (   0.269s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 54 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.759 (   0.269s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 55 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.759 (   0.270s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 56 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.759 (   0.270s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 60 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.759 (   0.270s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 61 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.759 (   0.270s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 62 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.759 (   0.270s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 63 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.759 (   0.270s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 64 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.759 (   0.270s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 65 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.759 (   0.270s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 66 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.759 (   0.270s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 67 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.759 (   0.270s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 74 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:39.760 (   0.271s) [    7F6FFEFAC000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0xb2b2c20): Unsupported cell type: 81 Setting to vtkEmptyCell[0m
+------------------------------ cadreasoner_webgt_stl iter_num = 1 ------------------------------
+[0m[31m2026-05-06 04:26:47.137 (   0.208s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 51 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.138 (   0.208s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 52 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.138 (   0.209s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 53 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.138 (   0.209s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 54 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.138 (   0.209s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 55 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.138 (   0.209s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 56 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.138 (   0.209s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 60 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.138 (   0.209s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 61 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.138 (   0.209s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 62 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.138 (   0.209s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 63 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.138 (   0.209s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 64 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.138 (   0.209s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 65 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.138 (   0.209s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 66 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.138 (   0.209s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 67 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.138 (   0.209s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 74 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:26:47.139 (   0.210s) [    7F0F8F305000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3a897860): Unsupported cell type: 81 Setting to vtkEmptyCell[0m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 423/729 [00:00<00:00, 4223.54it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 4877.46it/s]
+[transformers] [1mQwen2VLForConditionalGeneration LOAD REPORT[0m from: kulibinai/CADReasoner
+Key            | Status  | 
+---------------+---------+-
+lm_head.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Code generation:   0%|          | 0/5 [00:00<?, ?it/s]Code generation:  20%|██        | 1/5 [00:41<02:45, 41.36s/it]Code generation:  40%|████      | 2/5 [01:19<01:58, 39.48s/it]Code generation:  60%|██████    | 3/5 [01:57<01:17, 38.92s/it]Code generation:  80%|████████  | 4/5 [02:36<00:38, 38.93s/it]Code generation: 100%|██████████| 5/5 [03:15<00:00, 38.71s/it]Code generation: 100%|██████████| 5/5 [03:15<00:00, 39.01s/it]
+[0m[31m2026-05-06 04:30:23.363 (   0.227s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 51 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.363 (   0.227s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 52 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.363 (   0.227s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 53 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.363 (   0.227s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 54 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.363 (   0.227s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 55 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.363 (   0.227s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 56 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.363 (   0.227s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 60 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.363 (   0.227s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 61 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.363 (   0.227s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 62 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.363 (   0.227s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 63 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.363 (   0.227s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 64 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.363 (   0.227s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 65 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.363 (   0.227s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 66 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.364 (   0.227s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 67 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.364 (   0.228s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 74 Setting to vtkEmptyCell[0m
+[0m[31m2026-05-06 04:30:23.364 (   0.228s) [    7F451E77F000]     vtkGenericCell.cxx:428    ERR| vtkGenericCell (0x3e83a7a0): Unsupported cell type: 81 Setting to vtkEmptyCell[0m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 10785.51it/s]
+[transformers] [1mQwen2VLForConditionalGeneration LOAD REPORT[0m from: kulibinai/CADReasoner
+Key            | Status  | 
+---------------+---------+-
+lm_head.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Code generation:   0%|          | 0/20 [00:00<?, ?it/s][transformers] Passing `generation_config` together with generation-related arguments=({'temperature', 'do_sample', 'top_k', 'max_new_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+Code generation:   5%|▌         | 1/20 [00:39<12:37, 39.86s/it]Code generation:  10%|█         | 2/20 [01:17<11:38, 38.78s/it]Code generation:  15%|█▌        | 3/20 [01:57<11:02, 39.00s/it]Code generation:  20%|██        | 4/20 [02:35<10:18, 38.64s/it]Code generation:  25%|██▌       | 5/20 [03:13<09:35, 38.34s/it]Code generation:  30%|███       | 6/20 [03:50<08:54, 38.15s/it]Code generation:  35%|███▌      | 7/20 [04:28<08:15, 38.08s/it]Code generation:  40%|████      | 8/20 [05:06<07:34, 37.86s/it]Code generation:  45%|████▌     | 9/20 [05:43<06:55, 37.75s/it]Code generation:  50%|█████     | 10/20 [06:21<06:19, 37.91s/it]Code generation:  55%|█████▌    | 11/20 [06:59<05:40, 37.83s/it]Code generation:  60%|██████    | 12/20 [07:37<05:01, 37.72s/it]Code generation:  65%|██████▌   | 13/20 [08:15<04:24, 37.81s/it]Code generation:  70%|███████   | 14/20 [08:52<03:45, 37.65s/it]Code generation:  75%|███████▌  | 15/20 [09:29<03:07, 37.57s/it]Code generation:  80%|████████  | 16/20 [10:08<02:31, 37.87s/it]Code generation:  85%|████████▌ | 17/20 [10:46<01:53, 37.90s/it]Code generation:  90%|█████████ | 18/20 [11:23<01:15, 37.84s/it]Code generation:  95%|█████████▌| 19/20 [12:01<00:37, 37.89s/it]Code generation: 100%|██████████| 20/20 [12:39<00:00, 37.78s/it]Code generation: 100%|██████████| 20/20 [12:39<00:00, 37.98s/it]
+Generating meshes:   0%|          | 0/25 [00:00<?, ?it/s]Generating meshes: 100%|██████████| 25/25 [00:30<00:00,  1.22s/it]Generating meshes: 100%|██████████| 25/25 [00:30<00:00,  1.22s/it]
+Predictions scoring: 0it [00:00, ?it/s]Predictions scoring: 0it [00:00, ?it/s]

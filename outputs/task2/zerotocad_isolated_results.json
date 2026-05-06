@@ -1,0 +1,101 @@
+[
+  {
+    "model": "zerotocad",
+    "input": "flange_drawing",
+    "mode": "image_8view",
+    "output": "/workspace/outputs/task2/zerotocad/flange_drawing.py",
+    "runtime_sec": 57.56618022918701,
+    "status": "success",
+    "code_length": 6734
+  },
+  {
+    "model": "zerotocad",
+    "input": "hex_nut_drawing",
+    "mode": "image_8view",
+    "output": "/workspace/outputs/task2/zerotocad/hex_nut_drawing.py",
+    "runtime_sec": 56.55350112915039,
+    "status": "success",
+    "code_length": 5288
+  },
+  {
+    "model": "zerotocad",
+    "input": "l_bracket_drawing",
+    "mode": "image_8view",
+    "output": "/workspace/outputs/task2/zerotocad/l_bracket_drawing.py",
+    "runtime_sec": 56.70549297332764,
+    "status": "success",
+    "code_length": 6768
+  },
+  {
+    "model": "zerotocad",
+    "input": "spur_gear_drawing",
+    "mode": "image_8view",
+    "output": "/workspace/outputs/task2/zerotocad/spur_gear_drawing.py",
+    "runtime_sec": 56.98151731491089,
+    "status": "success",
+    "code_length": 3534
+  },
+  {
+    "model": "zerotocad",
+    "input": "stepped_shaft_drawing",
+    "mode": "image_8view",
+    "output": "/workspace/outputs/task2/zerotocad/stepped_shaft_drawing.py",
+    "runtime_sec": 56.38157081604004,
+    "status": "success",
+    "code_length": 6978
+  },
+  {
+    "model": "zerotocad",
+    "input": "t_bracket_orthographic",
+    "mode": "image_8view",
+    "output": "/workspace/outputs/task2/zerotocad/t_bracket_orthographic.py",
+    "runtime_sec": 56.803799867630005,
+    "status": "success",
+    "code_length": 6423
+  },
+  {
+    "model": "zerotocad",
+    "input": "000_cylinder_shaft",
+    "mode": "pointcloud_rendered",
+    "output": "/workspace/outputs/task2/zerotocad/000_cylinder_shaft_from_pc.py",
+    "runtime_sec": 55.85254979133606,
+    "status": "success",
+    "code_length": 3145
+  },
+  {
+    "model": "zerotocad",
+    "input": "001_stepped_shaft",
+    "mode": "pointcloud_rendered",
+    "output": "/workspace/outputs/task2/zerotocad/001_stepped_shaft_from_pc.py",
+    "runtime_sec": 55.823594093322754,
+    "status": "success",
+    "code_length": 6892
+  },
+  {
+    "model": "zerotocad",
+    "input": "002_rectangular_block",
+    "mode": "pointcloud_rendered",
+    "output": "/workspace/outputs/task2/zerotocad/002_rectangular_block_from_pc.py",
+    "runtime_sec": 55.67181611061096,
+    "status": "success",
+    "code_length": 4406
+  },
+  {
+    "model": "zerotocad",
+    "input": "003_sphere_ball",
+    "mode": "pointcloud_rendered",
+    "output": "/workspace/outputs/task2/zerotocad/003_sphere_ball_from_pc.py",
+    "runtime_sec": 56.30666756629944,
+    "status": "success",
+    "code_length": 8368
+  },
+  {
+    "model": "zerotocad",
+    "input": "004_cone_nozzle",
+    "mode": "pointcloud_rendered",
+    "output": "/workspace/outputs/task2/zerotocad/004_cone_nozzle_from_pc.py",
+    "runtime_sec": 56.060346364974976,
+    "status": "success",
+    "code_length": 2193
+  }
+]

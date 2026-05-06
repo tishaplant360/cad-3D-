@@ -1,0 +1,27 @@
+[
+  {
+    "sample": "000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766",
+    "stl": "/workspace/official_runs/prepared/cadreasoner_webgt_stl/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766.stl",
+    "source": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766/gt.stl"
+  },
+  {
+    "sample": "001_43f528fb-1cf9-0403-f87c-89ad92fcb66a",
+    "stl": "/workspace/official_runs/prepared/cadreasoner_webgt_stl/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a.stl",
+    "source": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a/gt.stl"
+  },
+  {
+    "sample": "002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4",
+    "stl": "/workspace/official_runs/prepared/cadreasoner_webgt_stl/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4.stl",
+    "source": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4/gt.stl"
+  },
+  {
+    "sample": "003_483390ae-e220-3ad5-bef2-e7b4dceab6ca",
+    "stl": "/workspace/official_runs/prepared/cadreasoner_webgt_stl/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca.stl",
+    "source": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca/gt.stl"
+  },
+  {
+    "sample": "004_03268468-a89c-ae45-89f1-65d64c461bc0",
+    "stl": "/workspace/official_runs/prepared/cadreasoner_webgt_stl/004_03268468-a89c-ae45-89f1-65d64c461bc0.stl",
+    "source": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/004_03268468-a89c-ae45-89f1-65d64c461bc0/gt.stl"
+  }
+]

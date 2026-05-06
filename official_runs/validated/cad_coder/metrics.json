@@ -1,0 +1,72 @@
+{
+  "model": "CAD-Coder",
+  "input_type": "raster_rendered_ABC_dataset",
+  "output_type": "CadQuery_Python \u2192 STEP/STL",
+  "samples": 5,
+  "exec_ok": 5,
+  "export_ok": 5,
+  "execution_rate": 1.0,
+  "export_rate": 1.0,
+  "records": [
+    {
+      "question_id": 111911,
+      "image": "00675497_0.png",
+      "stem": "00675497_0",
+      "syntax_ok": true,
+      "exec_time": 0.015268087387084961,
+      "exec_ok": true,
+      "export_ok": true,
+      "step": "/workspace/official_runs/results/cad_coder/inference_outputs/exports/00675497_0_pred.step",
+      "stl": "/workspace/official_runs/results/cad_coder/inference_outputs/exports/00675497_0_pred.stl",
+      "panel": "/workspace/official_runs/results/cad_coder/comparison_panels/00675497_0_panel.png"
+    },
+    {
+      "question_id": 71404,
+      "image": "00442545_0.png",
+      "stem": "00442545_0",
+      "syntax_ok": true,
+      "exec_time": 0.06764650344848633,
+      "exec_ok": true,
+      "export_ok": true,
+      "step": "/workspace/official_runs/results/cad_coder/inference_outputs/exports/00442545_0_pred.step",
+      "stl": "/workspace/official_runs/results/cad_coder/inference_outputs/exports/00442545_0_pred.stl",
+      "panel": "/workspace/official_runs/results/cad_coder/comparison_panels/00442545_0_panel.png"
+    },
+    {
+      "question_id": 87756,
+      "image": "00534824_0.png",
+      "stem": "00534824_0",
+      "syntax_ok": true,
+      "exec_time": 0.06835627555847168,
+      "exec_ok": true,
+      "export_ok": true,
+      "step": "/workspace/official_runs/results/cad_coder/inference_outputs/exports/00534824_0_pred.step",
+      "stl": "/workspace/official_runs/results/cad_coder/inference_outputs/exports/00534824_0_pred.stl",
+      "panel": "/workspace/official_runs/results/cad_coder/comparison_panels/00534824_0_panel.png"
+    },
+    {
+      "question_id": 156570,
+      "image": "00955962_0.png",
+      "stem": "00955962_0",
+      "syntax_ok": true,
+      "exec_time": 0.02060842514038086,
+      "exec_ok": true,
+      "export_ok": true,
+      "step": "/workspace/official_runs/results/cad_coder/inference_outputs/exports/00955962_0_pred.step",
+      "stl": "/workspace/official_runs/results/cad_coder/inference_outputs/exports/00955962_0_pred.stl",
+      "panel": "/workspace/official_runs/results/cad_coder/comparison_panels/00955962_0_panel.png"
+    },
+    {
+      "question_id": 114829,
+      "image": "00694405_0.png",
+      "stem": "00694405_0",
+      "syntax_ok": true,
+      "exec_time": 0.047536611557006836,
+      "exec_ok": true,
+      "export_ok": true,
+      "step": "/workspace/official_runs/results/cad_coder/inference_outputs/exports/00694405_0_pred.step",
+      "stl": "/workspace/official_runs/results/cad_coder/inference_outputs/exports/00694405_0_pred.stl",
+      "panel": "/workspace/official_runs/results/cad_coder/comparison_panels/00694405_0_panel.png"
+    }
+  ]
+}

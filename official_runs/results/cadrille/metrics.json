@@ -1,0 +1,80 @@
+{
+  "model": "Cadrille",
+  "samples": 5,
+  "syntax_ok": 5,
+  "exec_ok": 4,
+  "export_ok": 4,
+  "chamfer": [
+    0.0129502315602535,
+    0.02081722069305772,
+    0.015450443149250466,
+    0.029063453806194066
+  ],
+  "records": [
+    {
+      "sample": "000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766",
+      "prediction": "/workspace/official_runs/outputs/cadrille_webgt_pc_py/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766+0.py",
+      "syntax_ok": true,
+      "exec_ok": true,
+      "export_ok": true,
+      "error": "ModuleNotFoundError(\"No module named 'pyglet'\")",
+      "step": "/workspace/official_runs/results/cadrille/exports/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766_cadrille.step",
+      "stl": "/workspace/official_runs/results/cadrille/exports/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766_cadrille.stl",
+      "faces": 1028,
+      "watertight": true,
+      "chamfer": 0.0129502315602535,
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/validate_cadrille.py\", line 60, in <module>\n    render(pm,pred_png); render(gm,gt_png)\n    ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/validate_cadrille.py\", line 36, in render\n    scene=mesh.scene(); png=scene.save_image(resolution=(420,320), visible=True)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/scene/scene.py\", line 1066, in save_image\n    from ..viewer.windowed import render_scene\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/viewer/windowed.py\", line 14, in <module>\n    import pyglet\nModuleNotFoundError: No module named 'pyglet'\n"
+    },
+    {
+      "sample": "001_43f528fb-1cf9-0403-f87c-89ad92fcb66a",
+      "prediction": "/workspace/official_runs/outputs/cadrille_webgt_pc_py/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a+0.py",
+      "syntax_ok": true,
+      "exec_ok": true,
+      "export_ok": true,
+      "error": "ModuleNotFoundError(\"No module named 'pyglet'\")",
+      "step": "/workspace/official_runs/results/cadrille/exports/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a_cadrille.step",
+      "stl": "/workspace/official_runs/results/cadrille/exports/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a_cadrille.stl",
+      "faces": 1528,
+      "watertight": true,
+      "chamfer": 0.02081722069305772,
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/validate_cadrille.py\", line 60, in <module>\n    render(pm,pred_png); render(gm,gt_png)\n    ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/validate_cadrille.py\", line 36, in render\n    scene=mesh.scene(); png=scene.save_image(resolution=(420,320), visible=True)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/scene/scene.py\", line 1066, in save_image\n    from ..viewer.windowed import render_scene\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/viewer/windowed.py\", line 14, in <module>\n    import pyglet\nModuleNotFoundError: No module named 'pyglet'\n"
+    },
+    {
+      "sample": "002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4",
+      "prediction": "/workspace/official_runs/outputs/cadrille_webgt_pc_py/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4+0.py",
+      "syntax_ok": true,
+      "exec_ok": true,
+      "export_ok": true,
+      "error": "ModuleNotFoundError(\"No module named 'pyglet'\")",
+      "step": "/workspace/official_runs/results/cadrille/exports/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4_cadrille.step",
+      "stl": "/workspace/official_runs/results/cadrille/exports/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4_cadrille.stl",
+      "faces": 44,
+      "watertight": true,
+      "chamfer": 0.015450443149250466,
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/validate_cadrille.py\", line 60, in <module>\n    render(pm,pred_png); render(gm,gt_png)\n    ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/validate_cadrille.py\", line 36, in render\n    scene=mesh.scene(); png=scene.save_image(resolution=(420,320), visible=True)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/scene/scene.py\", line 1066, in save_image\n    from ..viewer.windowed import render_scene\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/viewer/windowed.py\", line 14, in <module>\n    import pyglet\nModuleNotFoundError: No module named 'pyglet'\n"
+    },
+    {
+      "sample": "003_483390ae-e220-3ad5-bef2-e7b4dceab6ca",
+      "prediction": "/workspace/official_runs/outputs/cadrille_webgt_pc_py/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca+0.py",
+      "syntax_ok": true,
+      "exec_ok": true,
+      "export_ok": true,
+      "error": "ModuleNotFoundError(\"No module named 'pyglet'\")",
+      "step": "/workspace/official_runs/results/cadrille/exports/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca_cadrille.step",
+      "stl": "/workspace/official_runs/results/cadrille/exports/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca_cadrille.stl",
+      "faces": 686,
+      "watertight": true,
+      "chamfer": 0.029063453806194066,
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/validate_cadrille.py\", line 60, in <module>\n    render(pm,pred_png); render(gm,gt_png)\n    ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/validate_cadrille.py\", line 36, in render\n    scene=mesh.scene(); png=scene.save_image(resolution=(420,320), visible=True)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/scene/scene.py\", line 1066, in save_image\n    from ..viewer.windowed import render_scene\n  File \"/workspace/cadenv/lib/python3.11/site-packages/trimesh/viewer/windowed.py\", line 14, in <module>\n    import pyglet\nModuleNotFoundError: No module named 'pyglet'\n"
+    },
+    {
+      "sample": "004_03268468-a89c-ae45-89f1-65d64c461bc0",
+      "prediction": "/workspace/official_runs/outputs/cadrille_webgt_pc_py/004_03268468-a89c-ae45-89f1-65d64c461bc0+0.py",
+      "syntax_ok": true,
+      "exec_ok": false,
+      "export_ok": false,
+      "error": "StdFail_NotDone('GC_MakeArcOfCircle::Value() - no result')",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/validate_cadrille.py\", line 48, in <module>\n    ns={'cq':cq}; exec(code,ns); rec['exec_ok']=True\n                  ^^^^^^^^^^^^^\n  File \"<string>\", line 3, in <module>\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 375, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 867, in arc\n    val = Edge.makeThreePointArc(Vector(p1), Vector(p2), Vector(p3))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/occ_impl/shapes.py\", line 2616, in makeThreePointArc\n    ).Value()\n      ^^^^^^^\nOCP.OCP.StdFail.StdFail_NotDone: GC_MakeArcOfCircle::Value() - no result\n"
+    }
+  ]
+}

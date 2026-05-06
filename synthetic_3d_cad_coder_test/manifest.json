@@ -1,0 +1,42 @@
+[
+  {
+    "name": "block_center_hole",
+    "description": "rectangular block, one centered through hole",
+    "image": "/workspace/synthetic_3d_cad_coder_test/images/block_center_hole.png",
+    "gt_step": "/workspace/synthetic_3d_cad_coder_test/gt/block_center_hole_gt.step",
+    "gt_stl": "/workspace/synthetic_3d_cad_coder_test/gt/block_center_hole_gt.stl",
+    "vertices": 260,
+    "faces": 520,
+    "watertight": true
+  },
+  {
+    "name": "l_bracket_two_holes",
+    "description": "L bracket with two mounting holes",
+    "image": "/workspace/synthetic_3d_cad_coder_test/images/l_bracket_two_holes.png",
+    "gt_step": "/workspace/synthetic_3d_cad_coder_test/gt/l_bracket_two_holes_gt.step",
+    "gt_stl": "/workspace/synthetic_3d_cad_coder_test/gt/l_bracket_two_holes_gt.stl",
+    "vertices": 292,
+    "faces": 588,
+    "watertight": true
+  },
+  {
+    "name": "round_flange_4holes",
+    "description": "round flange, center hole, four bolt holes",
+    "image": "/workspace/synthetic_3d_cad_coder_test/images/round_flange_4holes.png",
+    "gt_step": "/workspace/synthetic_3d_cad_coder_test/gt/round_flange_4holes_gt.step",
+    "gt_stl": "/workspace/synthetic_3d_cad_coder_test/gt/round_flange_4holes_gt.stl",
+    "vertices": 1008,
+    "faces": 2032,
+    "watertight": true
+  },
+  {
+    "name": "stepped_shaft",
+    "description": "stepped shaft with three coaxial cylinders",
+    "image": "/workspace/synthetic_3d_cad_coder_test/images/stepped_shaft.png",
+    "gt_step": "/workspace/synthetic_3d_cad_coder_test/gt/stepped_shaft_gt.step",
+    "gt_stl": "/workspace/synthetic_3d_cad_coder_test/gt/stepped_shaft_gt.stl",
+    "vertices": 756,
+    "faces": 1508,
+    "watertight": true
+  }
+]

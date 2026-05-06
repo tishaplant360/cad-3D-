@@ -1,0 +1,58 @@
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+============================================================
+OmniSVG Inference Script
+============================================================
+Task: image-to-svg
+Model Size: 8B
+Input: /workspace/official_runs/preprocessed_mech2d_full/omnisvg
+Output: /workspace/official_runs/results/omnisvg_mech2d_full_official/raw_outputs
+Default Device: cuda:0
+Precision: torch.bfloat16
+Num Candidates: 2
+Max Length: 1536
+============================================================
+
+============================================================
+Loading 8B Model
+============================================================
+Qwen model: Qwen/Qwen2.5-VL-7B-Instruct
+OmniSVG weights: OmniSVG/OmniSVG1.1_8B
+Precision: torch.bfloat16
+
+[1/3] Loading tokenizer and processor...
+Tokenizer and processor loaded successfully!
+
+[2/3] Initializing SketchDecoder...
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [01:00<04:02, 60.57s/it]Fetching 5 files:  40%|████      | 2/5 [01:04<01:22, 27.52s/it]Fetching 5 files: 100%|██████████| 5/5 [01:04<00:00, 12.99s/it]
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:08,  2.07s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:03<00:05,  1.93s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:05<00:03,  1.95s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:08<00:02,  2.04s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.81s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.89s/it]
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+The new lm_head weights will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+
+[3/3] Loading OmniSVG weights...
+Downloading weights from HuggingFace: OmniSVG/OmniSVG1.1_8B
+Downloading pytorch_model.bin from OmniSVG/OmniSVG1.1_8B...
+Error downloading from OmniSVG/OmniSVG1.1_8B: Data processing error: File reconstruction error: Internal Writer Error: Background writer channel closed
+Traceback (most recent call last):
+  File "/workspace/repos/OmniSVG/inference.py", line 933, in <module>
+    main()
+  File "/workspace/repos/OmniSVG/inference.py", line 921, in main
+    load_models(args.model_size, args.weight_path, args.model_path)
+  File "/workspace/repos/OmniSVG/inference.py", line 321, in load_models
+    bin_path = download_model_weights(weight_path, "pytorch_model.bin")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repos/OmniSVG/inference.py", line 238, in download_model_weights
+    local_path = hf_hub_download(
+                 ^^^^^^^^^^^^^^^^
+  File "/workspace/envs/omnisvg/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/envs/omnisvg/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/envs/omnisvg/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1175, in _hf_hub_download_to_cache_dir
+    _download_to_tmp_and_move(
+  File "/workspace/envs/omnisvg/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1727, in _download_to_tmp_and_move
+    xet_get(
+  File "/workspace/envs/omnisvg/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 633, in xet_get
+    download_files(
+RuntimeError: Data processing error: File reconstruction error: Internal Writer Error: Background writer channel closed

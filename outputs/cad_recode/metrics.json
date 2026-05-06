@@ -1,0 +1,12 @@
+[
+  {
+    "model": "cad_recode",
+    "input": "N/A",
+    "runtime_sec": 0.0,
+    "gpu_mb_peak": 0.0,
+    "primitives": {},
+    "metrics": {},
+    "error": "'CADRecodeModel' object has no attribute 'all_tied_weights_keys'",
+    "status": "load_failed"
+  }
+]

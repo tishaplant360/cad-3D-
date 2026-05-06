@@ -1,0 +1,61 @@
+2026-05-05 16:58:55,268 [INFO] ============================================================
+2026-05-05 16:58:55,268 [INFO] TASK 2 PIPELINE — CADRille / OmniSVG / Zero-To-CAD
+2026-05-05 16:58:55,268 [INFO] ============================================================
+2026-05-05 16:58:55,268 [INFO] 
+Step 1: Discovering inputs…
+2026-05-05 16:58:55,274 [INFO]   point_clouds: 11 items
+2026-05-05 16:58:55,274 [INFO]   images: 6 items
+2026-05-05 16:58:55,274 [INFO]   scanned_images: 12 items
+2026-05-05 16:58:55,274 [INFO]   text_prompts: 11 items
+2026-05-05 16:58:55,275 [INFO] 
+Isolated child mode: omnisvg
+
+2026-05-05 16:58:55,275 [INFO] ============================================================
+2026-05-05 16:58:55,275 [INFO] MODEL 2: OmniSVG — Multimodal SVG Generation
+2026-05-05 16:58:55,275 [INFO] ============================================================
+2026-05-05 16:58:55,275 [INFO] Installing OmniSVG dependencies…
+2026-05-05 16:58:57,345 [INFO]   Running Text-to-SVG…
+2026-05-05 16:58:57,345 [INFO]     CMD: /workspace/envs/omnisvg/bin/python /workspace/repos/OmniSVG/inference.py --task text-to-svg --input /workspace/outputs/task2/omnisvg/prompts.txt --output /workspace/outputs/task2/omnisvg/text_to_svg --model-size 4B --num-candidates 2 --save-png --save-all-candidates --verbose
+2026-05-05 17:04:39,663 [INFO]     STDOUT (last 500 chars): d 2 candidates in 13.16s
+  Saved: 0011_A hexagonal nut with threaded hole_candidate_1.svg, 0011_A hexagonal nut with threaded hole_candidate_1.png, 0011_A hexagonal nut with threaded hole_candidate_2.svg, 0011_A hexagonal nut with threaded hole_candidate_2.png
+
+============================================================
+Text-to-SVG Complete!
+  Success: 11/11
+  Failed: 0/11
+  Output: /workspace/outputs/task2/omnisvg/text_to_svg
+============================================================
+
+Done!
+
+2026-05-05 17:04:39,663 [WARNING]     STDERR (last 500 chars):     | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.08s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.94s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.81s/it]
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+
+2026-05-05 17:04:39,664 [INFO]     → 22 SVGs, 24 PNGs in 342.3s
+2026-05-05 17:04:41,273 [INFO]   Running Image-to-SVG…
+2026-05-05 17:04:41,273 [INFO]     CMD: /workspace/envs/omnisvg/bin/python /workspace/repos/OmniSVG/inference.py --task image-to-svg --input /workspace/outputs/task2/omnisvg/input_images --output /workspace/outputs/task2/omnisvg/image_to_svg --model-size 4B --num-candidates 2 --save-png --save-all-candidates --verbose
+2026-05-05 17:10:36,771 [INFO]     STDOUT (last 500 chars): e 1 with 3 paths
+  Found valid candidate 2 with 32 paths
+  ✓ Generated 2 candidates in 54.19s
+  Saved: t_bracket_orthographic_candidate_1.svg, t_bracket_orthographic_candidate_1.png, t_bracket_orthographic_candidate_2.svg, t_bracket_orthographic_candidate_2.png
+
+============================================================
+Image-to-SVG Complete!
+  Success: 5/6
+  Failed: 1/6
+  Output: /workspace/outputs/task2/omnisvg/image_to_svg
+============================================================
+
+Done!
+
+2026-05-05 17:10:36,771 [WARNING]     STDERR (last 500 chars):     | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.77s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.60s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.63s/it]
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+
+2026-05-05 17:10:36,773 [INFO]     → 9 SVGs, 9 PNGs in 355.5s
+2026-05-05 17:10:36,801 [INFO] Isolated child wrote /workspace/outputs/task2/omnisvg_isolated_results.json

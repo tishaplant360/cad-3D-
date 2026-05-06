@@ -1,0 +1,75 @@
+2026-05-05 16:41:42,871 [INFO] ============================================================
+2026-05-05 16:41:42,871 [INFO] TASK 2 PIPELINE — CADRille / OmniSVG / Zero-To-CAD
+2026-05-05 16:41:42,871 [INFO] ============================================================
+2026-05-05 16:41:42,871 [INFO] 
+Step 1: Discovering inputs…
+2026-05-05 16:41:42,877 [INFO]   point_clouds: 11 items
+2026-05-05 16:41:42,877 [INFO]   images: 6 items
+2026-05-05 16:41:42,877 [INFO]   scanned_images: 12 items
+2026-05-05 16:41:42,877 [INFO]   text_prompts: 11 items
+2026-05-05 16:41:42,877 [INFO] 
+Isolated child mode: omnisvg
+
+2026-05-05 16:41:42,878 [INFO] ============================================================
+2026-05-05 16:41:42,878 [INFO] MODEL 2: OmniSVG — Multimodal SVG Generation
+2026-05-05 16:41:42,878 [INFO] ============================================================
+2026-05-05 16:41:42,878 [INFO] Installing OmniSVG dependencies…
+2026-05-05 16:41:45,215 [INFO]   Running Text-to-SVG…
+2026-05-05 16:41:45,216 [INFO]     CMD: /workspace/envs/omnisvg/bin/python /workspace/repos/OmniSVG/inference.py --task text-to-svg --input /workspace/outputs/task2/omnisvg/prompts.txt --output /workspace/outputs/task2/omnisvg/text_to_svg --model-size 4B --num-candidates 2 --save-png --save-all-candidates --verbose
+2026-05-05 16:41:51,987 [INFO]     STDOUT (last 500 chars): : cuda:0
+Precision: torch.bfloat16
+Num Candidates: 2
+Max Length: 1536
+============================================================
+
+============================================================
+Loading 4B Model
+============================================================
+Qwen model: Qwen/Qwen2.5-VL-3B-Instruct
+OmniSVG weights: OmniSVG/OmniSVG1.1_4B
+Precision: torch.bfloat16
+
+[1/3] Loading tokenizer and processor...
+Tokenizer and processor loaded successfully!
+
+[2/3] Initializing SketchDecoder...
+
+2026-05-05 16:41:51,987 [WARNING]     STDERR (last 500 chars):   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/envs/omnisvg/lib/python3.11/site-packages/transformers/modeling_utils.py", line 279, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/envs/omnisvg/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4139, in from_pretrained
+    raise ValueError(
+ValueError: Using a `device_map` or `tp_plan` requires `accelerate`. You can install it with `pip install accelerate`
+
+2026-05-05 16:41:51,987 [INFO]     → 0 SVGs, 0 PNGs in 6.8s
+2026-05-05 16:41:53,471 [INFO]   Running Image-to-SVG…
+2026-05-05 16:41:53,471 [INFO]     CMD: /workspace/envs/omnisvg/bin/python /workspace/repos/OmniSVG/inference.py --task image-to-svg --input /workspace/outputs/task2/omnisvg/input_images --output /workspace/outputs/task2/omnisvg/image_to_svg --model-size 4B --num-candidates 2 --save-png --save-all-candidates --verbose
+2026-05-05 16:42:00,348 [INFO]     STDOUT (last 500 chars): : cuda:0
+Precision: torch.bfloat16
+Num Candidates: 2
+Max Length: 1536
+============================================================
+
+============================================================
+Loading 4B Model
+============================================================
+Qwen model: Qwen/Qwen2.5-VL-3B-Instruct
+OmniSVG weights: OmniSVG/OmniSVG1.1_4B
+Precision: torch.bfloat16
+
+[1/3] Loading tokenizer and processor...
+Tokenizer and processor loaded successfully!
+
+[2/3] Initializing SketchDecoder...
+
+2026-05-05 16:42:00,349 [WARNING]     STDERR (last 500 chars):   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/envs/omnisvg/lib/python3.11/site-packages/transformers/modeling_utils.py", line 279, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/envs/omnisvg/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4139, in from_pretrained
+    raise ValueError(
+ValueError: Using a `device_map` or `tp_plan` requires `accelerate`. You can install it with `pip install accelerate`
+
+2026-05-05 16:42:00,349 [INFO]     → 0 SVGs, 0 PNGs in 6.9s
+2026-05-05 16:42:00,374 [INFO] Isolated child wrote /workspace/outputs/task2/omnisvg_isolated_results.json

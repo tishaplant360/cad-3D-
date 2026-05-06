@@ -1,0 +1,57 @@
+[
+  {
+    "shape": "000_cylinder_shaft",
+    "source": "/workspace/outputs/task2/visual_output_foreverymodel/source_command_gt/gt_from_command/000_cylinder_shaft_source_command.stl",
+    "official_input_stl": "/workspace/official_runs/prepared/cadrille_data/deepcad_test_mesh/000_cylinder_shaft.stl"
+  },
+  {
+    "shape": "001_stepped_shaft",
+    "source": "/workspace/outputs/task2/visual_output_foreverymodel/source_command_gt/gt_from_command/001_stepped_shaft_source_command.stl",
+    "official_input_stl": "/workspace/official_runs/prepared/cadrille_data/deepcad_test_mesh/001_stepped_shaft.stl"
+  },
+  {
+    "shape": "002_rectangular_block",
+    "source": "/workspace/outputs/task2/visual_output_foreverymodel/source_command_gt/gt_from_command/002_rectangular_block_source_command.stl",
+    "official_input_stl": "/workspace/official_runs/prepared/cadrille_data/deepcad_test_mesh/002_rectangular_block.stl"
+  },
+  {
+    "shape": "003_sphere_ball",
+    "source": "/workspace/outputs/task2/visual_output_foreverymodel/source_command_gt/gt_from_command/003_sphere_ball_source_command.stl",
+    "official_input_stl": "/workspace/official_runs/prepared/cadrille_data/deepcad_test_mesh/003_sphere_ball.stl"
+  },
+  {
+    "shape": "004_cone_nozzle",
+    "source": "/workspace/outputs/task2/visual_output_foreverymodel/source_command_gt/gt_from_command/004_cone_nozzle_source_command.stl",
+    "official_input_stl": "/workspace/official_runs/prepared/cadrille_data/deepcad_test_mesh/004_cone_nozzle.stl"
+  },
+  {
+    "shape": "005_flange",
+    "source": "/workspace/outputs/task2/visual_output_foreverymodel/source_command_gt/gt_from_command/005_flange_source_command.stl",
+    "official_input_stl": "/workspace/official_runs/prepared/cadrille_data/deepcad_test_mesh/005_flange.stl"
+  },
+  {
+    "shape": "006_l_bracket",
+    "source": "/workspace/outputs/task2/visual_output_foreverymodel/source_command_gt/gt_from_command/006_l_bracket_source_command.stl",
+    "official_input_stl": "/workspace/official_runs/prepared/cadrille_data/deepcad_test_mesh/006_l_bracket.stl"
+  },
+  {
+    "shape": "007_bracket_with_hole",
+    "source": "/workspace/outputs/task2/visual_output_foreverymodel/source_command_gt/gt_from_command/007_bracket_with_hole_source_command.stl",
+    "official_input_stl": "/workspace/official_runs/prepared/cadrille_data/deepcad_test_mesh/007_bracket_with_hole.stl"
+  },
+  {
+    "shape": "008_t_bracket",
+    "source": "/workspace/outputs/task2/visual_output_foreverymodel/source_command_gt/gt_from_command/008_t_bracket_source_command.stl",
+    "official_input_stl": "/workspace/official_runs/prepared/cadrille_data/deepcad_test_mesh/008_t_bracket.stl"
+  },
+  {
+    "shape": "009_torus_ring",
+    "source": "/workspace/outputs/task2/visual_output_foreverymodel/source_command_gt/gt_from_command/009_torus_ring_source_command.stl",
+    "official_input_stl": "/workspace/official_runs/prepared/cadrille_data/deepcad_test_mesh/009_torus_ring.stl"
+  },
+  {
+    "shape": "010_hex_nut",
+    "source": "/workspace/outputs/task2/visual_output_foreverymodel/source_command_gt/gt_from_command/010_hex_nut_source_command.stl",
+    "official_input_stl": "/workspace/official_runs/prepared/cadrille_data/deepcad_test_mesh/010_hex_nut.stl"
+  }
+]

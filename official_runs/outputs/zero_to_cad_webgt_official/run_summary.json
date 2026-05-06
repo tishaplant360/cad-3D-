@@ -1,0 +1,37 @@
+[
+  {
+    "sample": "000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766",
+    "status": "success",
+    "output": "/workspace/official_runs/outputs/zero_to_cad_webgt_official/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766.py",
+    "chars": 865,
+    "runtime_sec": 9.397666215896606
+  },
+  {
+    "sample": "001_43f528fb-1cf9-0403-f87c-89ad92fcb66a",
+    "status": "success",
+    "output": "/workspace/official_runs/outputs/zero_to_cad_webgt_official/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a.py",
+    "chars": 1008,
+    "runtime_sec": 9.510586738586426
+  },
+  {
+    "sample": "002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4",
+    "status": "success",
+    "output": "/workspace/official_runs/outputs/zero_to_cad_webgt_official/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4.py",
+    "chars": 1770,
+    "runtime_sec": 15.049668550491333
+  },
+  {
+    "sample": "003_483390ae-e220-3ad5-bef2-e7b4dceab6ca",
+    "status": "success",
+    "output": "/workspace/official_runs/outputs/zero_to_cad_webgt_official/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca.py",
+    "chars": 1312,
+    "runtime_sec": 10.967182397842407
+  },
+  {
+    "sample": "004_03268468-a89c-ae45-89f1-65d64c461bc0",
+    "status": "success",
+    "output": "/workspace/official_runs/outputs/zero_to_cad_webgt_official/004_03268468-a89c-ae45-89f1-65d64c461bc0.py",
+    "chars": 1305,
+    "runtime_sec": 11.764265537261963
+  }
+]

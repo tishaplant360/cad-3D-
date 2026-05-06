@@ -1,0 +1,330 @@
+{
+  "timestamp": "2026-05-05T17:13:32.858778",
+  "catalogue_summary": {
+    "point_clouds": 11,
+    "images": 6,
+    "scanned_images": 12,
+    "text_prompts": 11
+  },
+  "results": [
+    {
+      "model": "cadrille",
+      "input": "000_cylinder_shaft",
+      "mode": "point_cloud",
+      "output": "/workspace/outputs/task2/cadrille/000_cylinder_shaft_pc.py",
+      "runtime_sec": 6.659784555435181,
+      "status": "success",
+      "code_length": 515
+    },
+    {
+      "model": "cadrille",
+      "input": "001_stepped_shaft",
+      "mode": "point_cloud",
+      "output": "/workspace/outputs/task2/cadrille/001_stepped_shaft_pc.py",
+      "runtime_sec": 5.096928596496582,
+      "status": "success",
+      "code_length": 426
+    },
+    {
+      "model": "cadrille",
+      "input": "002_rectangular_block",
+      "mode": "point_cloud",
+      "output": "/workspace/outputs/task2/cadrille/002_rectangular_block_pc.py",
+      "runtime_sec": 7.15399956703186,
+      "status": "success",
+      "code_length": 586
+    },
+    {
+      "model": "cadrille",
+      "input": "003_sphere_ball",
+      "mode": "point_cloud",
+      "output": "/workspace/outputs/task2/cadrille/003_sphere_ball_pc.py",
+      "runtime_sec": 7.571571111679077,
+      "status": "success",
+      "code_length": 618
+    },
+    {
+      "model": "cadrille",
+      "input": "004_cone_nozzle",
+      "mode": "point_cloud",
+      "output": "/workspace/outputs/task2/cadrille/004_cone_nozzle_pc.py",
+      "runtime_sec": 8.245335102081299,
+      "status": "success",
+      "code_length": 666
+    },
+    {
+      "model": "cadrille",
+      "input": "005_flange",
+      "mode": "point_cloud",
+      "output": "/workspace/outputs/task2/cadrille/005_flange_pc.py",
+      "runtime_sec": 5.434555530548096,
+      "status": "success",
+      "code_length": 437
+    },
+    {
+      "model": "cadrille",
+      "input": "006_l_bracket",
+      "mode": "point_cloud",
+      "output": "/workspace/outputs/task2/cadrille/006_l_bracket_pc.py",
+      "runtime_sec": 8.352274894714355,
+      "status": "success",
+      "code_length": 678
+    },
+    {
+      "model": "cadrille",
+      "input": "007_bracket_with_hole",
+      "mode": "point_cloud",
+      "output": "/workspace/outputs/task2/cadrille/007_bracket_with_hole_pc.py",
+      "runtime_sec": 9.66092324256897,
+      "status": "success",
+      "code_length": 791
+    },
+    {
+      "model": "cadrille",
+      "input": "008_t_bracket",
+      "mode": "point_cloud",
+      "output": "/workspace/outputs/task2/cadrille/008_t_bracket_pc.py",
+      "runtime_sec": 5.862562656402588,
+      "status": "success",
+      "code_length": 483
+    },
+    {
+      "model": "cadrille",
+      "input": "009_torus_ring",
+      "mode": "point_cloud",
+      "output": "/workspace/outputs/task2/cadrille/009_torus_ring_pc.py",
+      "runtime_sec": 8.314789056777954,
+      "status": "success",
+      "code_length": 710
+    },
+    {
+      "model": "cadrille",
+      "input": "010_hex_nut",
+      "mode": "point_cloud",
+      "output": "/workspace/outputs/task2/cadrille/010_hex_nut_pc.py",
+      "runtime_sec": 8.409730672836304,
+      "status": "success",
+      "code_length": 687
+    },
+    {
+      "model": "cadrille",
+      "input": "flange_drawing",
+      "mode": "image",
+      "output": "/workspace/outputs/task2/cadrille/flange_drawing_img.py",
+      "runtime_sec": 11.427907705307007,
+      "status": "success",
+      "code_length": 833
+    },
+    {
+      "model": "cadrille",
+      "input": "hex_nut_drawing",
+      "mode": "image",
+      "output": "/workspace/outputs/task2/cadrille/hex_nut_drawing_img.py",
+      "runtime_sec": 12.17675495147705,
+      "status": "success",
+      "code_length": 895
+    },
+    {
+      "model": "cadrille",
+      "input": "l_bracket_drawing",
+      "mode": "image",
+      "output": "/workspace/outputs/task2/cadrille/l_bracket_drawing_img.py",
+      "runtime_sec": 10.772074699401855,
+      "status": "success",
+      "code_length": 855
+    },
+    {
+      "model": "cadrille",
+      "input": "spur_gear_drawing",
+      "mode": "image",
+      "output": "/workspace/outputs/task2/cadrille/spur_gear_drawing_img.py",
+      "runtime_sec": 9.333580255508423,
+      "status": "success",
+      "code_length": 709
+    },
+    {
+      "model": "cadrille",
+      "input": "stepped_shaft_drawing",
+      "mode": "image",
+      "output": "/workspace/outputs/task2/cadrille/stepped_shaft_drawing_img.py",
+      "runtime_sec": 8.466192722320557,
+      "status": "success",
+      "code_length": 669
+    },
+    {
+      "model": "cadrille",
+      "input": "t_bracket_orthographic",
+      "mode": "image",
+      "output": "/workspace/outputs/task2/cadrille/t_bracket_orthographic_img.py",
+      "runtime_sec": 20.341151237487793,
+      "status": "success",
+      "code_length": 1436
+    },
+    {
+      "model": "cadrille",
+      "input": "000_cylinder_shaft",
+      "mode": "text",
+      "output": "/workspace/outputs/task2/cadrille/000_cylinder_shaft_text.py",
+      "runtime_sec": 3.1172707080841064,
+      "status": "success",
+      "code_length": 241
+    },
+    {
+      "model": "cadrille",
+      "input": "001_stepped_shaft",
+      "mode": "text",
+      "output": "/workspace/outputs/task2/cadrille/001_stepped_shaft_text.py",
+      "runtime_sec": 3.8682544231414795,
+      "status": "success",
+      "code_length": 330
+    },
+    {
+      "model": "cadrille",
+      "input": "002_rectangular_block",
+      "mode": "text",
+      "output": "/workspace/outputs/task2/cadrille/002_rectangular_block_text.py",
+      "runtime_sec": 2.442934513092041,
+      "status": "success",
+      "code_length": 183
+    },
+    {
+      "model": "cadrille",
+      "input": "003_sphere_ball",
+      "mode": "text",
+      "output": "/workspace/outputs/task2/cadrille/003_sphere_ball_text.py",
+      "runtime_sec": 3.209948778152466,
+      "status": "success",
+      "code_length": 265
+    },
+    {
+      "model": "cadrille",
+      "input": "004_cone_nozzle",
+      "mode": "text",
+      "output": "/workspace/outputs/task2/cadrille/004_cone_nozzle_text.py",
+      "runtime_sec": 3.5550074577331543,
+      "status": "success",
+      "code_length": 283
+    },
+    {
+      "model": "omnisvg",
+      "task": "text-to-svg",
+      "runtime_sec": 342.31768441200256,
+      "status": "success",
+      "n_svgs": 22,
+      "n_pngs": 24,
+      "output_dir": "/workspace/outputs/task2/omnisvg/text_to_svg",
+      "returncode": 0,
+      "error": null
+    },
+    {
+      "model": "omnisvg",
+      "task": "image-to-svg",
+      "runtime_sec": 355.49761152267456,
+      "status": "success",
+      "n_svgs": 9,
+      "n_pngs": 9,
+      "output_dir": "/workspace/outputs/task2/omnisvg/image_to_svg",
+      "returncode": 0,
+      "error": null
+    },
+    {
+      "model": "zerotocad",
+      "input": "flange_drawing",
+      "mode": "image_8view",
+      "output": "/workspace/outputs/task2/zerotocad/flange_drawing.py",
+      "runtime_sec": 57.56618022918701,
+      "status": "success",
+      "code_length": 6734
+    },
+    {
+      "model": "zerotocad",
+      "input": "hex_nut_drawing",
+      "mode": "image_8view",
+      "output": "/workspace/outputs/task2/zerotocad/hex_nut_drawing.py",
+      "runtime_sec": 56.55350112915039,
+      "status": "success",
+      "code_length": 5288
+    },
+    {
+      "model": "zerotocad",
+      "input": "l_bracket_drawing",
+      "mode": "image_8view",
+      "output": "/workspace/outputs/task2/zerotocad/l_bracket_drawing.py",
+      "runtime_sec": 56.70549297332764,
+      "status": "success",
+      "code_length": 6768
+    },
+    {
+      "model": "zerotocad",
+      "input": "spur_gear_drawing",
+      "mode": "image_8view",
+      "output": "/workspace/outputs/task2/zerotocad/spur_gear_drawing.py",
+      "runtime_sec": 56.98151731491089,
+      "status": "success",
+      "code_length": 3534
+    },
+    {
+      "model": "zerotocad",
+      "input": "stepped_shaft_drawing",
+      "mode": "image_8view",
+      "output": "/workspace/outputs/task2/zerotocad/stepped_shaft_drawing.py",
+      "runtime_sec": 56.38157081604004,
+      "status": "success",
+      "code_length": 6978
+    },
+    {
+      "model": "zerotocad",
+      "input": "t_bracket_orthographic",
+      "mode": "image_8view",
+      "output": "/workspace/outputs/task2/zerotocad/t_bracket_orthographic.py",
+      "runtime_sec": 56.803799867630005,
+      "status": "success",
+      "code_length": 6423
+    },
+    {
+      "model": "zerotocad",
+      "input": "000_cylinder_shaft",
+      "mode": "pointcloud_rendered",
+      "output": "/workspace/outputs/task2/zerotocad/000_cylinder_shaft_from_pc.py",
+      "runtime_sec": 55.85254979133606,
+      "status": "success",
+      "code_length": 3145
+    },
+    {
+      "model": "zerotocad",
+      "input": "001_stepped_shaft",
+      "mode": "pointcloud_rendered",
+      "output": "/workspace/outputs/task2/zerotocad/001_stepped_shaft_from_pc.py",
+      "runtime_sec": 55.823594093322754,
+      "status": "success",
+      "code_length": 6892
+    },
+    {
+      "model": "zerotocad",
+      "input": "002_rectangular_block",
+      "mode": "pointcloud_rendered",
+      "output": "/workspace/outputs/task2/zerotocad/002_rectangular_block_from_pc.py",
+      "runtime_sec": 55.67181611061096,
+      "status": "success",
+      "code_length": 4406
+    },
+    {
+      "model": "zerotocad",
+      "input": "003_sphere_ball",
+      "mode": "pointcloud_rendered",
+      "output": "/workspace/outputs/task2/zerotocad/003_sphere_ball_from_pc.py",
+      "runtime_sec": 56.30666756629944,
+      "status": "success",
+      "code_length": 8368
+    },
+    {
+      "model": "zerotocad",
+      "input": "004_cone_nozzle",
+      "mode": "pointcloud_rendered",
+      "output": "/workspace/outputs/task2/zerotocad/004_cone_nozzle_from_pc.py",
+      "runtime_sec": 56.060346364974976,
+      "status": "success",
+      "code_length": 2193
+    }
+  ]
+}

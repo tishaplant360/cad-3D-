@@ -1,0 +1,85 @@
+2026-05-05 16:42:01,073 [INFO] ============================================================
+2026-05-05 16:42:01,073 [INFO] TASK 2 PIPELINE — CADRille / OmniSVG / Zero-To-CAD
+2026-05-05 16:42:01,073 [INFO] ============================================================
+2026-05-05 16:42:01,073 [INFO] 
+Step 1: Discovering inputs…
+2026-05-05 16:42:01,079 [INFO]   point_clouds: 11 items
+2026-05-05 16:42:01,079 [INFO]   images: 6 items
+2026-05-05 16:42:01,079 [INFO]   scanned_images: 12 items
+2026-05-05 16:42:01,079 [INFO]   text_prompts: 11 items
+2026-05-05 16:42:01,079 [INFO] 
+Isolated child mode: zerotocad
+
+2026-05-05 16:42:01,079 [INFO] ============================================================
+2026-05-05 16:42:01,079 [INFO] MODEL 3: Zero-To-CAD — Image-to-CAD via Qwen3-VL-2B
+2026-05-05 16:42:01,079 [INFO] ============================================================
+2026-05-05 16:42:01,079 [INFO] Installing Zero-To-CAD dependencies…
+2026-05-05 16:42:03,215 [INFO] Loading ADSKAILab/Zero-To-CAD-Qwen3-VL-2B…
+2026-05-05 16:42:05,821 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-05 16:42:05,822 [WARNING] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-05 16:42:05,830 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:05,900 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+Loading weights:   0%|          | 0/625 [00:00<?, ?it/s]Loading weights:   6%|▌         | 38/625 [00:00<00:01, 378.56it/s]Loading weights:  12%|█▏        | 78/625 [00:00<00:01, 390.37it/s]Loading weights:  19%|█▉        | 118/625 [00:00<00:01, 342.26it/s]Loading weights:  25%|██▌       | 157/625 [00:00<00:01, 353.53it/s]Loading weights:  31%|███       | 193/625 [00:00<00:01, 349.48it/s]Loading weights:  37%|███▋      | 229/625 [00:00<00:01, 335.50it/s]Loading weights:  43%|████▎     | 268/625 [00:00<00:01, 345.67it/s]Loading weights:  48%|████▊     | 303/625 [00:00<00:00, 338.01it/s]Loading weights:  69%|██████▉   | 434/625 [00:00<00:00, 619.70it/s]Loading weights:  95%|█████████▍| 592/625 [00:01<00:00, 901.38it/s]Loading weights: 100%|██████████| 625/625 [00:01<00:00, 547.22it/s]
+2026-05-05 16:42:08,113 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:08,121 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/generation_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:08,175 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,225 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:08,232 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:08,292 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,347 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:08,354 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:08,413 [INFO] HTTP Request: GET https://huggingface.co/api/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,462 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,512 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/chat_template.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:08,521 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/chat_template.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:08,575 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,635 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/audio_tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,686 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,737 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:08,745 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:08,821 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,868 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:08,878 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:08,931 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:08,938 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,001 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:09,007 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,065 [INFO] HTTP Request: GET https://huggingface.co/api/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:09,116 [INFO] HTTP Request: GET https://huggingface.co/api/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,516 [INFO] HTTP Request: GET https://huggingface.co/api/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,569 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:09,625 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/video_preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:09,632 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/video_preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,689 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:09,695 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,749 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:09,803 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/video_preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:09,811 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/video_preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,857 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:09,863 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,867 [INFO] Zero-To-CAD loaded successfully
+2026-05-05 16:42:09,937 [INFO]   GPU: 4609MB used, 44062MB free
+2026-05-05 16:42:09,937 [INFO]   [IMG] Processing flange_drawing…
+2026-05-05 16:43:07,503 [INFO]     ✓ Generated 6734 chars in 57.6s
+2026-05-05 16:43:07,503 [INFO]   [IMG] Processing hex_nut_drawing…
+2026-05-05 16:44:04,057 [INFO]     ✓ Generated 5288 chars in 56.6s
+2026-05-05 16:44:04,057 [INFO]   [IMG] Processing l_bracket_drawing…
+2026-05-05 16:45:00,763 [INFO]     ✓ Generated 6768 chars in 56.7s
+2026-05-05 16:45:00,763 [INFO]   [IMG] Processing spur_gear_drawing…
+2026-05-05 16:45:57,745 [INFO]     ✓ Generated 3534 chars in 57.0s
+2026-05-05 16:45:57,745 [INFO]   [IMG] Processing stepped_shaft_drawing…
+2026-05-05 16:46:54,127 [INFO]     ✓ Generated 6978 chars in 56.4s
+2026-05-05 16:46:54,127 [INFO]   [IMG] Processing t_bracket_orthographic…
+2026-05-05 16:47:50,931 [INFO]     ✓ Generated 6423 chars in 56.8s
+2026-05-05 16:47:50,931 [INFO]   [PC→IMG] Rendering views for 000_cylinder_shaft…
+2026-05-05 16:48:46,784 [INFO]     ✓ Generated 3145 chars in 55.9s
+2026-05-05 16:48:46,784 [INFO]   [PC→IMG] Rendering views for 001_stepped_shaft…
+2026-05-05 16:49:42,608 [INFO]     ✓ Generated 6892 chars in 55.8s
+2026-05-05 16:49:42,609 [INFO]   [PC→IMG] Rendering views for 002_rectangular_block…
+2026-05-05 16:50:38,280 [INFO]     ✓ Generated 4406 chars in 55.7s
+2026-05-05 16:50:38,281 [INFO]   [PC→IMG] Rendering views for 003_sphere_ball…
+2026-05-05 16:51:34,588 [INFO]     ✓ Generated 8368 chars in 56.3s
+2026-05-05 16:51:34,588 [INFO]   [PC→IMG] Rendering views for 004_cone_nozzle…
+2026-05-05 16:52:30,648 [INFO]     ✓ Generated 2193 chars in 56.1s
+2026-05-05 16:52:30,912 [INFO] Isolated child wrote /workspace/outputs/task2/zerotocad_isolated_results.json

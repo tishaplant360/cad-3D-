@@ -1,0 +1,38 @@
+[
+  {
+    "sample": "flange_drawing",
+    "status": "ok",
+    "seconds": 20.72,
+    "code_chars": 2143
+  },
+  {
+    "sample": "hex_nut_drawing",
+    "status": "ok",
+    "seconds": 8.67,
+    "code_chars": 802
+  },
+  {
+    "sample": "l_bracket_drawing",
+    "status": "ok",
+    "seconds": 2.23,
+    "code_chars": 109
+  },
+  {
+    "sample": "spur_gear_drawing",
+    "status": "ok",
+    "seconds": 6.78,
+    "code_chars": 660
+  },
+  {
+    "sample": "stepped_shaft_drawing",
+    "status": "ok",
+    "seconds": 14.14,
+    "code_chars": 1453
+  },
+  {
+    "sample": "t_bracket_orthographic",
+    "status": "ok",
+    "seconds": 14.59,
+    "code_chars": 1453
+  }
+]

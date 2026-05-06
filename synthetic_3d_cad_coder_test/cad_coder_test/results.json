@@ -1,0 +1,126 @@
+[
+  {
+    "name": "block_center_hole",
+    "input": "/workspace/synthetic_3d_cad_coder_test/images/block_center_hole.png",
+    "gt_step": "/workspace/synthetic_3d_cad_coder_test/gt/block_center_hole_gt.step",
+    "attempt1_error": "Traceback (most recent call last):\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 171, in <module>\n    step, stl = export_generated(name, prepared)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 62, in export_generated\n    exec(code, ns, ns)\n  File \"<string>\", line 2\n    0, 1.0)))\n          ^\nSyntaxError: unmatched ')'\n",
+    "attempt2_error": "Traceback (most recent call last):\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 171, in <module>\n    step, stl = export_generated(name, prepared)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 62, in export_generated\n    exec(code, ns, ns)\n  File \"<string>\", line 2\n    .0)))\n      ^\nSyntaxError: unmatched ')'\n",
+    "success": false,
+    "error": "SyntaxError(\"unmatched ')'\", ('<string>', 2, 3, '.0)))', 2, 3))",
+    "gt_metrics": {
+      "vertices": 260,
+      "faces": 520,
+      "watertight": true,
+      "bounds": [
+        [
+          -1.5,
+          -1.0,
+          -0.25
+        ],
+        [
+          1.5,
+          1.0,
+          0.25
+        ]
+      ],
+      "extents": [
+        3.0,
+        2.0,
+        0.5
+      ]
+    }
+  },
+  {
+    "name": "l_bracket_two_holes",
+    "input": "/workspace/synthetic_3d_cad_coder_test/images/l_bracket_two_holes.png",
+    "gt_step": "/workspace/synthetic_3d_cad_coder_test/gt/l_bracket_two_holes_gt.step",
+    "attempt1_error": "Traceback (most recent call last):\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 171, in <module>\n    step, stl = export_generated(name, prepared)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 62, in export_generated\n    exec(code, ns, ns)\n  File \"<string>\", line 2\n    -6.123233995736766e-17), cq.Vector(6.123233995736766e-17, -1.0, 6.123233995736766e-17)))\n                          ^\nSyntaxError: unmatched ')'\n",
+    "attempt2_error": "Traceback (most recent call last):\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 171, in <module>\n    step, stl = export_generated(name, prepared)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 62, in export_generated\n    exec(code, ns, ns)\n  File \"<string>\", line 2\n    123233995736766e-17), cq.Vector(6.123233995736766e-17, -1.0, 6.123233995736766e-17)))\n                       ^\nSyntaxError: unmatched ')'\n",
+    "success": false,
+    "error": "SyntaxError(\"unmatched ')'\", ('<string>', 2, 20, '123233995736766e-17), cq.Vector(6.123233995736766e-17, -1.0, 6.123233995736766e-17)))', 2, 20))",
+    "gt_metrics": {
+      "vertices": 292,
+      "faces": 588,
+      "watertight": true,
+      "bounds": [
+        [
+          -1.5,
+          -0.5,
+          0.0
+        ],
+        [
+          1.5,
+          0.5,
+          2.0
+        ]
+      ],
+      "extents": [
+        3.0,
+        1.0,
+        2.0
+      ]
+    }
+  },
+  {
+    "name": "round_flange_4holes",
+    "input": "/workspace/synthetic_3d_cad_coder_test/images/round_flange_4holes.png",
+    "gt_step": "/workspace/synthetic_3d_cad_coder_test/gt/round_flange_4holes_gt.step",
+    "attempt1_error": "Traceback (most recent call last):\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 171, in <module>\n    step, stl = export_generated(name, prepared)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 62, in export_generated\n    exec(code, ns, ns)\n  File \"<string>\", line 2\n    , 1.0)))\n         ^\nSyntaxError: unmatched ')'\n",
+    "attempt2_error": "Traceback (most recent call last):\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 171, in <module>\n    step, stl = export_generated(name, prepared)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 62, in export_generated\n    exec(code, ns, ns)\n  File \"<string>\", line 2\n    0)))\n     ^\nSyntaxError: unmatched ')'\n",
+    "success": false,
+    "error": "SyntaxError(\"unmatched ')'\", ('<string>', 2, 2, '0)))', 2, 2))",
+    "gt_metrics": {
+      "vertices": 1008,
+      "faces": 2032,
+      "watertight": true,
+      "bounds": [
+        [
+          -1.5,
+          -1.4995,
+          0.0
+        ],
+        [
+          1.5,
+          1.4995,
+          0.35
+        ]
+      ],
+      "extents": [
+        3.0,
+        2.9991,
+        0.35
+      ]
+    }
+  },
+  {
+    "name": "stepped_shaft",
+    "input": "/workspace/synthetic_3d_cad_coder_test/images/stepped_shaft.png",
+    "gt_step": "/workspace/synthetic_3d_cad_coder_test/gt/stepped_shaft_gt.step",
+    "attempt1_error": "Traceback (most recent call last):\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 171, in <module>\n    step, stl = export_generated(name, prepared)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 62, in export_generated\n    exec(code, ns, ns)\n  File \"<string>\", line 2\n    -17, -6.123233995736766e-17), cq.Vector(6.123233995736766e-17, -1.0, 6.123233995736766e-17)))\n                               ^\nSyntaxError: unmatched ')'\n",
+    "attempt2_error": "Traceback (most recent call last):\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 171, in <module>\n    step, stl = export_generated(name, prepared)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/run_synthetic_cadcoder_test.py\", line 62, in export_generated\n    exec(code, ns, ns)\n  File \"<string>\", line 2\n    -6.123233995736766e-17), cq.Vector(6.123233995736766e-17, -1.0, 6.123233995736766e-17)))\n                          ^\nSyntaxError: unmatched ')'\n",
+    "success": false,
+    "error": "SyntaxError(\"unmatched ')'\", ('<string>', 2, 23, '-6.123233995736766e-17), cq.Vector(6.123233995736766e-17, -1.0, 6.123233995736766e-17)))', 2, 23))",
+    "gt_metrics": {
+      "vertices": 756,
+      "faces": 1508,
+      "watertight": true,
+      "bounds": [
+        [
+          -0.35,
+          -0.5,
+          -0.4998
+        ],
+        [
+          2.5,
+          0.5,
+          0.4998
+        ]
+      ],
+      "extents": [
+        2.85,
+        1.0,
+        0.9997
+      ]
+    }
+  }
+]

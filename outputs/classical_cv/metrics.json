@@ -1,0 +1,110 @@
+[
+  {
+    "model": "classical_cv",
+    "input": "/workspace/inputs/engineering_drawings/flange_drawing.png",
+    "runtime_sec": 2.0037403106689453,
+    "gpu_mb_peak": 0.0,
+    "primitives": {
+      "n_lines": 207,
+      "n_circles": 805,
+      "n_arcs": 38
+    },
+    "metrics": {
+      "precision_estimate": "N/A (no GT)",
+      "horizontal_lines": 70,
+      "vertical_lines": 15
+    },
+    "error": null,
+    "status": "success"
+  },
+  {
+    "model": "classical_cv",
+    "input": "/workspace/inputs/engineering_drawings/hex_nut_drawing.png",
+    "runtime_sec": 1.9677624702453613,
+    "gpu_mb_peak": 0.0,
+    "primitives": {
+      "n_lines": 169,
+      "n_circles": 817,
+      "n_arcs": 31
+    },
+    "metrics": {
+      "precision_estimate": "N/A (no GT)",
+      "horizontal_lines": 87,
+      "vertical_lines": 16
+    },
+    "error": null,
+    "status": "success"
+  },
+  {
+    "model": "classical_cv",
+    "input": "/workspace/inputs/engineering_drawings/l_bracket_drawing.png",
+    "runtime_sec": 1.5012967586517334,
+    "gpu_mb_peak": 0.0,
+    "primitives": {
+      "n_lines": 88,
+      "n_circles": 569,
+      "n_arcs": 30
+    },
+    "metrics": {
+      "precision_estimate": "N/A (no GT)",
+      "horizontal_lines": 73,
+      "vertical_lines": 15
+    },
+    "error": null,
+    "status": "success"
+  },
+  {
+    "model": "classical_cv",
+    "input": "/workspace/inputs/engineering_drawings/spur_gear_drawing.png",
+    "runtime_sec": 2.6260037422180176,
+    "gpu_mb_peak": 0.0,
+    "primitives": {
+      "n_lines": 217,
+      "n_circles": 1237,
+      "n_arcs": 34
+    },
+    "metrics": {
+      "precision_estimate": "N/A (no GT)",
+      "horizontal_lines": 68,
+      "vertical_lines": 20
+    },
+    "error": null,
+    "status": "success"
+  },
+  {
+    "model": "classical_cv",
+    "input": "/workspace/inputs/engineering_drawings/stepped_shaft_drawing.png",
+    "runtime_sec": 0.9647319316864014,
+    "gpu_mb_peak": 0.0,
+    "primitives": {
+      "n_lines": 139,
+      "n_circles": 154,
+      "n_arcs": 33
+    },
+    "metrics": {
+      "precision_estimate": "N/A (no GT)",
+      "horizontal_lines": 124,
+      "vertical_lines": 15
+    },
+    "error": null,
+    "status": "success"
+  },
+  {
+    "model": "classical_cv",
+    "input": "/workspace/inputs/engineering_drawings/t_bracket_orthographic.png",
+    "runtime_sec": 1.104614496231079,
+    "gpu_mb_peak": 0.0,
+    "primitives": {
+      "n_lines": 195,
+      "n_circles": 261,
+      "n_arcs": 63
+    },
+    "metrics": {
+      "precision_estimate": "N/A (no GT)",
+      "horizontal_lines": 166,
+      "vertical_lines": 29
+    },
+    "error": null,
+    "status": "success"
+  }
+]

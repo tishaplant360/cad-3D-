@@ -1,0 +1,81 @@
+{
+  "model": "OmniSVG",
+  "samples": 5,
+  "raw_svg": 9,
+  "xml_valid": 9,
+  "png_rendered": 9,
+  "records": [
+    {
+      "sample": "000_0000_00009254",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/000_0000_00009254.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/000_0000_00009254_candidate_1.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/000_0000_00009254_candidate_1_comparison.png"
+    },
+    {
+      "sample": "000_0000_00009254",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/000_0000_00009254.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/000_0000_00009254_candidate_2.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/000_0000_00009254_candidate_2_comparison.png"
+    },
+    {
+      "sample": "001_0000_00006588",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/001_0000_00006588.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/001_0000_00006588_candidate_1.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/001_0000_00006588_candidate_1_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/002_0000_00006004.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/002_0000_00006004_candidate_1.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/002_0000_00006004_candidate_1_comparison.png"
+    },
+    {
+      "sample": "002_0000_00006004",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/002_0000_00006004.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/002_0000_00006004_candidate_2.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/002_0000_00006004_candidate_2_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/003_0000_00005082.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/003_0000_00005082_candidate_1.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/003_0000_00005082_candidate_1_comparison.png"
+    },
+    {
+      "sample": "003_0000_00005082",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/003_0000_00005082.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/003_0000_00005082_candidate_2.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/003_0000_00005082_candidate_2_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/004_0000_00005083.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/004_0000_00005083_candidate_1.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/004_0000_00005083_candidate_1_comparison.png"
+    },
+    {
+      "sample": "004_0000_00005083",
+      "input": "/workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named/004_0000_00005083.png",
+      "svg": "/workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5/004_0000_00005083_candidate_2.svg",
+      "xml_valid": true,
+      "png_exists": true,
+      "panel": "/workspace/official_runs/results/omnisvg/rendered_outputs/004_0000_00005083_candidate_2_comparison.png"
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+2026-05-05 16:39:58,987 [INFO] ============================================================
+2026-05-05 16:39:58,987 [INFO] TASK 2 PIPELINE — CADRille / OmniSVG / Zero-To-CAD
+2026-05-05 16:39:58,987 [INFO] ============================================================
+2026-05-05 16:39:58,987 [INFO] 
+Step 1: Discovering inputs…
+2026-05-05 16:39:58,995 [INFO]   point_clouds: 11 items
+2026-05-05 16:39:58,995 [INFO]   images: 6 items
+2026-05-05 16:39:58,996 [INFO]   scanned_images: 12 items
+2026-05-05 16:39:58,996 [INFO]   text_prompts: 11 items
+2026-05-05 16:39:58,996 [INFO] 
+Step 2: Running models in isolated environments…
+
+2026-05-05 16:39:58,996 [INFO] Launching cadrille with /workspace/envs/cadrille/bin/python
+2026-05-05 16:39:59,182 [INFO] ============================================================
+2026-05-05 16:39:59,182 [INFO] TASK 2 PIPELINE — CADRille / OmniSVG / Zero-To-CAD
+2026-05-05 16:39:59,182 [INFO] ============================================================
+2026-05-05 16:39:59,182 [INFO] 
+Step 1: Discovering inputs…
+2026-05-05 16:39:59,188 [INFO]   point_clouds: 11 items
+2026-05-05 16:39:59,188 [INFO]   images: 6 items
+2026-05-05 16:39:59,188 [INFO]   scanned_images: 12 items
+2026-05-05 16:39:59,188 [INFO]   text_prompts: 11 items
+2026-05-05 16:39:59,188 [INFO] 
+Isolated child mode: cadrille
+
+2026-05-05 16:39:59,188 [INFO] ============================================================
+2026-05-05 16:39:59,188 [INFO] MODEL 1: CADRille — Multi-modal CAD Reconstruction
+2026-05-05 16:39:59,188 [INFO] ============================================================
+2026-05-05 16:39:59,189 [INFO] Installing CADRille dependencies…
+2026-05-05 16:40:02,424 [INFO] set VIDEO_TOTAL_PIXELS: 90316800
+2026-05-05 16:40:03,145 [INFO] Loading CADRille from maksimko123/cadrille…
+2026-05-05 16:40:03,391 [WARNING] Failed to load with flash_attention_2, falling back to eager: FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.
+2026-05-05 16:40:03,793 [INFO] We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-05-05 16:40:06,894 [INFO] CADRille loaded successfully
+2026-05-05 16:40:06,965 [INFO]   GPU: 4984MB used, 43687MB free
+2026-05-05 16:40:06,966 [INFO]   [PC] Processing 000_cylinder_shaft…
+2026-05-05 16:40:07,228 [ERROR]     ✗ 000_cylinder_shaft: The expanded size of the tensor (31) must match the existing size (256) at non-singleton dimension 0.  Target sizes: [31, 1536].  Tensor sizes: [256, 1536]
+2026-05-05 16:40:07,228 [INFO]   [PC] Processing 001_stepped_shaft…
+2026-05-05 16:40:07,233 [ERROR]     ✗ 001_stepped_shaft: The expanded size of the tensor (31) must match the existing size (256) at non-singleton dimension 0.  Target sizes: [31, 1536].  Tensor sizes: [256, 1536]
+2026-05-05 16:40:07,233 [INFO]   [PC] Processing 002_rectangular_block…
+2026-05-05 16:40:07,236 [ERROR]     ✗ 002_rectangular_block: The expanded size of the tensor (31) must match the existing size (256) at non-singleton dimension 0.  Target sizes: [31, 1536].  Tensor sizes: [256, 1536]
+2026-05-05 16:40:07,236 [INFO]   [PC] Processing 003_sphere_ball…
+2026-05-05 16:40:07,239 [ERROR]     ✗ 003_sphere_ball: The expanded size of the tensor (31) must match the existing size (256) at non-singleton dimension 0.  Target sizes: [31, 1536].  Tensor sizes: [256, 1536]
+2026-05-05 16:40:07,239 [INFO]   [PC] Processing 004_cone_nozzle…
+2026-05-05 16:40:07,242 [ERROR]     ✗ 004_cone_nozzle: The expanded size of the tensor (31) must match the existing size (256) at non-singleton dimension 0.  Target sizes: [31, 1536].  Tensor sizes: [256, 1536]
+2026-05-05 16:40:07,242 [INFO]   [PC] Processing 005_flange…
+2026-05-05 16:40:07,246 [ERROR]     ✗ 005_flange: The expanded size of the tensor (31) must match the existing size (256) at non-singleton dimension 0.  Target sizes: [31, 1536].  Tensor sizes: [256, 1536]
+2026-05-05 16:40:07,246 [INFO]   [PC] Processing 006_l_bracket…
+2026-05-05 16:40:07,249 [ERROR]     ✗ 006_l_bracket: The expanded size of the tensor (31) must match the existing size (256) at non-singleton dimension 0.  Target sizes: [31, 1536].  Tensor sizes: [256, 1536]
+2026-05-05 16:40:07,249 [INFO]   [PC] Processing 007_bracket_with_hole…
+2026-05-05 16:40:07,251 [ERROR]     ✗ 007_bracket_with_hole: The expanded size of the tensor (31) must match the existing size (256) at non-singleton dimension 0.  Target sizes: [31, 1536].  Tensor sizes: [256, 1536]
+2026-05-05 16:40:07,251 [INFO]   [PC] Processing 008_t_bracket…
+2026-05-05 16:40:07,254 [ERROR]     ✗ 008_t_bracket: The expanded size of the tensor (31) must match the existing size (256) at non-singleton dimension 0.  Target sizes: [31, 1536].  Tensor sizes: [256, 1536]
+2026-05-05 16:40:07,254 [INFO]   [PC] Processing 009_torus_ring…
+2026-05-05 16:40:07,256 [ERROR]     ✗ 009_torus_ring: The expanded size of the tensor (31) must match the existing size (256) at non-singleton dimension 0.  Target sizes: [31, 1536].  Tensor sizes: [256, 1536]
+2026-05-05 16:40:07,256 [INFO]   [PC] Processing 010_hex_nut…
+2026-05-05 16:40:07,259 [ERROR]     ✗ 010_hex_nut: The expanded size of the tensor (31) must match the existing size (256) at non-singleton dimension 0.  Target sizes: [31, 1536].  Tensor sizes: [256, 1536]
+2026-05-05 16:40:07,259 [INFO]   [IMG] Processing flange_drawing…
+2026-05-05 16:40:19,652 [INFO]     ✓ Generated 833 chars in 12.4s
+2026-05-05 16:40:19,653 [INFO]   [IMG] Processing hex_nut_drawing…
+2026-05-05 16:40:32,351 [INFO]     ✓ Generated 895 chars in 12.7s
+2026-05-05 16:40:32,351 [INFO]   [IMG] Processing l_bracket_drawing…
+2026-05-05 16:40:43,489 [INFO]     ✓ Generated 855 chars in 11.1s
+2026-05-05 16:40:43,489 [INFO]   [IMG] Processing spur_gear_drawing…
+2026-05-05 16:40:53,062 [INFO]     ✓ Generated 709 chars in 9.6s
+2026-05-05 16:40:53,062 [INFO]   [IMG] Processing stepped_shaft_drawing…
+2026-05-05 16:41:01,940 [INFO]     ✓ Generated 669 chars in 8.9s
+2026-05-05 16:41:01,941 [INFO]   [IMG] Processing t_bracket_orthographic…
+2026-05-05 16:41:23,096 [INFO]     ✓ Generated 1436 chars in 21.2s
+2026-05-05 16:41:23,096 [INFO]   [TXT] Processing 000_cylinder_shaft: 'A solid cylinder shaft, mechanical part'…
+2026-05-05 16:41:26,350 [INFO]     ✓ Generated 241 chars in 3.3s
+2026-05-05 16:41:26,350 [INFO]   [TXT] Processing 001_stepped_shaft: 'A stepped shaft with two different diameters'…
+2026-05-05 16:41:30,454 [INFO]     ✓ Generated 330 chars in 4.1s
+2026-05-05 16:41:30,454 [INFO]   [TXT] Processing 002_rectangular_block: 'A rectangular block, simple box shape'…
+2026-05-05 16:41:32,993 [INFO]     ✓ Generated 183 chars in 2.5s
+2026-05-05 16:41:32,993 [INFO]   [TXT] Processing 003_sphere_ball: 'A sphere or ball bearing'…
+2026-05-05 16:41:36,368 [INFO]     ✓ Generated 265 chars in 3.4s
+2026-05-05 16:41:36,368 [INFO]   [TXT] Processing 004_cone_nozzle: 'A cone-shaped nozzle'…
+2026-05-05 16:41:40,058 [INFO]     ✓ Generated 283 chars in 3.7s
+2026-05-05 16:41:40,257 [INFO] Isolated child wrote /workspace/outputs/task2/cadrille_isolated_results.json
+2026-05-05 16:41:41,052 [INFO] cadrille finished with returncode 0 in 102.1s
+2026-05-05 16:41:42,676 [INFO] Launching omnisvg with /workspace/envs/omnisvg/bin/python
+2026-05-05 16:41:42,871 [INFO] ============================================================
+2026-05-05 16:41:42,871 [INFO] TASK 2 PIPELINE — CADRille / OmniSVG / Zero-To-CAD
+2026-05-05 16:41:42,871 [INFO] ============================================================
+2026-05-05 16:41:42,871 [INFO] 
+Step 1: Discovering inputs…
+2026-05-05 16:41:42,877 [INFO]   point_clouds: 11 items
+2026-05-05 16:41:42,877 [INFO]   images: 6 items
+2026-05-05 16:41:42,877 [INFO]   scanned_images: 12 items
+2026-05-05 16:41:42,877 [INFO]   text_prompts: 11 items
+2026-05-05 16:41:42,877 [INFO] 
+Isolated child mode: omnisvg
+
+2026-05-05 16:41:42,878 [INFO] ============================================================
+2026-05-05 16:41:42,878 [INFO] MODEL 2: OmniSVG — Multimodal SVG Generation
+2026-05-05 16:41:42,878 [INFO] ============================================================
+2026-05-05 16:41:42,878 [INFO] Installing OmniSVG dependencies…
+2026-05-05 16:41:45,215 [INFO]   Running Text-to-SVG…
+2026-05-05 16:41:45,216 [INFO]     CMD: /workspace/envs/omnisvg/bin/python /workspace/repos/OmniSVG/inference.py --task text-to-svg --input /workspace/outputs/task2/omnisvg/prompts.txt --output /workspace/outputs/task2/omnisvg/text_to_svg --model-size 4B --num-candidates 2 --save-png --save-all-candidates --verbose
+2026-05-05 16:41:51,987 [INFO]     STDOUT (last 500 chars): : cuda:0
+Precision: torch.bfloat16
+Num Candidates: 2
+Max Length: 1536
+============================================================
+
+============================================================
+Loading 4B Model
+============================================================
+Qwen model: Qwen/Qwen2.5-VL-3B-Instruct
+OmniSVG weights: OmniSVG/OmniSVG1.1_4B
+Precision: torch.bfloat16
+
+[1/3] Loading tokenizer and processor...
+Tokenizer and processor loaded successfully!
+
+[2/3] Initializing SketchDecoder...
+
+2026-05-05 16:41:51,987 [WARNING]     STDERR (last 500 chars):   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/envs/omnisvg/lib/python3.11/site-packages/transformers/modeling_utils.py", line 279, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/envs/omnisvg/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4139, in from_pretrained
+    raise ValueError(
+ValueError: Using a `device_map` or `tp_plan` requires `accelerate`. You can install it with `pip install accelerate`
+
+2026-05-05 16:41:51,987 [INFO]     → 0 SVGs, 0 PNGs in 6.8s
+2026-05-05 16:41:53,471 [INFO]   Running Image-to-SVG…
+2026-05-05 16:41:53,471 [INFO]     CMD: /workspace/envs/omnisvg/bin/python /workspace/repos/OmniSVG/inference.py --task image-to-svg --input /workspace/outputs/task2/omnisvg/input_images --output /workspace/outputs/task2/omnisvg/image_to_svg --model-size 4B --num-candidates 2 --save-png --save-all-candidates --verbose
+2026-05-05 16:42:00,348 [INFO]     STDOUT (last 500 chars): : cuda:0
+Precision: torch.bfloat16
+Num Candidates: 2
+Max Length: 1536
+============================================================
+
+============================================================
+Loading 4B Model
+============================================================
+Qwen model: Qwen/Qwen2.5-VL-3B-Instruct
+OmniSVG weights: OmniSVG/OmniSVG1.1_4B
+Precision: torch.bfloat16
+
+[1/3] Loading tokenizer and processor...
+Tokenizer and processor loaded successfully!
+
+[2/3] Initializing SketchDecoder...
+
+2026-05-05 16:42:00,349 [WARNING]     STDERR (last 500 chars):   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/envs/omnisvg/lib/python3.11/site-packages/transformers/modeling_utils.py", line 279, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/envs/omnisvg/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4139, in from_pretrained
+    raise ValueError(
+ValueError: Using a `device_map` or `tp_plan` requires `accelerate`. You can install it with `pip install accelerate`
+
+2026-05-05 16:42:00,349 [INFO]     → 0 SVGs, 0 PNGs in 6.9s
+2026-05-05 16:42:00,374 [INFO] Isolated child wrote /workspace/outputs/task2/omnisvg_isolated_results.json
+2026-05-05 16:42:00,795 [INFO] omnisvg finished with returncode 0 in 18.1s
+2026-05-05 16:42:00,827 [INFO] Launching zerotocad with /workspace/envs/zerotocad/bin/python
+2026-05-05 16:42:01,073 [INFO] ============================================================
+2026-05-05 16:42:01,073 [INFO] TASK 2 PIPELINE — CADRille / OmniSVG / Zero-To-CAD
+2026-05-05 16:42:01,073 [INFO] ============================================================
+2026-05-05 16:42:01,073 [INFO] 
+Step 1: Discovering inputs…
+2026-05-05 16:42:01,079 [INFO]   point_clouds: 11 items
+2026-05-05 16:42:01,079 [INFO]   images: 6 items
+2026-05-05 16:42:01,079 [INFO]   scanned_images: 12 items
+2026-05-05 16:42:01,079 [INFO]   text_prompts: 11 items
+2026-05-05 16:42:01,079 [INFO] 
+Isolated child mode: zerotocad
+
+2026-05-05 16:42:01,079 [INFO] ============================================================
+2026-05-05 16:42:01,079 [INFO] MODEL 3: Zero-To-CAD — Image-to-CAD via Qwen3-VL-2B
+2026-05-05 16:42:01,079 [INFO] ============================================================
+2026-05-05 16:42:01,079 [INFO] Installing Zero-To-CAD dependencies…
+2026-05-05 16:42:03,215 [INFO] Loading ADSKAILab/Zero-To-CAD-Qwen3-VL-2B…
+2026-05-05 16:42:05,821 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:05,822 [WARNING] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-05 16:42:05,830 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:05,900 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-05-05 16:42:08,113 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:08,121 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/generation_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:08,175 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,225 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:08,232 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:08,292 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,347 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:08,354 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:08,413 [INFO] HTTP Request: GET https://huggingface.co/api/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,462 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,512 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/chat_template.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:08,521 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/chat_template.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:08,575 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,635 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/audio_tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,686 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,737 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:08,745 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:08,821 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:08,868 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:08,878 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:08,931 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:08,938 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,001 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:09,007 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,065 [INFO] HTTP Request: GET https://huggingface.co/api/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:09,116 [INFO] HTTP Request: GET https://huggingface.co/api/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,516 [INFO] HTTP Request: GET https://huggingface.co/api/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,569 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:09,625 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/video_preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:09,632 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/video_preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,689 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:09,695 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,749 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-05-05 16:42:09,803 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/video_preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:09,811 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/video_preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,857 [INFO] HTTP Request: HEAD https://huggingface.co/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 16:42:09,863 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ADSKAILab/Zero-To-CAD-Qwen3-VL-2B/83ce5c51319f6a3e0c35dc98c1e1420f8c99c5cc/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-05 16:42:09,867 [INFO] Zero-To-CAD loaded successfully
+2026-05-05 16:42:09,937 [INFO]   GPU: 4609MB used, 44062MB free
+2026-05-05 16:42:09,937 [INFO]   [IMG] Processing flange_drawing…
+2026-05-05 16:43:07,503 [INFO]     ✓ Generated 6734 chars in 57.6s
+2026-05-05 16:43:07,503 [INFO]   [IMG] Processing hex_nut_drawing…
+2026-05-05 16:44:04,057 [INFO]     ✓ Generated 5288 chars in 56.6s
+2026-05-05 16:44:04,057 [INFO]   [IMG] Processing l_bracket_drawing…
+2026-05-05 16:45:00,763 [INFO]     ✓ Generated 6768 chars in 56.7s
+2026-05-05 16:45:00,763 [INFO]   [IMG] Processing spur_gear_drawing…
+2026-05-05 16:45:57,745 [INFO]     ✓ Generated 3534 chars in 57.0s
+2026-05-05 16:45:57,745 [INFO]   [IMG] Processing stepped_shaft_drawing…
+2026-05-05 16:46:54,127 [INFO]     ✓ Generated 6978 chars in 56.4s
+2026-05-05 16:46:54,127 [INFO]   [IMG] Processing t_bracket_orthographic…
+2026-05-05 16:47:50,931 [INFO]     ✓ Generated 6423 chars in 56.8s
+2026-05-05 16:47:50,931 [INFO]   [PC→IMG] Rendering views for 000_cylinder_shaft…
+2026-05-05 16:48:46,784 [INFO]     ✓ Generated 3145 chars in 55.9s
+2026-05-05 16:48:46,784 [INFO]   [PC→IMG] Rendering views for 001_stepped_shaft…
+2026-05-05 16:49:42,608 [INFO]     ✓ Generated 6892 chars in 55.8s
+2026-05-05 16:49:42,609 [INFO]   [PC→IMG] Rendering views for 002_rectangular_block…
+2026-05-05 16:50:38,280 [INFO]     ✓ Generated 4406 chars in 55.7s
+2026-05-05 16:50:38,281 [INFO]   [PC→IMG] Rendering views for 003_sphere_ball…
+2026-05-05 16:51:34,588 [INFO]     ✓ Generated 8368 chars in 56.3s
+2026-05-05 16:51:34,588 [INFO]   [PC→IMG] Rendering views for 004_cone_nozzle…
+2026-05-05 16:52:30,648 [INFO]     ✓ Generated 2193 chars in 56.1s
+2026-05-05 16:52:30,912 [INFO] Isolated child wrote /workspace/outputs/task2/zerotocad_isolated_results.json
+2026-05-05 16:52:31,775 [INFO] zerotocad finished with returncode 0 in 630.9s
+2026-05-05 16:52:31,830 [INFO] 
+Step 3: Generating visualizations…
+
+2026-05-05 16:52:32,158 [INFO] ============================================================
+2026-05-05 16:52:32,159 [INFO] Generating Visualizations
+2026-05-05 16:52:32,159 [INFO] ============================================================
+2026-05-05 16:52:32,220 [WARNING]   Viz failed for 000_cylinder_shaft: 'FigureCanvasAgg' object has no attribute 'tostring_rgb'
+2026-05-05 16:52:32,279 [WARNING]   Viz failed for 001_stepped_shaft: 'FigureCanvasAgg' object has no attribute 'tostring_rgb'
+2026-05-05 16:52:32,425 [WARNING]   Viz failed for 002_rectangular_block: 'FigureCanvasAgg' object has no attribute 'tostring_rgb'
+2026-05-05 16:52:32,474 [WARNING]   Viz failed for 003_sphere_ball: 'FigureCanvasAgg' object has no attribute 'tostring_rgb'
+2026-05-05 16:52:32,523 [WARNING]   Viz failed for 004_cone_nozzle: 'FigureCanvasAgg' object has no attribute 'tostring_rgb'
+2026-05-05 16:52:32,565 [WARNING]   Viz failed for 005_flange: 'FigureCanvasAgg' object has no attribute 'tostring_rgb'
+2026-05-05 16:52:32,604 [WARNING]   Viz failed for 006_l_bracket: 'FigureCanvasAgg' object has no attribute 'tostring_rgb'
+2026-05-05 16:52:32,650 [WARNING]   Viz failed for 007_bracket_with_hole: 'FigureCanvasAgg' object has no attribute 'tostring_rgb'
+2026-05-05 16:52:32,692 [WARNING]   Viz failed for 008_t_bracket: 'FigureCanvasAgg' object has no attribute 'tostring_rgb'
+2026-05-05 16:52:32,731 [WARNING]   Viz failed for 009_torus_ring: 'FigureCanvasAgg' object has no attribute 'tostring_rgb'
+2026-05-05 16:52:32,772 [WARNING]   Viz failed for 010_hex_nut: 'FigureCanvasAgg' object has no attribute 'tostring_rgb'
+2026-05-05 16:52:33,158 [INFO]   Saved comparison for flange_drawing
+2026-05-05 16:52:33,576 [INFO]   Saved comparison for hex_nut_drawing
+2026-05-05 16:52:33,948 [INFO]   Saved comparison for l_bracket_drawing
+2026-05-05 16:52:34,423 [INFO]   Saved comparison for spur_gear_drawing
+2026-05-05 16:52:34,937 [INFO]   Saved comparison for stepped_shaft_drawing
+2026-05-05 16:52:35,286 [INFO]   Saved comparison for t_bracket_orthographic
+2026-05-05 16:52:35,456 [INFO]   Saved comparison for unknown
+2026-05-05 16:52:35,653 [INFO]   Saved master comparison
+2026-05-05 16:52:35,653 [INFO] 
+Step 4: Generating report…
+
+2026-05-05 16:52:35,653 [INFO] ============================================================
+2026-05-05 16:52:35,653 [INFO] Generating Summary Report
+2026-05-05 16:52:35,653 [INFO] ============================================================
+2026-05-05 16:52:35,655 [INFO] Report saved to /workspace/outputs/task2/TASK2_REPORT.md
+2026-05-05 16:52:35,655 [INFO] Results JSON saved to /workspace/outputs/task2/task2_results.json
+2026-05-05 16:52:35,655 [INFO] 
+============================================================
+2026-05-05 16:52:35,655 [INFO] PIPELINE COMPLETE
+2026-05-05 16:52:35,655 [INFO] ============================================================
+2026-05-05 16:52:35,655 [INFO]   Total runs: 35
+2026-05-05 16:52:35,655 [INFO]   Successful: 22
+2026-05-05 16:52:35,655 [INFO]   Failed: 13
+2026-05-05 16:52:35,655 [INFO]   Report: /workspace/outputs/task2/TASK2_REPORT.md
+2026-05-05 16:52:35,655 [INFO]   Outputs: /workspace/outputs/task2
+2026-05-05 16:54:55,457 [INFO] ============================================================
+2026-05-05 16:54:55,457 [INFO] TASK 2 PIPELINE — CADRille / OmniSVG / Zero-To-CAD
+2026-05-05 16:54:55,457 [INFO] ============================================================
+2026-05-05 16:54:55,457 [INFO] 
+Step 1: Discovering inputs…
+2026-05-05 16:54:55,463 [INFO]   point_clouds: 11 items
+2026-05-05 16:54:55,463 [INFO]   images: 6 items
+2026-05-05 16:54:55,463 [INFO]   scanned_images: 12 items
+2026-05-05 16:54:55,463 [INFO]   text_prompts: 11 items
+2026-05-05 16:54:55,463 [INFO] 
+Isolated child mode: cadrille
+
+2026-05-05 16:54:55,463 [INFO] ============================================================
+2026-05-05 16:54:55,463 [INFO] MODEL 1: CADRille — Multi-modal CAD Reconstruction
+2026-05-05 16:54:55,463 [INFO] ============================================================
+2026-05-05 16:54:55,463 [INFO] Installing CADRille dependencies…
+2026-05-05 16:54:58,533 [INFO] set VIDEO_TOTAL_PIXELS: 90316800
+2026-05-05 16:54:59,249 [INFO] Loading CADRille from maksimko123/cadrille…
+2026-05-05 16:54:59,510 [WARNING] Failed to load with flash_attention_2, falling back to eager: FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.
+2026-05-05 16:54:59,912 [INFO] We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-05-05 16:55:02,916 [INFO] CADRille loaded successfully
+2026-05-05 16:55:02,986 [INFO]   GPU: 4984MB used, 43687MB free
+2026-05-05 16:55:02,986 [INFO]   [PC] Processing 000_cylinder_shaft…
+2026-05-05 16:55:09,646 [INFO]     ✓ Generated 515 chars in 6.7s
+2026-05-05 16:55:09,646 [INFO]   [PC] Processing 001_stepped_shaft…
+2026-05-05 16:55:14,743 [INFO]     ✓ Generated 426 chars in 5.1s
+2026-05-05 16:55:14,743 [INFO]   [PC] Processing 002_rectangular_block…
+2026-05-05 16:55:21,897 [INFO]     ✓ Generated 586 chars in 7.2s
+2026-05-05 16:55:21,898 [INFO]   [PC] Processing 003_sphere_ball…
+2026-05-05 16:55:29,469 [INFO]     ✓ Generated 618 chars in 7.6s
+2026-05-05 16:55:29,470 [INFO]   [PC] Processing 004_cone_nozzle…
+2026-05-05 16:55:37,715 [INFO]     ✓ Generated 666 chars in 8.2s
+2026-05-05 16:55:37,715 [INFO]   [PC] Processing 005_flange…
+2026-05-05 16:55:43,150 [INFO]     ✓ Generated 437 chars in 5.4s
+2026-05-05 16:55:43,150 [INFO]   [PC] Processing 006_l_bracket…
+2026-05-05 16:55:51,502 [INFO]     ✓ Generated 678 chars in 8.4s
+2026-05-05 16:55:51,503 [INFO]   [PC] Processing 007_bracket_with_hole…
+2026-05-05 16:56:01,164 [INFO]     ✓ Generated 791 chars in 9.7s
+2026-05-05 16:56:01,164 [INFO]   [PC] Processing 008_t_bracket…
+2026-05-05 16:56:07,027 [INFO]     ✓ Generated 483 chars in 5.9s
+2026-05-05 16:56:07,027 [INFO]   [PC] Processing 009_torus_ring…
+2026-05-05 16:56:15,342 [INFO]     ✓ Generated 710 chars in 8.3s
+2026-05-05 16:56:15,342 [INFO]   [PC] Processing 010_hex_nut…
+2026-05-05 16:56:23,752 [INFO]     ✓ Generated 687 chars in 8.4s
+2026-05-05 16:56:23,752 [INFO]   [IMG] Processing flange_drawing…
+2026-05-05 16:56:35,180 [INFO]     ✓ Generated 833 chars in 11.4s
+2026-05-05 16:56:35,180 [INFO]   [IMG] Processing hex_nut_drawing…
+2026-05-05 16:56:47,357 [INFO]     ✓ Generated 895 chars in 12.2s
+2026-05-05 16:56:47,357 [INFO]   [IMG] Processing l_bracket_drawing…
+2026-05-05 16:56:58,129 [INFO]     ✓ Generated 855 chars in 10.8s
+2026-05-05 16:56:58,129 [INFO]   [IMG] Processing spur_gear_drawing…
+2026-05-05 16:57:07,463 [INFO]     ✓ Generated 709 chars in 9.3s
+2026-05-05 16:57:07,463 [INFO]   [IMG] Processing stepped_shaft_drawing…
+2026-05-05 16:57:15,930 [INFO]     ✓ Generated 669 chars in 8.5s
+2026-05-05 16:57:15,930 [INFO]   [IMG] Processing t_bracket_orthographic…
+2026-05-05 16:57:36,271 [INFO]     ✓ Generated 1436 chars in 20.3s
+2026-05-05 16:57:36,271 [INFO]   [TXT] Processing 000_cylinder_shaft: 'A solid cylinder shaft, mechanical part'…
+2026-05-05 16:57:39,389 [INFO]     ✓ Generated 241 chars in 3.1s
+2026-05-05 16:57:39,389 [INFO]   [TXT] Processing 001_stepped_shaft: 'A stepped shaft with two different diameters'…
+2026-05-05 16:57:43,257 [INFO]     ✓ Generated 330 chars in 3.9s
+2026-05-05 16:57:43,257 [INFO]   [TXT] Processing 002_rectangular_block: 'A rectangular block, simple box shape'…
+2026-05-05 16:57:45,700 [INFO]     ✓ Generated 183 chars in 2.4s
+2026-05-05 16:57:45,700 [INFO]   [TXT] Processing 003_sphere_ball: 'A sphere or ball bearing'…
+2026-05-05 16:57:48,910 [INFO]     ✓ Generated 265 chars in 3.2s
+2026-05-05 16:57:48,911 [INFO]   [TXT] Processing 004_cone_nozzle: 'A cone-shaped nozzle'…
+2026-05-05 16:57:52,466 [INFO]     ✓ Generated 283 chars in 3.6s
+2026-05-05 16:57:52,660 [INFO] Isolated child wrote /workspace/outputs/task2/cadrille_isolated_results.json
+2026-05-05 16:58:55,268 [INFO] ============================================================
+2026-05-05 16:58:55,268 [INFO] TASK 2 PIPELINE — CADRille / OmniSVG / Zero-To-CAD
+2026-05-05 16:58:55,268 [INFO] ============================================================
+2026-05-05 16:58:55,268 [INFO] 
+Step 1: Discovering inputs…
+2026-05-05 16:58:55,274 [INFO]   point_clouds: 11 items
+2026-05-05 16:58:55,274 [INFO]   images: 6 items
+2026-05-05 16:58:55,274 [INFO]   scanned_images: 12 items
+2026-05-05 16:58:55,274 [INFO]   text_prompts: 11 items
+2026-05-05 16:58:55,275 [INFO] 
+Isolated child mode: omnisvg
+
+2026-05-05 16:58:55,275 [INFO] ============================================================
+2026-05-05 16:58:55,275 [INFO] MODEL 2: OmniSVG — Multimodal SVG Generation
+2026-05-05 16:58:55,275 [INFO] ============================================================
+2026-05-05 16:58:55,275 [INFO] Installing OmniSVG dependencies…
+2026-05-05 16:58:57,345 [INFO]   Running Text-to-SVG…
+2026-05-05 16:58:57,345 [INFO]     CMD: /workspace/envs/omnisvg/bin/python /workspace/repos/OmniSVG/inference.py --task text-to-svg --input /workspace/outputs/task2/omnisvg/prompts.txt --output /workspace/outputs/task2/omnisvg/text_to_svg --model-size 4B --num-candidates 2 --save-png --save-all-candidates --verbose
+2026-05-05 17:04:39,663 [INFO]     STDOUT (last 500 chars): d 2 candidates in 13.16s
+  Saved: 0011_A hexagonal nut with threaded hole_candidate_1.svg, 0011_A hexagonal nut with threaded hole_candidate_1.png, 0011_A hexagonal nut with threaded hole_candidate_2.svg, 0011_A hexagonal nut with threaded hole_candidate_2.png
+
+============================================================
+Text-to-SVG Complete!
+  Success: 11/11
+  Failed: 0/11
+  Output: /workspace/outputs/task2/omnisvg/text_to_svg
+============================================================
+
+Done!
+
+2026-05-05 17:04:39,663 [WARNING]     STDERR (last 500 chars):     | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.08s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.94s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.81s/it]
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+
+2026-05-05 17:04:39,664 [INFO]     → 22 SVGs, 24 PNGs in 342.3s
+2026-05-05 17:04:41,273 [INFO]   Running Image-to-SVG…
+2026-05-05 17:04:41,273 [INFO]     CMD: /workspace/envs/omnisvg/bin/python /workspace/repos/OmniSVG/inference.py --task image-to-svg --input /workspace/outputs/task2/omnisvg/input_images --output /workspace/outputs/task2/omnisvg/image_to_svg --model-size 4B --num-candidates 2 --save-png --save-all-candidates --verbose
+2026-05-05 17:10:36,771 [INFO]     STDOUT (last 500 chars): e 1 with 3 paths
+  Found valid candidate 2 with 32 paths
+  ✓ Generated 2 candidates in 54.19s
+  Saved: t_bracket_orthographic_candidate_1.svg, t_bracket_orthographic_candidate_1.png, t_bracket_orthographic_candidate_2.svg, t_bracket_orthographic_candidate_2.png
+
+============================================================
+Image-to-SVG Complete!
+  Success: 5/6
+  Failed: 1/6
+  Output: /workspace/outputs/task2/omnisvg/image_to_svg
+============================================================
+
+Done!
+
+2026-05-05 17:10:36,771 [WARNING]     STDERR (last 500 chars):     | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.77s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.60s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.63s/it]
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+
+2026-05-05 17:10:36,773 [INFO]     → 9 SVGs, 9 PNGs in 355.5s
+2026-05-05 17:10:36,801 [INFO] Isolated child wrote /workspace/outputs/task2/omnisvg_isolated_results.json
+2026-05-05 17:13:27,139 [INFO] ============================================================
+2026-05-05 17:13:27,139 [INFO] Generating Visualizations
+2026-05-05 17:13:27,139 [INFO] ============================================================
+2026-05-05 17:13:27,527 [INFO]   Saved comparison for 000_cylinder_shaft
+2026-05-05 17:13:27,932 [INFO]   Saved comparison for 001_stepped_shaft
+2026-05-05 17:13:28,294 [INFO]   Saved comparison for 002_rectangular_block
+2026-05-05 17:13:28,650 [INFO]   Saved comparison for 003_sphere_ball
+2026-05-05 17:13:29,008 [INFO]   Saved comparison for 004_cone_nozzle
+2026-05-05 17:13:29,261 [INFO]   Saved comparison for 005_flange
+2026-05-05 17:13:29,467 [INFO]   Saved comparison for 006_l_bracket
+2026-05-05 17:13:29,680 [INFO]   Saved comparison for 007_bracket_with_hole
+2026-05-05 17:13:29,886 [INFO]   Saved comparison for 008_t_bracket
+2026-05-05 17:13:30,106 [INFO]   Saved comparison for 009_torus_ring
+2026-05-05 17:13:30,310 [INFO]   Saved comparison for 010_hex_nut
+2026-05-05 17:13:30,668 [INFO]   Saved comparison for flange_drawing
+2026-05-05 17:13:31,072 [INFO]   Saved comparison for hex_nut_drawing
+2026-05-05 17:13:31,433 [INFO]   Saved comparison for l_bracket_drawing
+2026-05-05 17:13:31,890 [INFO]   Saved comparison for spur_gear_drawing
+2026-05-05 17:13:32,245 [INFO]   Saved comparison for stepped_shaft_drawing
+2026-05-05 17:13:32,575 [INFO]   Saved comparison for t_bracket_orthographic
+2026-05-05 17:13:32,673 [WARNING]   Viz failed for unknown: 'NoneType' object is not subscriptable
+2026-05-05 17:13:32,857 [INFO]   Saved master comparison
+2026-05-05 17:13:32,857 [INFO] ============================================================
+2026-05-05 17:13:32,857 [INFO] Generating Summary Report
+2026-05-05 17:13:32,857 [INFO] ============================================================
+2026-05-05 17:13:32,859 [INFO] Report saved to /workspace/outputs/task2/TASK2_REPORT.md
+2026-05-05 17:13:32,859 [INFO] Results JSON saved to /workspace/outputs/task2/task2_results.json

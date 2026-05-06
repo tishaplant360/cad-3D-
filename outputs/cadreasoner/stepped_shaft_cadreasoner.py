@@ -1,0 +1,6 @@
+import cadquery as cq
+w0=cq.Workplane('YZ',origin=(17,0,0))
+w1=cq.Workplane('YZ',origin=(-17,0,0))
+w2=cq.Workplane('YZ',origin=(17,0,0))
+w3=cq.Workplane('YZ',origin=(17,0,0))
+r=w2.sketch().segment((-100,25),(-99,25)).arc((-89,-66),(17,99)).segment((89,72)).arc((89,95),(61,84)).arc((59,88),(56,91)).segment((56,92)).segment((55,92)).arc((54,93),(53,93)).segment((52,93)).segment((52,92)).arc((45,95),(38,97)).segment((38,98)).segment((37,98)).arc((36,99),(35,99)).close().assemble().finalize().extrude(78).union(w2.sketch().push([(76,89)]).circle(11).reset().face(w2.sketch().segment((68,85),(71,85)).segment((72,84)).segment((81,84)).segment((81,91)).segment((78,91)).close().assemble(),mode='s').finalize().extrude(64)).union(w3.sketch().push([(76,89)]).circle(11).reset().face(w3.sketch().segment((68,85),(71,85)).segment((71,84)).segment((81,84)).segment((81,85)).segment((81,91)).segment((78,91)).close().assemble(),mode='s').finalize().extrude(10)).union(w3.sketch().push([(-45,-12)]).circle(42).reset().face(w3.sketch().segment((-40,-75),(-37,-75)).arc((-31,-70),(-38,-54)).segment((-40,-54)).segment((-40,-56)).arc((-71,-56),(-40,-57)).close().assemble(),mode='s').finalize().extrude(-11))

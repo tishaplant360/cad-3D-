@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repos/point2cad/point2cad/main.py", line 9, in <module>
+    from point2cad.fitting_one_surface import process_one_surface
+  File "/workspace/repos/point2cad/point2cad/fitting_one_surface.py", line 2, in <module>
+    import open3d as o3d
+ModuleNotFoundError: No module named 'open3d'

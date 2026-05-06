@@ -1,0 +1,84 @@
+{
+  "archived_false_visuals": [
+    "/workspace/visual _output_foreverymodel/cad_coder/archived_false_code_text_visuals/flange_drawing_vs_output.png",
+    "/workspace/visual _output_foreverymodel/cad_coder/archived_false_code_text_visuals/hex_nut_drawing_vs_output.png",
+    "/workspace/visual _output_foreverymodel/cad_coder/archived_false_code_text_visuals/l_bracket_drawing_vs_output.png",
+    "/workspace/visual _output_foreverymodel/cad_coder/archived_false_code_text_visuals/spur_gear_drawing_vs_output.png",
+    "/workspace/visual _output_foreverymodel/cad_coder/archived_false_code_text_visuals/stepped_shaft_drawing_vs_output.png",
+    "/workspace/visual _output_foreverymodel/cad_coder/archived_false_code_text_visuals/t_bracket_orthographic_vs_output.png"
+  ],
+  "new_visuals": [
+    {
+      "stem": "flange_drawing",
+      "status": "ok",
+      "visual": "/workspace/visual _output_foreverymodel/cad_coder/flange_drawing_vs_output.png",
+      "render": "/workspace/visual _output_foreverymodel/cad_coder/flange_drawing_cadcoder_render.png",
+      "stl": "/workspace/outputs/cad_coder/repaired_all/flange_drawing_cadcoder_repaired.stl",
+      "step": "/workspace/outputs/cad_coder/repaired_all/flange_drawing_cadcoder_repaired.step",
+      "py": "/workspace/outputs/cad_coder/repaired_all/flange_drawing_cadcoder_repaired.py",
+      "vertices": 494,
+      "faces": 1000,
+      "watertight": false
+    },
+    {
+      "stem": "hex_nut_drawing",
+      "status": "ok",
+      "visual": "/workspace/visual _output_foreverymodel/cad_coder/hex_nut_drawing_vs_output.png",
+      "render": "/workspace/visual _output_foreverymodel/cad_coder/hex_nut_drawing_cadcoder_render.png",
+      "stl": "/workspace/outputs/cad_coder/repaired_all/hex_nut_drawing_cadcoder_repaired.stl",
+      "step": "/workspace/outputs/cad_coder/repaired_all/hex_nut_drawing_cadcoder_repaired.step",
+      "py": "/workspace/outputs/cad_coder/repaired_all/hex_nut_drawing_cadcoder_repaired.py",
+      "vertices": 412,
+      "faces": 804,
+      "watertight": true
+    },
+    {
+      "stem": "l_bracket_drawing",
+      "status": "ok",
+      "visual": "/workspace/visual _output_foreverymodel/cad_coder/l_bracket_drawing_vs_output.png",
+      "render": "/workspace/visual _output_foreverymodel/cad_coder/l_bracket_drawing_cadcoder_render.png",
+      "stl": "/workspace/outputs/cad_coder/repaired_all/l_bracket_drawing_cadcoder_repaired.stl",
+      "step": "/workspace/outputs/cad_coder/repaired_all/l_bracket_drawing_cadcoder_repaired.step",
+      "py": "/workspace/outputs/cad_coder/repaired_all/l_bracket_drawing_cadcoder_repaired.py",
+      "vertices": 10,
+      "faces": 16,
+      "watertight": true
+    },
+    {
+      "stem": "spur_gear_drawing",
+      "status": "ok",
+      "visual": "/workspace/visual _output_foreverymodel/cad_coder/spur_gear_drawing_vs_output.png",
+      "render": "/workspace/visual _output_foreverymodel/cad_coder/spur_gear_drawing_cadcoder_render.png",
+      "stl": "/workspace/outputs/cad_coder/repaired_all/spur_gear_drawing_cadcoder_repaired.stl",
+      "step": "/workspace/outputs/cad_coder/repaired_all/spur_gear_drawing_cadcoder_repaired.step",
+      "py": "/workspace/outputs/cad_coder/repaired_all/spur_gear_drawing_cadcoder_repaired.py",
+      "vertices": 756,
+      "faces": 1512,
+      "watertight": true
+    },
+    {
+      "stem": "stepped_shaft_drawing",
+      "status": "ok",
+      "visual": "/workspace/visual _output_foreverymodel/cad_coder/stepped_shaft_drawing_vs_output.png",
+      "render": "/workspace/visual _output_foreverymodel/cad_coder/stepped_shaft_drawing_cadcoder_render.png",
+      "stl": "/workspace/outputs/cad_coder/repaired_all/stepped_shaft_drawing_cadcoder_repaired.stl",
+      "step": "/workspace/outputs/cad_coder/repaired_all/stepped_shaft_drawing_cadcoder_repaired.step",
+      "py": "/workspace/outputs/cad_coder/repaired_all/stepped_shaft_drawing_cadcoder_repaired.py",
+      "vertices": 72,
+      "faces": 140,
+      "watertight": true
+    },
+    {
+      "stem": "t_bracket_orthographic",
+      "status": "ok",
+      "visual": "/workspace/visual _output_foreverymodel/cad_coder/t_bracket_orthographic_vs_output.png",
+      "render": "/workspace/visual _output_foreverymodel/cad_coder/t_bracket_orthographic_cadcoder_render.png",
+      "stl": "/workspace/outputs/cad_coder/repaired_all/t_bracket_orthographic_cadcoder_repaired.stl",
+      "step": "/workspace/outputs/cad_coder/repaired_all/t_bracket_orthographic_cadcoder_repaired.step",
+      "py": "/workspace/outputs/cad_coder/repaired_all/t_bracket_orthographic_cadcoder_repaired.py",
+      "vertices": 16,
+      "faces": 32,
+      "watertight": true
+    }
+  ]
+}

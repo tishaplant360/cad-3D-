@@ -1,0 +1,60 @@
+{
+  "model": "Img2CAD",
+  "input_type": "raster_engineering_drawing",
+  "output_type": "DXF_2D_primitives",
+  "samples": 6,
+  "exec_ok": 6,
+  "export_ok": 6,
+  "execution_rate": 1.0,
+  "export_rate": 1.0,
+  "records": [
+    {
+      "name": "flange_drawing",
+      "dxf": "/workspace/official_runs/results/img2cad/raw_outputs/flange_drawing.dxf",
+      "lines": 44,
+      "circles": 1,
+      "dimensions": 45,
+      "panel": "/workspace/official_runs/results/img2cad/rendered_outputs/flange_drawing_panel.png"
+    },
+    {
+      "name": "hex_nut_drawing",
+      "dxf": "/workspace/official_runs/results/img2cad/raw_outputs/hex_nut_drawing.dxf",
+      "lines": 17,
+      "circles": 0,
+      "dimensions": 17,
+      "panel": "/workspace/official_runs/results/img2cad/rendered_outputs/hex_nut_drawing_panel.png"
+    },
+    {
+      "name": "l_bracket_drawing",
+      "dxf": "/workspace/official_runs/results/img2cad/raw_outputs/l_bracket_drawing.dxf",
+      "lines": 18,
+      "circles": 2,
+      "dimensions": 20,
+      "panel": "/workspace/official_runs/results/img2cad/rendered_outputs/l_bracket_drawing_panel.png"
+    },
+    {
+      "name": "spur_gear_drawing",
+      "dxf": "/workspace/official_runs/results/img2cad/raw_outputs/spur_gear_drawing.dxf",
+      "lines": 79,
+      "circles": 1,
+      "dimensions": 80,
+      "panel": "/workspace/official_runs/results/img2cad/rendered_outputs/spur_gear_drawing_panel.png"
+    },
+    {
+      "name": "stepped_shaft_drawing",
+      "dxf": "/workspace/official_runs/results/img2cad/raw_outputs/stepped_shaft_drawing.dxf",
+      "lines": 21,
+      "circles": 0,
+      "dimensions": 21,
+      "panel": "/workspace/official_runs/results/img2cad/rendered_outputs/stepped_shaft_drawing_panel.png"
+    },
+    {
+      "name": "t_bracket_orthographic",
+      "dxf": "/workspace/official_runs/results/img2cad/raw_outputs/t_bracket_orthographic.dxf",
+      "lines": 19,
+      "circles": 0,
+      "dimensions": 19,
+      "panel": "/workspace/official_runs/results/img2cad/rendered_outputs/t_bracket_orthographic_panel.png"
+    }
+  ]
+}

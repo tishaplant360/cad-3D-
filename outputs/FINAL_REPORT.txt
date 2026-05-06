@@ -1,0 +1,102 @@
+
+╔══════════════════════════════════════════════════════════════════╗
+║   RASTER → CAD RECONSTRUCTION — FINAL BENCHMARK REPORT         ║
+╚══════════════════════════════════════════════════════════════════╝
+
+════════════════════════════════════════════════════════
+ RESEARCH QUESTION: Is there a true end-to-end model for
+ Raster Image → AutoCAD-compatible output?
+════════════════════════════════════════════════════════
+
+ANSWER: Partially YES for 3D point clouds → CadQuery/STEP.
+        NO for 2D raster engineering drawing → DXF/STEP
+        without a vectorization stage.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ TIER 1 VERDICT: Best runnable models today
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. CAD-Recode v1.5 [ICCV 2025]
+   GitHub: filaPro/cad-recode
+   HF:     filapro/cad-recode-v1.5
+   • Point cloud → CadQuery Python → STEP/DXF
+   • Qwen2-1.5B + Fourier point encoder
+   • SOTA on DeepCAD, Fusion360, CC3D benchmarks
+   • Runnable today: YES (demo.ipynb)
+   • GPU: ~8GB VRAM for inference
+   • WEAKNESS: Requires 3D point cloud input (not 2D raster)
+
+2. CADRille [ICLR 2026]
+   GitHub: col14m/cadrille
+   HF:     maksimko123/cadrille, maksimko123/cadrille-rl
+   • Point cloud + image + text → CadQuery Python → STEP
+   • CAD-Recode + multimodal + RL finetuning
+   • New SOTA on all three benchmarks as of May 2025
+   • Runnable today: YES (test.py)
+   • GPU: ~8-16GB VRAM
+   • KEY ADVANTAGE: Image input modality (closest to 2D raster→CAD)
+
+3. StarVector-8B [2024]
+   GitHub: joanrod/star-vector
+   HF:     starvector/starvector-8b-im2svg
+   • Raster image → SVG code (lines, circles, paths)
+   • Best for technical diagrams/engineering drawings
+   • Runnable today: YES
+   • GPU: ~20GB VRAM for 8B model
+   • WEAKNESS: Outputs SVG not DXF/STEP; no engineering semantics
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ 2D RASTER DRAWING → CAD: Best Pipeline Today
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+No single model handles: PNG engineering drawing → DXF/STEP.
+Best practical pipeline:
+
+  Stage 1 — HAWP v2/v3 (line extraction)
+    Input:  Engineering drawing PNG
+    Output: [x1,y1,x2,y2] line segments with confidence
+    HF:     N/A (GDrive checkpoints)
+
+  Stage 2 — OpenCV Hough (circle/arc detection)
+    Input:  Same drawing
+    Output: Circles (cx,cy,r) + Arcs (cx,cy,r,a1,a2)
+
+  Stage 3 — Fusion + DXF assembly
+    Merge HAWP lines + Hough circles/arcs
+    Write to DXF via ezdxf
+    Optional: SVG overlay for inspection
+
+  Stage 4 (optional) — StarVector / OmniSVG for overall structure
+    Provides coarse SVG layout for context / QA
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ NOT RUNNABLE / ABANDONED
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ PHT-CAD     — No code, no weights (only ngrok demo)
+ AutoBrep    — No public weights yet (SIGGRAPH Asia 2025)
+ CAD-MLLM    — Dataset public, model weights not released
+ Drawing2CAD — SVG input required (not raster), no weights
+ CAD-GPT     — No canonical implementation
+ VFIG/HiVG  — Unclear/unverifiable implementations
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ PRODUCTION RECOMMENDATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+For Raster Engineering Drawing → Editable DXF (today):
+  → HAWP v2 + OpenCV Hough + ezdxf pipeline
+  → Produces: lines, circles, arcs in DXF
+  → Editability: Full (native DXF entities)
+  → No GPU required for inference
+
+For 3D Scan/Point Cloud → Editable STEP (today):
+  → CADRille (with image+PC modality)
+  → Produces: CadQuery Python → executable STEP
+  → Editability: Full (parametric CadQuery code)
+  → GPU: 16-24GB VRAM recommended
+
+For future (6-12 months):
+  → Watch CAD-MLLM weight release (dataset + eval code already public)
+  → PHT-CAD re-implementation on ParaCAD dataset (ModelScope)
+  → AutoBrep weight release (Autodesk AI Lab)

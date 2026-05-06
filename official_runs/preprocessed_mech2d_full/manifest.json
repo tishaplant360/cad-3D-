@@ -1,0 +1,74 @@
+[
+  {
+    "id": "flange_drawing",
+    "source_image": "/workspace/inputs/engineering_drawings/flange_drawing.png",
+    "clean_image": "/workspace/official_runs/preprocessed_mech2d_full/clean_1024/flange_drawing_clean.png",
+    "mesh_kind": "matched_synthetic_gt_mesh",
+    "mesh_stl": "/workspace/official_runs/proxy3d_mech2d/mesh_stl/flange_drawing.stl",
+    "cad_recode_npz": "/workspace/official_runs/proxy3d_mech2d/cad_recode_npz/flange_drawing.npz",
+    "point2cad_xyzc": "/workspace/official_runs/proxy3d_mech2d/point2cad_xyzc/flange_drawing.xyzc",
+    "zero_to_cad_views_dir": "/workspace/official_runs/proxy3d_mech2d/zero_to_cad_views/flange_drawing",
+    "cadrille_dataset_stl": "/workspace/official_runs/proxy3d_mech2d/cadrille_data/deepcad_test_mesh/flange_drawing.stl",
+    "cadreasoner_stl": "/workspace/official_runs/proxy3d_mech2d/cadreasoner_stl/flange_drawing.stl"
+  },
+  {
+    "id": "hex_nut_drawing",
+    "source_image": "/workspace/inputs/engineering_drawings/hex_nut_drawing.png",
+    "clean_image": "/workspace/official_runs/preprocessed_mech2d_full/clean_1024/hex_nut_drawing_clean.png",
+    "mesh_kind": "matched_synthetic_gt_mesh",
+    "mesh_stl": "/workspace/official_runs/proxy3d_mech2d/mesh_stl/hex_nut_drawing.stl",
+    "cad_recode_npz": "/workspace/official_runs/proxy3d_mech2d/cad_recode_npz/hex_nut_drawing.npz",
+    "point2cad_xyzc": "/workspace/official_runs/proxy3d_mech2d/point2cad_xyzc/hex_nut_drawing.xyzc",
+    "zero_to_cad_views_dir": "/workspace/official_runs/proxy3d_mech2d/zero_to_cad_views/hex_nut_drawing",
+    "cadrille_dataset_stl": "/workspace/official_runs/proxy3d_mech2d/cadrille_data/deepcad_test_mesh/hex_nut_drawing.stl",
+    "cadreasoner_stl": "/workspace/official_runs/proxy3d_mech2d/cadreasoner_stl/hex_nut_drawing.stl"
+  },
+  {
+    "id": "l_bracket_drawing",
+    "source_image": "/workspace/inputs/engineering_drawings/l_bracket_drawing.png",
+    "clean_image": "/workspace/official_runs/preprocessed_mech2d_full/clean_1024/l_bracket_drawing_clean.png",
+    "mesh_kind": "matched_synthetic_gt_mesh",
+    "mesh_stl": "/workspace/official_runs/proxy3d_mech2d/mesh_stl/l_bracket_drawing.stl",
+    "cad_recode_npz": "/workspace/official_runs/proxy3d_mech2d/cad_recode_npz/l_bracket_drawing.npz",
+    "point2cad_xyzc": "/workspace/official_runs/proxy3d_mech2d/point2cad_xyzc/l_bracket_drawing.xyzc",
+    "zero_to_cad_views_dir": "/workspace/official_runs/proxy3d_mech2d/zero_to_cad_views/l_bracket_drawing",
+    "cadrille_dataset_stl": "/workspace/official_runs/proxy3d_mech2d/cadrille_data/deepcad_test_mesh/l_bracket_drawing.stl",
+    "cadreasoner_stl": "/workspace/official_runs/proxy3d_mech2d/cadreasoner_stl/l_bracket_drawing.stl"
+  },
+  {
+    "id": "spur_gear_drawing",
+    "source_image": "/workspace/inputs/engineering_drawings/spur_gear_drawing.png",
+    "clean_image": "/workspace/official_runs/preprocessed_mech2d_full/clean_1024/spur_gear_drawing_clean.png",
+    "mesh_kind": "rough_generated_proxy_mesh_no_gt",
+    "mesh_stl": "/workspace/official_runs/proxy3d_mech2d/mesh_stl/spur_gear_drawing.stl",
+    "cad_recode_npz": "/workspace/official_runs/proxy3d_mech2d/cad_recode_npz/spur_gear_drawing.npz",
+    "point2cad_xyzc": "/workspace/official_runs/proxy3d_mech2d/point2cad_xyzc/spur_gear_drawing.xyzc",
+    "zero_to_cad_views_dir": "/workspace/official_runs/proxy3d_mech2d/zero_to_cad_views/spur_gear_drawing",
+    "cadrille_dataset_stl": "/workspace/official_runs/proxy3d_mech2d/cadrille_data/deepcad_test_mesh/spur_gear_drawing.stl",
+    "cadreasoner_stl": "/workspace/official_runs/proxy3d_mech2d/cadreasoner_stl/spur_gear_drawing.stl"
+  },
+  {
+    "id": "stepped_shaft_drawing",
+    "source_image": "/workspace/inputs/engineering_drawings/stepped_shaft_drawing.png",
+    "clean_image": "/workspace/official_runs/preprocessed_mech2d_full/clean_1024/stepped_shaft_drawing_clean.png",
+    "mesh_kind": "matched_synthetic_gt_mesh",
+    "mesh_stl": "/workspace/official_runs/proxy3d_mech2d/mesh_stl/stepped_shaft_drawing.stl",
+    "cad_recode_npz": "/workspace/official_runs/proxy3d_mech2d/cad_recode_npz/stepped_shaft_drawing.npz",
+    "point2cad_xyzc": "/workspace/official_runs/proxy3d_mech2d/point2cad_xyzc/stepped_shaft_drawing.xyzc",
+    "zero_to_cad_views_dir": "/workspace/official_runs/proxy3d_mech2d/zero_to_cad_views/stepped_shaft_drawing",
+    "cadrille_dataset_stl": "/workspace/official_runs/proxy3d_mech2d/cadrille_data/deepcad_test_mesh/stepped_shaft_drawing.stl",
+    "cadreasoner_stl": "/workspace/official_runs/proxy3d_mech2d/cadreasoner_stl/stepped_shaft_drawing.stl"
+  },
+  {
+    "id": "t_bracket_orthographic",
+    "source_image": "/workspace/inputs/engineering_drawings/t_bracket_orthographic.png",
+    "clean_image": "/workspace/official_runs/preprocessed_mech2d_full/clean_1024/t_bracket_orthographic_clean.png",
+    "mesh_kind": "matched_synthetic_gt_mesh",
+    "mesh_stl": "/workspace/official_runs/proxy3d_mech2d/mesh_stl/t_bracket_orthographic.stl",
+    "cad_recode_npz": "/workspace/official_runs/proxy3d_mech2d/cad_recode_npz/t_bracket_orthographic.npz",
+    "point2cad_xyzc": "/workspace/official_runs/proxy3d_mech2d/point2cad_xyzc/t_bracket_orthographic.xyzc",
+    "zero_to_cad_views_dir": "/workspace/official_runs/proxy3d_mech2d/zero_to_cad_views/t_bracket_orthographic",
+    "cadrille_dataset_stl": "/workspace/official_runs/proxy3d_mech2d/cadrille_data/deepcad_test_mesh/t_bracket_orthographic.stl",
+    "cadreasoner_stl": "/workspace/official_runs/proxy3d_mech2d/cadreasoner_stl/t_bracket_orthographic.stl"
+  }
+]

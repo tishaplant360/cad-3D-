@@ -1,0 +1,82 @@
+[
+  {
+    "sample": "000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766",
+    "prediction": "/workspace/official_runs/outputs/zero_to_cad_webgt_official/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766.py",
+    "syntax_ok": true,
+    "ok": true,
+    "candidates": [
+      {
+        "name": "result",
+        "stl": "/workspace/official_runs/validated/zero_to_cad_webgt_official/exports/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766_result.stl",
+        "step": "/workspace/official_runs/validated/zero_to_cad_webgt_official/exports/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766_result.step"
+      }
+    ],
+    "error": null,
+    "chamfer": 0.03525058128068311,
+    "panel": "/workspace/official_runs/validated/zero_to_cad_webgt_official/panels/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766.png"
+  },
+  {
+    "sample": "001_43f528fb-1cf9-0403-f87c-89ad92fcb66a",
+    "prediction": "/workspace/official_runs/outputs/zero_to_cad_webgt_official/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a.py",
+    "syntax_ok": true,
+    "ok": true,
+    "candidates": [
+      {
+        "name": "result",
+        "stl": "/workspace/official_runs/validated/zero_to_cad_webgt_official/exports/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a_result.stl",
+        "step": "/workspace/official_runs/validated/zero_to_cad_webgt_official/exports/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a_result.step"
+      }
+    ],
+    "error": null,
+    "chamfer": 0.04483478401292224,
+    "panel": "/workspace/official_runs/validated/zero_to_cad_webgt_official/panels/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a.png"
+  },
+  {
+    "sample": "002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4",
+    "prediction": "/workspace/official_runs/outputs/zero_to_cad_webgt_official/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4.py",
+    "syntax_ok": true,
+    "ok": true,
+    "candidates": [
+      {
+        "name": "result",
+        "stl": "/workspace/official_runs/validated/zero_to_cad_webgt_official/exports/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4_result.stl",
+        "step": "/workspace/official_runs/validated/zero_to_cad_webgt_official/exports/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4_result.step"
+      }
+    ],
+    "error": null,
+    "chamfer": 0.21956761450746132,
+    "panel": "/workspace/official_runs/validated/zero_to_cad_webgt_official/panels/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4.png"
+  },
+  {
+    "sample": "003_483390ae-e220-3ad5-bef2-e7b4dceab6ca",
+    "prediction": "/workspace/official_runs/outputs/zero_to_cad_webgt_official/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca.py",
+    "syntax_ok": true,
+    "ok": true,
+    "candidates": [
+      {
+        "name": "result",
+        "stl": "/workspace/official_runs/validated/zero_to_cad_webgt_official/exports/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca_result.stl",
+        "step": "/workspace/official_runs/validated/zero_to_cad_webgt_official/exports/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca_result.step"
+      }
+    ],
+    "error": null,
+    "chamfer": 0.03686417385250916,
+    "panel": "/workspace/official_runs/validated/zero_to_cad_webgt_official/panels/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca.png"
+  },
+  {
+    "sample": "004_03268468-a89c-ae45-89f1-65d64c461bc0",
+    "prediction": "/workspace/official_runs/outputs/zero_to_cad_webgt_official/004_03268468-a89c-ae45-89f1-65d64c461bc0.py",
+    "syntax_ok": true,
+    "ok": true,
+    "candidates": [
+      {
+        "name": "result",
+        "stl": "/workspace/official_runs/validated/zero_to_cad_webgt_official/exports/004_03268468-a89c-ae45-89f1-65d64c461bc0_result.stl",
+        "step": "/workspace/official_runs/validated/zero_to_cad_webgt_official/exports/004_03268468-a89c-ae45-89f1-65d64c461bc0_result.step"
+      }
+    ],
+    "error": null,
+    "chamfer": 0.027440163532939425,
+    "panel": "/workspace/official_runs/validated/zero_to_cad_webgt_official/panels/004_03268468-a89c-ae45-89f1-65d64c461bc0.png"
+  }
+]

@@ -1,0 +1,1 @@
+cd /workspace/repos/OmniSVG && /workspace/envs/omnisvg/bin/python inference.py --task image-to-svg --input /workspace/official_runs/prepared/omnisvg_cadcoder_webgt_images_named --output /workspace/official_runs/outputs/omnisvg_cadcoder_webgt_official_all5 --model-size 4B --num-candidates 2 --save-png --save-all-candidates

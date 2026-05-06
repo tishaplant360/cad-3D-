@@ -1,0 +1,84 @@
+[
+  {
+    "model": "Img2CAD",
+    "section": "raster_mechanical_images",
+    "panels": 6,
+    "folder": "/workspace/official_runs/results/visual_output_foreverymodel/raster_mechanical_images/Img2CAD",
+    "expected_input": "2D raster engineering drawing",
+    "output": "DXF/I2C, rendered as PNG panel",
+    "note": "Directly compatible with mechanical drawing raster images."
+  },
+  {
+    "model": "LCNN",
+    "section": "raster_mechanical_images",
+    "panels": 24,
+    "selected_panels": 4,
+    "folder": "/workspace/official_runs/results/visual_output_foreverymodel/raster_mechanical_images/LCNN",
+    "expected_input": "raster line drawing/image",
+    "output": "SVG wireframe variants",
+    "note": "Direct 2D raster-compatible; creates wireframe lines, not semantic CAD features."
+  },
+  {
+    "model": "OmniSVG",
+    "section": "raster_mechanical_images",
+    "panels": 5,
+    "folder": "/workspace/official_runs/results/visual_output_foreverymodel/raster_mechanical_images/OmniSVG_partial",
+    "expected_input": "raster image/graphic",
+    "output": "SVG candidates rendered to PNG",
+    "note": "Partial because process was stopped mid-run."
+  },
+  {
+    "model": "CAD-Coder",
+    "section": "expected_format_runs",
+    "panels": 5,
+    "folder": "/workspace/official_runs/results/visual_output_foreverymodel/expected_format_runs/CAD-Coder",
+    "expected_input": "single raster object render/photo",
+    "output": "CadQuery/Python -> STEP/STL",
+    "note": "CAD-Coder accepts raster images, but expected images are object renders/photos, not dimensioned 2D engineering sheets."
+  },
+  {
+    "model": "CAD-Recode",
+    "section": "expected_format_runs",
+    "panels": 5,
+    "folder": "/workspace/official_runs/results/visual_output_foreverymodel/expected_format_runs/CAD-Recode",
+    "expected_input": "3D point cloud",
+    "output": "CadQuery/Python -> STEP/STL",
+    "note": "Not direct raster-to-CAD. A raster image would first need a 3D reconstruction/view-to-point-cloud step."
+  },
+  {
+    "model": "Cadrille",
+    "section": "expected_format_runs",
+    "panels": 4,
+    "folder": "/workspace/official_runs/results/visual_output_foreverymodel/expected_format_runs/Cadrille",
+    "expected_input": "3D point cloud / shape representation",
+    "output": "CadQuery/Python -> STEP/STL",
+    "note": "Not direct raster-to-CAD. It is evaluated on its expected 3D-format input."
+  },
+  {
+    "model": "Zero-To-CAD",
+    "section": "expected_format_runs",
+    "panels": 5,
+    "folder": "/workspace/official_runs/results/visual_output_foreverymodel/expected_format_runs/Zero-To-CAD",
+    "expected_input": "multi-view rendered images of one 3D object",
+    "output": "CadQuery/Python -> STEP/STL",
+    "note": "Raster input is allowed only as multiple clean rendered object views, not a mechanical drawing sheet."
+  },
+  {
+    "model": "LCNN_on_CADCoder_images",
+    "section": "expected_format_runs",
+    "panels": 30,
+    "folder": "/workspace/official_runs/results/visual_output_foreverymodel/expected_format_runs/LCNN_on_CADCoder_images",
+    "expected_input": "raster image",
+    "output": "SVG wireframes",
+    "note": "Older run on CADCoder raster images; useful but less representative than mech2d drawings."
+  },
+  {
+    "model": "OmniSVG_on_CADCoder_images",
+    "section": "expected_format_runs",
+    "panels": 9,
+    "folder": "/workspace/official_runs/results/visual_output_foreverymodel/expected_format_runs/OmniSVG_on_CADCoder_images",
+    "expected_input": "raster image",
+    "output": "SVG rendered candidates",
+    "note": "Older run on CADCoder raster images; useful but less representative than mech2d drawings."
+  }
+]

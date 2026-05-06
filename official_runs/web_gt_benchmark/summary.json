@@ -1,0 +1,117 @@
+{
+  "zero_to_cad": [
+    {
+      "idx": 0,
+      "uuid": "13d78484-9f4a-4fb7-c2c5-06c51f9c2766",
+      "cadquery_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766/gt_cadquery.py",
+      "stl_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766/gt.stl",
+      "step_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766/gt.step",
+      "image_0": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766/view_0.png",
+      "image_1": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766/view_1.png",
+      "image_2": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766/view_2.png",
+      "image_3": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766/view_3.png",
+      "image_4": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766/view_4.png",
+      "image_5": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766/view_5.png",
+      "image_6": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766/view_6.png",
+      "image_7": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/000_13d78484-9f4a-4fb7-c2c5-06c51f9c2766/view_7.png"
+    },
+    {
+      "idx": 1,
+      "uuid": "43f528fb-1cf9-0403-f87c-89ad92fcb66a",
+      "cadquery_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a/gt_cadquery.py",
+      "stl_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a/gt.stl",
+      "step_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a/gt.step",
+      "image_0": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a/view_0.png",
+      "image_1": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a/view_1.png",
+      "image_2": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a/view_2.png",
+      "image_3": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a/view_3.png",
+      "image_4": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a/view_4.png",
+      "image_5": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a/view_5.png",
+      "image_6": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a/view_6.png",
+      "image_7": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/001_43f528fb-1cf9-0403-f87c-89ad92fcb66a/view_7.png"
+    },
+    {
+      "idx": 2,
+      "uuid": "dd5bc5ca-7bed-355f-5a06-a76ea6899ea4",
+      "cadquery_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4/gt_cadquery.py",
+      "stl_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4/gt.stl",
+      "step_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4/gt.step",
+      "image_0": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4/view_0.png",
+      "image_1": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4/view_1.png",
+      "image_2": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4/view_2.png",
+      "image_3": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4/view_3.png",
+      "image_4": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4/view_4.png",
+      "image_5": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4/view_5.png",
+      "image_6": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4/view_6.png",
+      "image_7": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/002_dd5bc5ca-7bed-355f-5a06-a76ea6899ea4/view_7.png"
+    },
+    {
+      "idx": 3,
+      "uuid": "483390ae-e220-3ad5-bef2-e7b4dceab6ca",
+      "cadquery_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca/gt_cadquery.py",
+      "stl_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca/gt.stl",
+      "step_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca/gt.step",
+      "image_0": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca/view_0.png",
+      "image_1": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca/view_1.png",
+      "image_2": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca/view_2.png",
+      "image_3": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca/view_3.png",
+      "image_4": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca/view_4.png",
+      "image_5": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca/view_5.png",
+      "image_6": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca/view_6.png",
+      "image_7": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/003_483390ae-e220-3ad5-bef2-e7b4dceab6ca/view_7.png"
+    },
+    {
+      "idx": 4,
+      "uuid": "03268468-a89c-ae45-89f1-65d64c461bc0",
+      "cadquery_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/004_03268468-a89c-ae45-89f1-65d64c461bc0/gt_cadquery.py",
+      "stl_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/004_03268468-a89c-ae45-89f1-65d64c461bc0/gt.stl",
+      "step_file": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/004_03268468-a89c-ae45-89f1-65d64c461bc0/gt.step",
+      "image_0": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/004_03268468-a89c-ae45-89f1-65d64c461bc0/view_0.png",
+      "image_1": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/004_03268468-a89c-ae45-89f1-65d64c461bc0/view_1.png",
+      "image_2": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/004_03268468-a89c-ae45-89f1-65d64c461bc0/view_2.png",
+      "image_3": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/004_03268468-a89c-ae45-89f1-65d64c461bc0/view_3.png",
+      "image_4": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/004_03268468-a89c-ae45-89f1-65d64c461bc0/view_4.png",
+      "image_5": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/004_03268468-a89c-ae45-89f1-65d64c461bc0/view_5.png",
+      "image_6": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/004_03268468-a89c-ae45-89f1-65d64c461bc0/view_6.png",
+      "image_7": "/workspace/official_runs/web_gt_benchmark/zero_to_cad_100k/004_03268468-a89c-ae45-89f1-65d64c461bc0/view_7.png"
+    }
+  ],
+  "cadcoder": [
+    {
+      "idx": 0,
+      "deepcad_id": "0000/00009254",
+      "image": "/workspace/official_runs/web_gt_benchmark/cadcoder_gencad_code/000_0000_00009254/input.png",
+      "cadquery_file": "/workspace/official_runs/web_gt_benchmark/cadcoder_gencad_code/000_0000_00009254/gt_cadquery.py",
+      "prompt": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words."
+    },
+    {
+      "idx": 1,
+      "deepcad_id": "0000/00006588",
+      "image": "/workspace/official_runs/web_gt_benchmark/cadcoder_gencad_code/001_0000_00006588/input.png",
+      "cadquery_file": "/workspace/official_runs/web_gt_benchmark/cadcoder_gencad_code/001_0000_00006588/gt_cadquery.py",
+      "prompt": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words."
+    },
+    {
+      "idx": 2,
+      "deepcad_id": "0000/00006004",
+      "image": "/workspace/official_runs/web_gt_benchmark/cadcoder_gencad_code/002_0000_00006004/input.png",
+      "cadquery_file": "/workspace/official_runs/web_gt_benchmark/cadcoder_gencad_code/002_0000_00006004/gt_cadquery.py",
+      "prompt": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words."
+    },
+    {
+      "idx": 3,
+      "deepcad_id": "0000/00005082",
+      "image": "/workspace/official_runs/web_gt_benchmark/cadcoder_gencad_code/003_0000_00005082/input.png",
+      "cadquery_file": "/workspace/official_runs/web_gt_benchmark/cadcoder_gencad_code/003_0000_00005082/gt_cadquery.py",
+      "prompt": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words."
+    },
+    {
+      "idx": 4,
+      "deepcad_id": "0000/00005083",
+      "image": "/workspace/official_runs/web_gt_benchmark/cadcoder_gencad_code/004_0000_00005083/input.png",
+      "cadquery_file": "/workspace/official_runs/web_gt_benchmark/cadcoder_gencad_code/004_0000_00005083/gt_cadquery.py",
+      "prompt": "Generate the CADQuery code needed to create the CAD for the provided image. Just the code, no other words."
+    }
+  ],
+  "errors": []
+}

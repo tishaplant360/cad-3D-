@@ -1,0 +1,739 @@
+[
+  {
+    "model": "cadrille",
+    "name": "000_cylinder_shaft_pc",
+    "source_code": "/workspace/outputs/task2/cadrille/000_cylinder_shaft_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/000_cylinder_shaft_pc_cleaned.py",
+    "shape": "000_cylinder_shaft",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/000_cylinder_shaft_pc_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/000_cylinder_shaft_pc_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/000_cylinder_shaft_pc_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/000_cylinder_shaft_pc_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/000_cylinder_shaft_pc_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/000_cylinder_shaft_pc_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/000_cylinder_shaft_pc_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/000_cylinder_shaft_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "000_cylinder_shaft_text",
+    "source_code": "/workspace/outputs/task2/cadrille/000_cylinder_shaft_text.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/000_cylinder_shaft_text_cleaned.py",
+    "shape": "000_cylinder_shaft",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/000_cylinder_shaft_text_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/000_cylinder_shaft_text_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/000_cylinder_shaft_text_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/000_cylinder_shaft_text_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/000_cylinder_shaft_text_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/000_cylinder_shaft_text_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/000_cylinder_shaft_text_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/000_cylinder_shaft_text_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "001_stepped_shaft_pc",
+    "source_code": "/workspace/outputs/task2/cadrille/001_stepped_shaft_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/001_stepped_shaft_pc_cleaned.py",
+    "shape": "001_stepped_shaft",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/001_stepped_shaft_pc_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/001_stepped_shaft_pc_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/001_stepped_shaft_pc_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/001_stepped_shaft_pc_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/001_stepped_shaft_pc_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/001_stepped_shaft_pc_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/001_stepped_shaft_pc_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/001_stepped_shaft_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "001_stepped_shaft_text",
+    "source_code": "/workspace/outputs/task2/cadrille/001_stepped_shaft_text.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/001_stepped_shaft_text_cleaned.py",
+    "shape": "001_stepped_shaft",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/001_stepped_shaft_text_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/001_stepped_shaft_text_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/001_stepped_shaft_text_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/001_stepped_shaft_text_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/001_stepped_shaft_text_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/001_stepped_shaft_text_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/001_stepped_shaft_text_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/001_stepped_shaft_text_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "002_rectangular_block_pc",
+    "source_code": "/workspace/outputs/task2/cadrille/002_rectangular_block_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/002_rectangular_block_pc_cleaned.py",
+    "shape": "002_rectangular_block",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/002_rectangular_block_pc_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/002_rectangular_block_pc_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/002_rectangular_block_pc_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/002_rectangular_block_pc_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/002_rectangular_block_pc_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/002_rectangular_block_pc_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/002_rectangular_block_pc_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/002_rectangular_block_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "002_rectangular_block_text",
+    "source_code": "/workspace/outputs/task2/cadrille/002_rectangular_block_text.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/002_rectangular_block_text_cleaned.py",
+    "shape": "002_rectangular_block",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/002_rectangular_block_text_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/002_rectangular_block_text_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/002_rectangular_block_text_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/002_rectangular_block_text_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/002_rectangular_block_text_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/002_rectangular_block_text_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/002_rectangular_block_text_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/002_rectangular_block_text_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "003_sphere_ball_pc",
+    "source_code": "/workspace/outputs/task2/cadrille/003_sphere_ball_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/003_sphere_ball_pc_cleaned.py",
+    "shape": "003_sphere_ball",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/003_sphere_ball_pc_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/003_sphere_ball_pc_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/003_sphere_ball_pc_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/003_sphere_ball_pc_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/003_sphere_ball_pc_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/003_sphere_ball_pc_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/003_sphere_ball_pc_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/003_sphere_ball_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "003_sphere_ball_text",
+    "source_code": "/workspace/outputs/task2/cadrille/003_sphere_ball_text.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/003_sphere_ball_text_cleaned.py",
+    "shape": "003_sphere_ball",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/003_sphere_ball_text_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/003_sphere_ball_text_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/003_sphere_ball_text_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/003_sphere_ball_text_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/003_sphere_ball_text_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/003_sphere_ball_text_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/003_sphere_ball_text_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/003_sphere_ball_text_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "004_cone_nozzle_pc",
+    "source_code": "/workspace/outputs/task2/cadrille/004_cone_nozzle_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/004_cone_nozzle_pc_cleaned.py",
+    "shape": "004_cone_nozzle",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": false, \"candidates\": [], \"error\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cq_construct_runner.py\\\", line 10, in <module>\\n    exec(compile(code, str(code_path), 'exec'), ns)\\n  File \\\"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/004_cone_nozzle_pc_cleaned.py\\\", line 4, in <module>\\n    r=w0.sketch().segment((-99,33),(-97,33)).segment((-97,36)).arc((-98,34),(-99,33)).assemble().finalize().extrude(188).union(w1.sketch().segment((-100,-21),(-97,-21)).segment((-97,-16)).arc((-98,-18),(-100,-21)).assemble().reset().face(w1.sketch().segment((-97,-29),(-97,-21)).arc((-98,-25),(-97,-29)).assemble()).reset().face(w1.sketch().arc((-97,-29),(-98,-25),(-97,-21)).segment((-97,-29)).close().assemble()).reset().face(w1.sketch().arc((-97,33),(-98,31),(-97,29)).segment((-97,21)).segment((-94,21)).segment((-94,33)).close().assemble()).finalize().extrude(199))\\n                                                                                                                                                                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\\\", line 960, in close\\n    self.segment(self._endPoint(), self._startPoint(), tag)\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\\\", line 375, in __call__\\n    return func(*args, **kwargs)\\n           ^^^^^^^^^^^^^^^^^^^^^\\nOCP.OCP.StdFail.StdFail_NotDone: BRep_API: command not done\\n\"}\n",
+    "runner_stderr": "",
+    "ok": false,
+    "candidates": [],
+    "error": "Traceback (most recent call last):\n  File \"/tmp/cq_construct_runner.py\", line 10, in <module>\n    exec(compile(code, str(code_path), 'exec'), ns)\n  File \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/004_cone_nozzle_pc_cleaned.py\", line 4, in <module>\n    r=w0.sketch().segment((-99,33),(-97,33)).segment((-97,36)).arc((-98,34),(-99,33)).assemble().finalize().extrude(188).union(w1.sketch().segment((-100,-21),(-97,-21)).segment((-97,-16)).arc((-98,-18),(-100,-21)).assemble().reset().face(w1.sketch().segment((-97,-29),(-97,-21)).arc((-98,-25),(-97,-29)).assemble()).reset().face(w1.sketch().arc((-97,-29),(-98,-25),(-97,-21)).segment((-97,-29)).close().assemble()).reset().face(w1.sketch().arc((-97,33),(-98,31),(-97,29)).segment((-97,21)).segment((-94,21)).segment((-94,33)).close().assemble()).finalize().extrude(199))\n                                                                                                                                                                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 960, in close\n    self.segment(self._endPoint(), self._startPoint(), tag)\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 375, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\nOCP.OCP.StdFail.StdFail_NotDone: BRep_API: command not done\n",
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/004_cone_nozzle_pc_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/004_cone_nozzle_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "004_cone_nozzle_text",
+    "source_code": "/workspace/outputs/task2/cadrille/004_cone_nozzle_text.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/004_cone_nozzle_text_cleaned.py",
+    "shape": "004_cone_nozzle",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/004_cone_nozzle_text_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/004_cone_nozzle_text_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/004_cone_nozzle_text_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/004_cone_nozzle_text_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/004_cone_nozzle_text_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/004_cone_nozzle_text_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/004_cone_nozzle_text_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/004_cone_nozzle_text_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "005_flange_pc",
+    "source_code": "/workspace/outputs/task2/cadrille/005_flange_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/005_flange_pc_cleaned.py",
+    "shape": "005_flange",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/005_flange_pc_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/005_flange_pc_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/005_flange_pc_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/005_flange_pc_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/005_flange_pc_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/005_flange_pc_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/005_flange_pc_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/005_flange_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "006_l_bracket_pc",
+    "source_code": "/workspace/outputs/task2/cadrille/006_l_bracket_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/006_l_bracket_pc_cleaned.py",
+    "shape": "006_l_bracket",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/006_l_bracket_pc_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/006_l_bracket_pc_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/006_l_bracket_pc_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/006_l_bracket_pc_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/006_l_bracket_pc_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/006_l_bracket_pc_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/006_l_bracket_pc_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/006_l_bracket_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "007_bracket_with_hole_pc",
+    "source_code": "/workspace/outputs/task2/cadrille/007_bracket_with_hole_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/007_bracket_with_hole_pc_cleaned.py",
+    "shape": "007_bracket_with_hole",
+    "syntax_ok": true,
+    "runner_stdout": "se, \"candidates\": [], \"error\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cq_construct_runner.py\\\", line 10, in <module>\\n    exec(compile(code, str(code_path), 'exec'), ns)\\n  File \\\"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/007_bracket_with_hole_pc_cleaned.py\\\", line 4, in <module>\\n    r=w0.sketch().segment((-99,-100),(-99,-99)).segment((-97,-99)).segment((-97,-100)).segment((-96,-100)).segment((-96,-98)).segment((-94,-98)).segment((-94,-100)).segment((-93,-100)).segment((-93,-98)).segment((-99,-98)).close().assemble().finalize().extrude(-109).union(w0.sketch().segment((91,-99),(91,-98)).segment((92,-98)).arc((99,-94),(95,-87)).arc((94,-90),(91,-92)).close().assemble().finalize().extrude(61)).union(w1.sketch().segment((-99,-100),(-99,-99)).segment((-37,-99)).segment((-37,-100)).segment((-37,-100)).segment((-37,-98)).segment((-35,-98)).segment((-35,-100)).segment((-37,-100)).segment((-37,-82)).segment((-99,-82)).segment((-99,-100)).assemble().finalize().extrude(167))\\n                                                                                                                                                                                                                                                                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\\\", line 375, in __call__\\n    return func(*args, **kwargs)\\n           ^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\\\", line 835, in segment\\n    val = Edge.makeLine(p1, Vector(p2))\\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nOCP.OCP.StdFail.StdFail_NotDone: BRep_API: command not done\\n\"}\n",
+    "runner_stderr": "",
+    "ok": false,
+    "candidates": [],
+    "error": "Traceback (most recent call last):\n  File \"/tmp/cq_construct_runner.py\", line 10, in <module>\n    exec(compile(code, str(code_path), 'exec'), ns)\n  File \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/007_bracket_with_hole_pc_cleaned.py\", line 4, in <module>\n    r=w0.sketch().segment((-99,-100),(-99,-99)).segment((-97,-99)).segment((-97,-100)).segment((-96,-100)).segment((-96,-98)).segment((-94,-98)).segment((-94,-100)).segment((-93,-100)).segment((-93,-98)).segment((-99,-98)).close().assemble().finalize().extrude(-109).union(w0.sketch().segment((91,-99),(91,-98)).segment((92,-98)).arc((99,-94),(95,-87)).arc((94,-90),(91,-92)).close().assemble().finalize().extrude(61)).union(w1.sketch().segment((-99,-100),(-99,-99)).segment((-37,-99)).segment((-37,-100)).segment((-37,-100)).segment((-37,-98)).segment((-35,-98)).segment((-35,-100)).segment((-37,-100)).segment((-37,-82)).segment((-99,-82)).segment((-99,-100)).assemble().finalize().extrude(167))\n                                                                                                                                                                                                                                                                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 375, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 835, in segment\n    val = Edge.makeLine(p1, Vector(p2))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nOCP.OCP.StdFail.StdFail_NotDone: BRep_API: command not done\n",
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/007_bracket_with_hole_pc_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/007_bracket_with_hole_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "008_t_bracket_pc",
+    "source_code": "/workspace/outputs/task2/cadrille/008_t_bracket_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/008_t_bracket_pc_cleaned.py",
+    "shape": "008_t_bracket",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": false, \"candidates\": [], \"error\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cq_construct_runner.py\\\", line 10, in <module>\\n    exec(compile(code, str(code_path), 'exec'), ns)\\n  File \\\"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/008_t_bracket_pc_cleaned.py\\\", line 4, in <module>\\n    r=w0.sketch().segment((-99,-100),(-99,-99)).segment((-96,-99)).segment((-96,-100)).segment((-93,-100)).segment((-93,-96)).segment((-99,-96)).close().assemble().finalize().extrude(-189).union(w1.sketch().segment((-93,-100),(-93,-99)).segment((-39,-99)).arc((-67,-81),(-93,-61)).segment((-93,-41)).arc((-94,-50),(-93,-60)).segment((-93,-100)).close().assemble().finalize().extrude(-182))\\n                                                                                                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\\\", line 960, in close\\n    self.segment(self._endPoint(), self._startPoint(), tag)\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\\\", line 375, in __call__\\n    return func(*args, **kwargs)\\n           ^^^^^^^^^^^^^^^^^^^^^\\nOCP.OCP.StdFail.StdFail_NotDone: BRep_API: command not done\\n\"}\n",
+    "runner_stderr": "",
+    "ok": false,
+    "candidates": [],
+    "error": "Traceback (most recent call last):\n  File \"/tmp/cq_construct_runner.py\", line 10, in <module>\n    exec(compile(code, str(code_path), 'exec'), ns)\n  File \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/008_t_bracket_pc_cleaned.py\", line 4, in <module>\n    r=w0.sketch().segment((-99,-100),(-99,-99)).segment((-96,-99)).segment((-96,-100)).segment((-93,-100)).segment((-93,-96)).segment((-99,-96)).close().assemble().finalize().extrude(-189).union(w1.sketch().segment((-93,-100),(-93,-99)).segment((-39,-99)).arc((-67,-81),(-93,-61)).segment((-93,-41)).arc((-94,-50),(-93,-60)).segment((-93,-100)).close().assemble().finalize().extrude(-182))\n                                                                                                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 960, in close\n    self.segment(self._endPoint(), self._startPoint(), tag)\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 375, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\nOCP.OCP.StdFail.StdFail_NotDone: BRep_API: command not done\n",
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/008_t_bracket_pc_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/008_t_bracket_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "009_torus_ring_pc",
+    "source_code": "/workspace/outputs/task2/cadrille/009_torus_ring_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/009_torus_ring_pc_cleaned.py",
+    "shape": "009_torus_ring",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/009_torus_ring_pc_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/009_torus_ring_pc_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/009_torus_ring_pc_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/009_torus_ring_pc_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/009_torus_ring_pc_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/009_torus_ring_pc_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/009_torus_ring_pc_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/009_torus_ring_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "010_hex_nut_pc",
+    "source_code": "/workspace/outputs/task2/cadrille/010_hex_nut_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/010_hex_nut_pc_cleaned.py",
+    "shape": "010_hex_nut",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": false, \"candidates\": [], \"error\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cq_construct_runner.py\\\", line 10, in <module>\\n    exec(compile(code, str(code_path), 'exec'), ns)\\n  File \\\"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/010_hex_nut_pc_cleaned.py\\\", line 4, in <module>\\n    r=w0.sketch().segment((-99,-100),(-93,-100)).segment((-93,-96)).segment((-97,-96)).segment((-97,-93)).segment((-93,-93)).segment((-93,-89)).segment((-99,-89)).close().assemble().finalize().extrude(-109).union(w0.sketch().segment((-99,-89),(-93,-89)).segment((-93,-85)).arc((-96,-87),(-99,-89)).assemble().finalize().extrude(-10)).union(w0.workplane(offset=81/2).moveTo(0,87).box(186,4,81)).union(w1.sketch().segment((-93,-100),(-93,-96)).segment((-40,-96)).arc((-67,-75),(-93,-52)).segment((-93,-48)).arc((-95,-54),(-93,-60)).segment((-93,-100)).close().assemble().finalize().extrude(157))\\n                                                                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\\\", line 375, in __call__\\n    return func(*args, **kwargs)\\n           ^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\\\", line 881, in arc\\n    val = Edge.makeThreePointArc(Vector(p1), Vector(p2), Vector(p3))\\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nOCP.OCP.StdFail.StdFail_NotDone: GC_MakeArcOfCircle::Value() - no result\\n\"}\n",
+    "runner_stderr": "",
+    "ok": false,
+    "candidates": [],
+    "error": "Traceback (most recent call last):\n  File \"/tmp/cq_construct_runner.py\", line 10, in <module>\n    exec(compile(code, str(code_path), 'exec'), ns)\n  File \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/010_hex_nut_pc_cleaned.py\", line 4, in <module>\n    r=w0.sketch().segment((-99,-100),(-93,-100)).segment((-93,-96)).segment((-97,-96)).segment((-97,-93)).segment((-93,-93)).segment((-93,-89)).segment((-99,-89)).close().assemble().finalize().extrude(-109).union(w0.sketch().segment((-99,-89),(-93,-89)).segment((-93,-85)).arc((-96,-87),(-99,-89)).assemble().finalize().extrude(-10)).union(w0.workplane(offset=81/2).moveTo(0,87).box(186,4,81)).union(w1.sketch().segment((-93,-100),(-93,-96)).segment((-40,-96)).arc((-67,-75),(-93,-52)).segment((-93,-48)).arc((-95,-54),(-93,-60)).segment((-93,-100)).close().assemble().finalize().extrude(157))\n                                                                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 375, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 881, in arc\n    val = Edge.makeThreePointArc(Vector(p1), Vector(p2), Vector(p3))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nOCP.OCP.StdFail.StdFail_NotDone: GC_MakeArcOfCircle::Value() - no result\n",
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/010_hex_nut_pc_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/010_hex_nut_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "flange_drawing_img",
+    "source_code": "/workspace/outputs/task2/cadrille/flange_drawing_img.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/flange_drawing_img_cleaned.py",
+    "shape": "005_flange",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": false, \"candidates\": [], \"error\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cq_construct_runner.py\\\", line 10, in <module>\\n    exec(compile(code, str(code_path), 'exec'), ns)\\n  File \\\"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/flange_drawing_img_cleaned.py\\\", line 4, in <module>\\n    r=w0.sketch().segment((-49,-1),(-47,-1)).arc((-48,0),(-49,1)).close().assemble().reset().face(w0.sketch().segment((-46,-1),(-44,-1)).segment((-44,1)).close().assemble()).finalize().extrude(200).union(w1.sketch().segment((-59,-59),(-42,-59)).arc((-36,-62),(-29,-64)).segment((-29,-70)).segment((-16,-70)).arc((0,-72),(16,-70)).segment((29,-70)).segment((29,-64)).arc((36,-62),(42,-59)).segment((59,-59)).segment((59,-43)).arc((68,0),(59,43)).segment((59,59)).segment((42,59)).arc((36,62),(29,64)).segment((29,70)).segment((16,70)).arc((0,72),(-16,70)).segment((-29,70)).segment((-29,64)).arc((-36,62),(-42,59)).segment((-59,59)).segment((-59,43)).arc((-68,0),(-59,-43)).close().assemble().circle(72,mode='s').finalize().extrude(179))\\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\\\", line 375, in __call__\\n    return func(*args, **kwargs)\\n           ^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\\\", line 881, in arc\\n    val = Edge.makeThreePointArc(Vector(p1), Vector(p2), Vector(p3))\\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nOCP.OCP.StdFail.StdFail_NotDone: GC_MakeArcOfCircle::Value() - no result\\n\"}\n",
+    "runner_stderr": "",
+    "ok": false,
+    "candidates": [],
+    "error": "Traceback (most recent call last):\n  File \"/tmp/cq_construct_runner.py\", line 10, in <module>\n    exec(compile(code, str(code_path), 'exec'), ns)\n  File \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/flange_drawing_img_cleaned.py\", line 4, in <module>\n    r=w0.sketch().segment((-49,-1),(-47,-1)).arc((-48,0),(-49,1)).close().assemble().reset().face(w0.sketch().segment((-46,-1),(-44,-1)).segment((-44,1)).close().assemble()).finalize().extrude(200).union(w1.sketch().segment((-59,-59),(-42,-59)).arc((-36,-62),(-29,-64)).segment((-29,-70)).segment((-16,-70)).arc((0,-72),(16,-70)).segment((29,-70)).segment((29,-64)).arc((36,-62),(42,-59)).segment((59,-59)).segment((59,-43)).arc((68,0),(59,43)).segment((59,59)).segment((42,59)).arc((36,62),(29,64)).segment((29,70)).segment((16,70)).arc((0,72),(-16,70)).segment((-29,70)).segment((-29,64)).arc((-36,62),(-42,59)).segment((-59,59)).segment((-59,43)).arc((-68,0),(-59,-43)).close().assemble().circle(72,mode='s').finalize().extrude(179))\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 375, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 881, in arc\n    val = Edge.makeThreePointArc(Vector(p1), Vector(p2), Vector(p3))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nOCP.OCP.StdFail.StdFail_NotDone: GC_MakeArcOfCircle::Value() - no result\n",
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/flange_drawing_img_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/flange_drawing_img_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "hex_nut_drawing_img",
+    "source_code": "/workspace/outputs/task2/cadrille/hex_nut_drawing_img.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/hex_nut_drawing_img_cleaned.py",
+    "shape": "010_hex_nut",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/hex_nut_drawing_img_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/hex_nut_drawing_img_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/hex_nut_drawing_img_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/hex_nut_drawing_img_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/hex_nut_drawing_img_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/hex_nut_drawing_img_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/hex_nut_drawing_img_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/hex_nut_drawing_img_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "l_bracket_drawing_img",
+    "source_code": "/workspace/outputs/task2/cadrille/l_bracket_drawing_img.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/l_bracket_drawing_img_cleaned.py",
+    "shape": "006_l_bracket",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/l_bracket_drawing_img_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/l_bracket_drawing_img_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/l_bracket_drawing_img_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/l_bracket_drawing_img_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/l_bracket_drawing_img_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/l_bracket_drawing_img_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/l_bracket_drawing_img_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/l_bracket_drawing_img_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "spur_gear_drawing_img",
+    "source_code": "/workspace/outputs/task2/cadrille/spur_gear_drawing_img.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/spur_gear_drawing_img_cleaned.py",
+    "shape": null,
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/spur_gear_drawing_img_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/spur_gear_drawing_img_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/spur_gear_drawing_img_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/spur_gear_drawing_img_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/spur_gear_drawing_img_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/spur_gear_drawing_img_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/spur_gear_drawing_img_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/spur_gear_drawing_img_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "stepped_shaft_drawing_img",
+    "source_code": "/workspace/outputs/task2/cadrille/stepped_shaft_drawing_img.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/stepped_shaft_drawing_img_cleaned.py",
+    "shape": "001_stepped_shaft",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": true, \"candidates\": [{\"name\": \"r\", \"step\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/stepped_shaft_drawing_img_r.step\", \"stl\": \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/stepped_shaft_drawing_img_r.stl\", \"kind\": \"Workplane\"}], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": true,
+    "candidates": [
+      {
+        "name": "r",
+        "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/stepped_shaft_drawing_img_r.step",
+        "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/stepped_shaft_drawing_img_r.stl",
+        "kind": "Workplane"
+      }
+    ],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/stepped_shaft_drawing_img_constructed_render.png",
+    "chosen_candidate": {
+      "name": "r",
+      "step": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/stepped_shaft_drawing_img_r.step",
+      "stl": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/stepped_shaft_drawing_img_r.stl",
+      "kind": "Workplane"
+    },
+    "render_ok": true,
+    "render_error": null,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/stepped_shaft_drawing_img_input_gt_constructed.png"
+  },
+  {
+    "model": "cadrille",
+    "name": "t_bracket_orthographic_img",
+    "source_code": "/workspace/outputs/task2/cadrille/t_bracket_orthographic_img.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/t_bracket_orthographic_img_cleaned.py",
+    "shape": "008_t_bracket",
+    "syntax_ok": true,
+    "runner_stdout": "egment((-63,-73)).segment((-63,-79)).segment((-49,-79)).arc((-56,-68),(-63,-58)).segment((-63,-69)).arc((-35,-51),(-18,-21)).arc((-10,-29),(-4,-39)).arc((-2,-41),(0,-43)).segment((0,-8)).arc((-35,14),(-49,51)).arc((-60,43),(-69,34)).segment((-69,30)).arc((-60,13),(-54,-8)).segment((-49,-8)).arc((-35,-20),(-18,-28)).arc((-35,-57),(-63,-66)).segment((-63,-69)).arc((-60,-70),(-63,-71)).segment((-63,-73)).segment((-66,-73)).segment((-66,-79)).arc((-68,-78),(-70,-78)).segment((-70,-73)).arc((-73,-70),(-74,-69)).close().assemble().finalize().extrude(-21))\\n                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\\\", line 375, in __call__\\n    return func(*args, **kwargs)\\n           ^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\\\", line 881, in arc\\n    val = Edge.makeThreePointArc(Vector(p1), Vector(p2), Vector(p3))\\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nOCP.OCP.StdFail.StdFail_NotDone: GC_MakeArcOfCircle::Value() - no result\\n\"}\n",
+    "runner_stderr": "",
+    "ok": false,
+    "candidates": [],
+    "error": "Traceback (most recent call last):\n  File \"/tmp/cq_construct_runner.py\", line 10, in <module>\n    exec(compile(code, str(code_path), 'exec'), ns)\n  File \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/cadrille/t_bracket_orthographic_img_cleaned.py\", line 4, in <module>\n    r=w0.sketch().segment((-1,-1),(0,-1)).segment((0,-2)).close().assemble().finalize().extrude(200).union(w1.sketch().arc((-74,-89),(-56,-81),(-41,-69)).segment((-36,-69)).segment((-36,-63)).arc((-25,-51),(-18,-36)).arc((-36,-58),(-63,-67)).segment((-63,-82)).segment((-66,-82)).segment((-66,-67)).arc((-68,-67),(-70,-66)).segment((-70,-62)).arc((-68,-61),(-66,-61)).segment((-66,-58)).segment((-63,-58)).segment((-63,-61)).arc((-56,-61),(-49,-63)).segment((-49,-58)).segment((-46,-58)).arc((-35,-46),(-21,-38)).arc((-19,-36),(-18,-34)).arc((-29,-22),(-36,-8)).segment((-41,-8)).arc((-56,4),(-74,11)).segment((-74,-8)).segment((-63,-8)).segment((-63,-58)).segment((-66,-58)).segment((-66,-61)).arc((-68,-61),(-70,-62)).segment((-70,-67)).arc((-68,-68),(-66,-68)).segment((-66,-73)).segment((-63,-73)).segment((-63,-79)).segment((-49,-79)).arc((-56,-68),(-63,-58)).segment((-63,-69)).arc((-35,-51),(-18,-21)).arc((-10,-29),(-4,-39)).arc((-2,-41),(0,-43)).segment((0,-8)).arc((-35,14),(-49,51)).arc((-60,43),(-69,34)).segment((-69,30)).arc((-60,13),(-54,-8)).segment((-49,-8)).arc((-35,-20),(-18,-28)).arc((-35,-57),(-63,-66)).segment((-63,-69)).arc((-60,-70),(-63,-71)).segment((-63,-73)).segment((-66,-73)).segment((-66,-79)).arc((-68,-78),(-70,-78)).segment((-70,-73)).arc((-73,-70),(-74,-69)).close().assemble().finalize().extrude(-21))\n                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 375, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/cadquery/sketch.py\", line 881, in arc\n    val = Edge.makeThreePointArc(Vector(p1), Vector(p2), Vector(p3))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nOCP.OCP.StdFail.StdFail_NotDone: GC_MakeArcOfCircle::Value() - no result\n",
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/t_bracket_orthographic_img_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/cadrille/t_bracket_orthographic_img_input_gt_constructed.png"
+  },
+  {
+    "model": "zerotocad",
+    "name": "000_cylinder_shaft_from_pc",
+    "source_code": "/workspace/outputs/task2/zerotocad/000_cylinder_shaft_from_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/000_cylinder_shaft_from_pc_cleaned.py",
+    "shape": "000_cylinder_shaft",
+    "syntax_ok": false,
+    "syntax_error": "SyntaxError(\"'(' was never closed\", ('<unknown>', 63, 35, 'p0 = p0.lineTo(0.0, 0.0).setOrigin(0.0, 0\\n', 63, 0))",
+    "ok": false,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/000_cylinder_shaft_from_pc_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/000_cylinder_shaft_from_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "zerotocad",
+    "name": "001_stepped_shaft_from_pc",
+    "source_code": "/workspace/outputs/task2/zerotocad/001_stepped_shaft_from_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/001_stepped_shaft_from_pc_cleaned.py",
+    "shape": "001_stepped_shaft",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": false, \"candidates\": [], \"error\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cq_construct_runner.py\\\", line 10, in <module>\\n    exec(compile(code, str(code_path), 'exec'), ns)\\n  File \\\"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/001_stepped_shaft_from_pc_cleaned.py\\\", line 26, in <module>\\n    sphere = workplane.moveTo(0, 0, 0).circle(50)\\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\\nTypeError: Workplane.moveTo() takes from 1 to 3 positional arguments but 4 were given\\n\"}\n",
+    "runner_stderr": "",
+    "ok": false,
+    "candidates": [],
+    "error": "Traceback (most recent call last):\n  File \"/tmp/cq_construct_runner.py\", line 10, in <module>\n    exec(compile(code, str(code_path), 'exec'), ns)\n  File \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/001_stepped_shaft_from_pc_cleaned.py\", line 26, in <module>\n    sphere = workplane.moveTo(0, 0, 0).circle(50)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: Workplane.moveTo() takes from 1 to 3 positional arguments but 4 were given\n",
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/001_stepped_shaft_from_pc_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/001_stepped_shaft_from_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "zerotocad",
+    "name": "002_rectangular_block_from_pc",
+    "source_code": "/workspace/outputs/task2/zerotocad/002_rectangular_block_from_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/002_rectangular_block_from_pc_cleaned.py",
+    "shape": "002_rectangular_block",
+    "syntax_ok": false,
+    "syntax_error": "SyntaxError(\"'(' was never closed\", ('<unknown>', 68, 31, 'sphere = cq.Workplane(cq.Plane(cq.Vector\\n', 68, 0))",
+    "ok": false,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/002_rectangular_block_from_pc_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/002_rectangular_block_from_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "zerotocad",
+    "name": "003_sphere_ball_from_pc",
+    "source_code": "/workspace/outputs/task2/zerotocad/003_sphere_ball_from_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/003_sphere_ball_from_pc_cleaned.py",
+    "shape": "003_sphere_ball",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": false, \"candidates\": [], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": false,
+    "candidates": [],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/003_sphere_ball_from_pc_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/003_sphere_ball_from_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "zerotocad",
+    "name": "004_cone_nozzle_from_pc",
+    "source_code": "/workspace/outputs/task2/zerotocad/004_cone_nozzle_from_pc.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/004_cone_nozzle_from_pc_cleaned.py",
+    "shape": "004_cone_nozzle",
+    "syntax_ok": false,
+    "syntax_error": "SyntaxError(\"'(' was never closed\", ('<unknown>', 7, 18, 'rect = plane.rect(0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,\\n', 7, 0))",
+    "ok": false,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/004_cone_nozzle_from_pc_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/004_cone_nozzle_from_pc_input_gt_constructed.png"
+  },
+  {
+    "model": "zerotocad",
+    "name": "flange_drawing",
+    "source_code": "/workspace/outputs/task2/zerotocad/flange_drawing.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/flange_drawing_cleaned.py",
+    "shape": "005_flange",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": false, \"candidates\": [], \"error\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cq_construct_runner.py\\\", line 10, in <module>\\n    exec(compile(code, str(code_path), 'exec'), ns)\\n  File \\\"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/flange_drawing_cleaned.py\\\", line 11, in <module>\\n    flange = cq.Workplane(cq.Plane().translate((0, 0, 0))).circle(flange_radius)\\n                          ^^^^^^^^^^\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\\\", line 435, in __call__\\n    return func(*args, **kwargs)\\n           ^^^^^^^^^^^^^^^^^^^^^\\nTypeError: Plane.__init__() missing 1 required positional argument: 'origin'\\n\"}\n",
+    "runner_stderr": "",
+    "ok": false,
+    "candidates": [],
+    "error": "Traceback (most recent call last):\n  File \"/tmp/cq_construct_runner.py\", line 10, in <module>\n    exec(compile(code, str(code_path), 'exec'), ns)\n  File \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/flange_drawing_cleaned.py\", line 11, in <module>\n    flange = cq.Workplane(cq.Plane().translate((0, 0, 0))).circle(flange_radius)\n                          ^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 435, in __call__\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\nTypeError: Plane.__init__() missing 1 required positional argument: 'origin'\n",
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/flange_drawing_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/flange_drawing_input_gt_constructed.png"
+  },
+  {
+    "model": "zerotocad",
+    "name": "hex_nut_drawing",
+    "source_code": "/workspace/outputs/task2/zerotocad/hex_nut_drawing.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/hex_nut_drawing_cleaned.py",
+    "shape": "010_hex_nut",
+    "syntax_ok": false,
+    "syntax_error": "SyntaxError(\"'(' was never closed\", ('<unknown>', 142, 23, 'thread = thread.lineTo(0,\\n', 142, 0))",
+    "ok": false,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/hex_nut_drawing_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/hex_nut_drawing_input_gt_constructed.png"
+  },
+  {
+    "model": "zerotocad",
+    "name": "l_bracket_drawing",
+    "source_code": "/workspace/outputs/task2/zerotocad/l_bracket_drawing.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/l_bracket_drawing_cleaned.py",
+    "shape": "006_l_bracket",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": false, \"candidates\": [], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": false,
+    "candidates": [],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/l_bracket_drawing_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/l_bracket_drawing_input_gt_constructed.png"
+  },
+  {
+    "model": "zerotocad",
+    "name": "spur_gear_drawing",
+    "source_code": "/workspace/outputs/task2/zerotocad/spur_gear_drawing.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/spur_gear_drawing_cleaned.py",
+    "shape": null,
+    "syntax_ok": false,
+    "syntax_error": "SyntaxError(\"'(' was never closed\", ('<unknown>', 203, 9, 'p.lineTo(0.5,\\n', 203, 0))",
+    "ok": false,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/spur_gear_drawing_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/spur_gear_drawing_input_gt_constructed.png"
+  },
+  {
+    "model": "zerotocad",
+    "name": "stepped_shaft_drawing",
+    "source_code": "/workspace/outputs/task2/zerotocad/stepped_shaft_drawing.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/stepped_shaft_drawing_cleaned.py",
+    "shape": "001_stepped_shaft",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": false, \"candidates\": [], \"error\": null}\n",
+    "runner_stderr": "",
+    "ok": false,
+    "candidates": [],
+    "error": null,
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/stepped_shaft_drawing_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/stepped_shaft_drawing_input_gt_constructed.png"
+  },
+  {
+    "model": "zerotocad",
+    "name": "t_bracket_orthographic",
+    "source_code": "/workspace/outputs/task2/zerotocad/t_bracket_orthographic.py",
+    "cleaned_code": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/t_bracket_orthographic_cleaned.py",
+    "shape": "008_t_bracket",
+    "syntax_ok": true,
+    "runner_stdout": "{\"ok\": false, \"candidates\": [], \"error\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cq_construct_runner.py\\\", line 10, in <module>\\n    exec(compile(code, str(code_path), 'exec'), ns)\\n  File \\\"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/t_bracket_orthographic_cleaned.py\\\", line 21, in <module>\\n    main_body = cq.Workplane(cq.Plane(cq.Vector(0, 0, 0), cq.Vector(100, 0, 0), cq.Vector(0, 50, 0), cq.Vector(0, 0, 10)))\\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\\\", line 434, in __call__\\n    func = self.dispatch(*params)\\n           ^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\\\", line 365, in dispatch\\n    return self[types]\\n           ~~~~^^^^^^^\\nmultimethod.DispatchError: ('__init__: 0 methods found', (<class 'cadquery.occ_impl.geom.Plane'>, <class 'cadquery.occ_impl.geom.Vector'>, <class 'cadquery.occ_impl.geom.Vector'>, <class 'cadquery.occ_impl.geom.Vector'>, <class 'cadquery.occ_impl.geom.Vector'>), set())\\n\"}\n",
+    "runner_stderr": "",
+    "ok": false,
+    "candidates": [],
+    "error": "Traceback (most recent call last):\n  File \"/tmp/cq_construct_runner.py\", line 10, in <module>\n    exec(compile(code, str(code_path), 'exec'), ns)\n  File \"/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/exports/zerotocad/t_bracket_orthographic_cleaned.py\", line 21, in <module>\n    main_body = cq.Workplane(cq.Plane(cq.Vector(0, 0, 0), cq.Vector(100, 0, 0), cq.Vector(0, 50, 0), cq.Vector(0, 0, 10)))\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 434, in __call__\n    func = self.dispatch(*params)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/cadenv/lib/python3.11/site-packages/multimethod/__init__.py\", line 365, in dispatch\n    return self[types]\n           ~~~~^^^^^^^\nmultimethod.DispatchError: ('__init__: 0 methods found', (<class 'cadquery.occ_impl.geom.Plane'>, <class 'cadquery.occ_impl.geom.Vector'>, <class 'cadquery.occ_impl.geom.Vector'>, <class 'cadquery.occ_impl.geom.Vector'>, <class 'cadquery.occ_impl.geom.Vector'>), set())\n",
+    "constructed_render": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/t_bracket_orthographic_constructed_render.png",
+    "render_ok": false,
+    "panel": "/workspace/outputs/task2/visual_output_foreverymodel/constructed_from_generated_code/panels/zerotocad/t_bracket_orthographic_input_gt_constructed.png"
+  }
+]

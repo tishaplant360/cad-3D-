@@ -1,0 +1,134 @@
+{
+  "timestamp": "2026-05-05T16:08:19.086816",
+  "catalogue_summary": {
+    "point_clouds": 11,
+    "images": 6,
+    "scanned_images": 12,
+    "text_prompts": 11
+  },
+  "results": [
+    {
+      "model": "cadrille",
+      "input": "ALL",
+      "status": "setup_error",
+      "error": "FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package for FlashAttention2 doesn't seem to be installed.",
+      "traceback": "Traceback (most recent call last):\n  File \"/workspace/run_task2_pipeline.py\", line 194, in run_cadrille\n    model = Cadrille.from_pretrained(\n            ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/dist-packages/transformers/modeling_utils.py\", line 4201, in from_pretrained\n    model = cls(config, *model_args, **model_kwargs)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/repos/cadrille/cadrille.py\", line 189, in __init__\n    super().__init__(config)\n  File \"/usr/local/lib/python3.11/dist-packages/transformers/models/qwen2_vl/modeling_qwen2_vl.py\", line 1309, in __init__\n    super().__init__(config)\n  File \"/usr/local/lib/python3.11/dist-packages/transformers/modeling_utils.py\", line 1322, in __init__\n    self.config._attn_implementation_internal = self._check_and_adjust_attn_implementation(\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/dist-packages/transformers/modeling_utils.py\", line 1933, in _check_and_adjust_attn_implementation\n    applicable_attn_implementation = self.get_correct_attn_implementation(\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/dist-packages/transformers/modeling_utils.py\", line 1980, in get_correct_attn_implementation\n    self._flash_attn_can_dispatch(flash_attn_version=fa_version, is_init_check=is_init_check)\n  File \"/usr/local/lib/python3.11/dist-packages/transformers/modeling_utils.py\", line 1714, in _flash_attn_can_dispatch\n    self._flash_attn_import_error(**FLASH_ATTENTION_COMPATIBILITY_MATRIX[flash_attn_version])\n  File \"/usr/local/lib/python3.11/dist-packages/transformers/modeling_utils.py\", line 1669, in _flash_attn_import_error\n    raise ImportError(\nImportError: FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package for FlashAttention2 doesn't seem to be installed.\n"
+    },
+    {
+      "model": "omnisvg",
+      "task": "text-to-svg",
+      "runtime_sec": 4.915451288223267,
+      "status": "error",
+      "n_svgs": 0,
+      "n_pngs": 0,
+      "output_dir": "/workspace/outputs/task2/omnisvg/text_to_svg",
+      "returncode": 1,
+      "error": "Traceback (most recent call last):\n  File \"/workspace/repos/OmniSVG/inference.py\", line 20, in <module>\n    from tokenizer import SVGTokenizer\n  File \"/workspace/repos/OmniSVG/tokenizer.py\", line 6, in <module>\n    from deepsvg.svglib.svg import SVG\n  File \"/workspace/repos/OmniSVG/deepsvg/svglib/svg.py\", line 11, in <module>\n    from moviepy.editor import ImageClip, concatenate_videoclips, ipython_display\nModuleNotFoundError: No module named 'moviepy'\n"
+    },
+    {
+      "model": "omnisvg",
+      "task": "image-to-svg",
+      "runtime_sec": 5.050225496292114,
+      "status": "error",
+      "n_svgs": 0,
+      "n_pngs": 0,
+      "output_dir": "/workspace/outputs/task2/omnisvg/image_to_svg",
+      "returncode": 1,
+      "error": "Traceback (most recent call last):\n  File \"/workspace/repos/OmniSVG/inference.py\", line 20, in <module>\n    from tokenizer import SVGTokenizer\n  File \"/workspace/repos/OmniSVG/tokenizer.py\", line 6, in <module>\n    from deepsvg.svglib.svg import SVG\n  File \"/workspace/repos/OmniSVG/deepsvg/svglib/svg.py\", line 11, in <module>\n    from moviepy.editor import ImageClip, concatenate_videoclips, ipython_display\nModuleNotFoundError: No module named 'moviepy'\n"
+    },
+    {
+      "model": "zerotocad",
+      "input": "flange_drawing",
+      "mode": "image_8view",
+      "output": "/workspace/outputs/task2/zerotocad/flange_drawing.py",
+      "runtime_sec": 62.934441566467285,
+      "status": "success",
+      "code_length": 8676
+    },
+    {
+      "model": "zerotocad",
+      "input": "hex_nut_drawing",
+      "mode": "image_8view",
+      "output": "/workspace/outputs/task2/zerotocad/hex_nut_drawing.py",
+      "runtime_sec": 60.8628191947937,
+      "status": "success",
+      "code_length": 5657
+    },
+    {
+      "model": "zerotocad",
+      "input": "l_bracket_drawing",
+      "mode": "image_8view",
+      "output": "/workspace/outputs/task2/zerotocad/l_bracket_drawing.py",
+      "runtime_sec": 60.86615514755249,
+      "status": "success",
+      "code_length": 6876
+    },
+    {
+      "model": "zerotocad",
+      "input": "spur_gear_drawing",
+      "mode": "image_8view",
+      "output": "/workspace/outputs/task2/zerotocad/spur_gear_drawing.py",
+      "runtime_sec": 60.156599283218384,
+      "status": "success",
+      "code_length": 4065
+    },
+    {
+      "model": "zerotocad",
+      "input": "stepped_shaft_drawing",
+      "mode": "image_8view",
+      "output": "/workspace/outputs/task2/zerotocad/stepped_shaft_drawing.py",
+      "runtime_sec": 60.26219201087952,
+      "status": "success",
+      "code_length": 7146
+    },
+    {
+      "model": "zerotocad",
+      "input": "t_bracket_orthographic",
+      "mode": "image_8view",
+      "output": "/workspace/outputs/task2/zerotocad/t_bracket_orthographic.py",
+      "runtime_sec": 60.56208109855652,
+      "status": "success",
+      "code_length": 6557
+    },
+    {
+      "model": "zerotocad",
+      "input": "000_cylinder_shaft",
+      "mode": "pointcloud_rendered",
+      "runtime_sec": 0.0011935234069824219,
+      "status": "error",
+      "error": "No module named 'matplotlib'"
+    },
+    {
+      "model": "zerotocad",
+      "input": "001_stepped_shaft",
+      "mode": "pointcloud_rendered",
+      "runtime_sec": 0.0006124973297119141,
+      "status": "error",
+      "error": "No module named 'matplotlib'"
+    },
+    {
+      "model": "zerotocad",
+      "input": "002_rectangular_block",
+      "mode": "pointcloud_rendered",
+      "runtime_sec": 0.0005364418029785156,
+      "status": "error",
+      "error": "No module named 'matplotlib'"
+    },
+    {
+      "model": "zerotocad",
+      "input": "003_sphere_ball",
+      "mode": "pointcloud_rendered",
+      "runtime_sec": 0.000530242919921875,
+      "status": "error",
+      "error": "No module named 'matplotlib'"
+    },
+    {
+      "model": "zerotocad",
+      "input": "004_cone_nozzle",
+      "mode": "pointcloud_rendered",
+      "runtime_sec": 0.0005407333374023438,
+      "status": "error",
+      "error": "No module named 'matplotlib'"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "name": "block_center_hole",
+    "prepared_code": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/minimal_repair/block_center_hole_minimal_repair.py",
+    "success": true,
+    "step": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/minimal_repair/block_center_hole_minimal_repair.step",
+    "stl": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/minimal_repair/block_center_hole_minimal_repair.stl",
+    "vertices": 322,
+    "faces": 648,
+    "watertight": true,
+    "extents": [
+      2.25,
+      2.25,
+      0.25
+    ]
+  },
+  {
+    "name": "l_bracket_two_holes",
+    "prepared_code": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/minimal_repair/l_bracket_two_holes_minimal_repair.py",
+    "success": false,
+    "error": "SyntaxError(\"'(' was never closed\", ('<string>', 27, 136, 'wp_sketch5 = cq.Workplane(cq.Plane(cq.Vector(-0.25, 0.0, 0.0), cq.Vector(1.0, 6.123233995736766e-17, -6.123233995736766e-17), cq.Vector(6.123233995736766e-17, -1.0, 6.123', 27, 0))",
+    "trace": "Traceback (most recent call last):\n  File \"<stdin>\", line 18, in <module>\n  File \"<string>\", line 27\n    wp_sketch5 = cq.Workplane(cq.Plane(cq.Vector(-0.25, 0.0, 0.0), cq.Vector(1.0, 6.123233995736766e-17, -6.123233995736766e-17), cq.Vector(6.123233995736766e-17, -1.0, 6.123\n                                                                                                                                           ^\nSyntaxError: '(' was never closed\n"
+  },
+  {
+    "name": "round_flange_4holes",
+    "prepared_code": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/minimal_repair/round_flange_4holes_minimal_repair.py",
+    "success": false,
+    "error": "SyntaxError(\"'(' was never closed\", ('<string>', 38, 35, 'wp_sketch6 = cq.Workplane(cq.Plane(cq.', 38, 0))",
+    "trace": "Traceback (most recent call last):\n  File \"<stdin>\", line 18, in <module>\n  File \"<string>\", line 38\n    wp_sketch6 = cq.Workplane(cq.Plane(cq.\n                                      ^\nSyntaxError: '(' was never closed\n"
+  },
+  {
+    "name": "stepped_shaft",
+    "prepared_code": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/minimal_repair/stepped_shaft_minimal_repair.py",
+    "success": true,
+    "step": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/minimal_repair/stepped_shaft_minimal_repair.step",
+    "stl": "/workspace/synthetic_3d_cad_coder_test/cad_coder_test/minimal_repair/stepped_shaft_minimal_repair.stl",
+    "vertices": 208,
+    "faces": 408,
+    "watertight": true,
+    "extents": [
+      0.1979,
+      0.8984,
+      0.1252
+    ]
+  }
+]

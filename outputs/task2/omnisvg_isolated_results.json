@@ -1,0 +1,24 @@
+[
+  {
+    "model": "omnisvg",
+    "task": "text-to-svg",
+    "runtime_sec": 342.31768441200256,
+    "status": "success",
+    "n_svgs": 22,
+    "n_pngs": 24,
+    "output_dir": "/workspace/outputs/task2/omnisvg/text_to_svg",
+    "returncode": 0,
+    "error": null
+  },
+  {
+    "model": "omnisvg",
+    "task": "image-to-svg",
+    "runtime_sec": 355.49761152267456,
+    "status": "success",
+    "n_svgs": 9,
+    "n_pngs": 9,
+    "output_dir": "/workspace/outputs/task2/omnisvg/image_to_svg",
+    "returncode": 0,
+    "error": null
+  }
+]
